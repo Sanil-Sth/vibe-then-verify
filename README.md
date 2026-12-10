@@ -1,6 +1,6 @@
 # Vibe, Then Verify
 
-**30 projects built with AI. Every one fully explained.**
+**30 projects vibecoded with ai but a human tries to understand, verify and explain the logic and algorithms.**
 
 Vibe coding makes it easy to ship things you don't understand. This repo is the fix. For every project I build with AI, I also document how it works, test whether I can explain it *without* the AI, and keep the specs, prompts and mistakes in the open.
 
