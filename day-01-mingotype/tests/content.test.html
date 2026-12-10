@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>mingotype · content and generator tests</title>
+  <style>body { font-family: system-ui, sans-serif; padding: 1.5rem; } li { font-family: monospace; margin: .2rem 0; }</style>
+</head>
+<body>
+  <h1>Content and text generator tests</h1>
+  <script type="module">
+    import { test, equal, ok, summarize } from './harness.js';
+    import { SENTENCES } from '../src/data/sentences.js';
+    import { PASSAGES } from '../src/data/passages.js';
+    import { CODE_SNIPPETS } from '../src/data/codeSnippets.js';
+    import { SYMBOL_DRILLS } from '../src/data/symbolDrills.js';
+    import { generateWords, sampleWords, pickQuote } from '../src/engine/textGenerator.js';
+    import { wordKey } from '../src/utils/text.js';
+
+    const LENGTHS = ['short', 'medium', 'long'];
+    const sentenceCount = (text) => (text.match(/[.!?](\s|$)/g) ?? []).length;
+    const printableAscii = /^[\x20-\x7e]+$/;
+
+    test('at least 150 sentences', () => ok(SENTENCES.length >= 150, `found ${SENTENCES.length}`));
+    test('at least 40 passages', () => ok(PASSAGES.length >= 40, `found ${PASSAGES.length}`));
+    test('at least 40 code snippets', () => ok(CODE_SNIPPETS.length >= 40, `found ${CODE_SNIPPETS.length}`));
+    test('every entry has a valid length tag', () => {
+      for (const entry of [...SENTENCES, ...PASSAGES, ...CODE_SNIPPETS, ...SYMBOL_DRILLS]) ok(LENGTHS.includes(entry.length), entry.text);
+    });
+    test('sentences cover all three length buckets; passages cover medium and long', () => {
+      for (const bucket of LENGTHS) ok(SENTENCES.some((e) => e.length === bucket), `sentences: ${bucket} missing`);
+      for (const bucket of ['medium', 'long']) ok(PASSAGES.some((e) => e.length === bucket), `passages: ${bucket} missing`);
+    });
+    test('all content is printable ASCII (typeable on any layout)', () => {
+      for (const entry of [...SENTENCES, ...PASSAGES, ...CODE_SNIPPETS, ...SYMBOL_DRILLS]) ok(printableAscii.test(entry.text), entry.text);
+    });
+    test('no duplicate entries', () => {
+      for (const [name, set] of [['sentences', SENTENCES], ['passages', PASSAGES], ['code', CODE_SNIPPETS], ['symbols', SYMBOL_DRILLS]]) {
+        equal(new Set(set.map((e) => e.text)).size, set.length, name);
+      }
+    });
+    test('passages are 2 to 4 sentences long', () => {
+      for (const { text } of PASSAGES) { const n = sentenceCount(text); ok(n >= 2 && n <= 4, `${n} sentences: ${text}`); }
+    });
+    test('sentences contain varied punctuation (commas, apostrophes, question marks)', () => {
+      const all = SENTENCES.map((e) => e.text).join(' ');
+      for (const mark of [',', "'", '?', '.']) ok(all.includes(mark), `missing ${mark}`);
+    });
+    test('code snippets cover brackets, operators, quotes, semicolons, underscores and digits', () => {
+      const all = CODE_SNIPPETS.map((e) => e.text).join(' ');
+      for (const symbol of ['(', '[', '{', '==', '!=', '%', '"', ';', '_', '0', '9']) ok(all.includes(symbol), `missing ${symbol}`);
+    });
+    test('code snippets cover python, java, c and js with at least 10 each', () => {
+      for (const language of ['python', 'java', 'c', 'js']) {
+        const count = CODE_SNIPPETS.filter((e) => e.language === language).length;
+        ok(count >= 10, `${language}: ${count}`);
+      }
+      equal(new Set(CODE_SNIPPETS.map((e) => e.language)).size, 4);
+    });
+    test('symbol drills include the required bracket pattern', () => ok(SYMBOL_DRILLS.some((e) => e.text.startsWith('{} [] () <> ;;'))));
+
+    // ---- generator
+    const settingsFor = (mode, content, amounts = {}) => ({ mode, content, amounts: { time: 30, words: 25, quote: 'all', ...amounts } });
+    test('words mode returns exactly the requested count, for every content type', () => {
+      for (const content of ['english', 'code', 'symbols']) for (const count of [10, 25, 50, 100]) {
+        equal(generateWords(settingsFor('words', content, { words: count })).length, count, `${content} ${count}`);
+      }
+    });
+    test('time mode generates a long stream of words', () => ok(generateWords(settingsFor('time', 'english')).length >= 100));
+    test('never repeats the same word twice in a row', () => {
+      for (const content of ['english', 'code', 'symbols']) for (let run = 0; run < 30; run += 1) {
+        const words = generateWords(settingsFor('words', content, { words: 100 }));
+        for (let i = 1; i < words.length; i += 1) ok(wordKey(words[i]) !== wordKey(words[i - 1]), `${content}: "${words[i - 1]}" "${words[i]}"`);
+      }
+    });
+    test('continuation words do not repeat the previous word', () => {
+      for (let run = 0; run < 50; run += 1) ok(wordKey(sampleWords(SENTENCES, 5, 'the')[0]) !== 'the');
+    });
+    test('quote mode honours the length filter', () => {
+      for (const filter of LENGTHS) for (let run = 0; run < 20; run += 1) {
+        const text = pickQuote('english', filter).join(' ');
+        const entry = [...PASSAGES, ...SENTENCES].find((e) => e.text === text);
+        ok(entry && entry.length === filter, `${filter}: ${text}`);
+      }
+    });
+    test('quote mode avoids repeating the previous quote', () => {
+      const first = pickQuote('english', 'all').join(' ');
+      for (let run = 0; run < 40; run += 1) ok(pickQuote('english', 'all', first).join(' ') !== first);
+    });
+    test('code mode only uses the chosen language', () => {
+      for (const language of ['python', 'java', 'c', 'js']) {
+        const allowed = new Set(CODE_SNIPPETS.filter((e) => e.language === language).flatMap((e) => e.text.split(/\s+/)));
+        for (const mode of ['words', 'time', 'quote']) {
+          const words = generateWords({ ...settingsFor(mode, 'code'), language });
+          ok(words.length > 0 && words.every((w) => allowed.has(w)), `${language} ${mode}`);
+        }
+      }
+    });
+    test('zen mode generates no target text', () => equal(generateWords(settingsFor('zen', 'english')).length, 0));
+    test('a seeded rng makes generation deterministic', () => {
+      const makeRng = () => { let seed = 7; return () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }; };
+      const a = generateWords(settingsFor('words', 'english'), { rng: makeRng() });
+      const b = generateWords(settingsFor('words', 'english'), { rng: makeRng() });
+      equal(a.join(' '), b.join(' '));
+    });
+
+    summarize();
+  </script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+/* base.css — reset, page layout, header/footer, accessibility helpers. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  background: var(--color-bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-ui-text);
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+/* ------------------------------------------------------------- focus ring */
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+
+/* The typing area signals focus by un-blurring instead (see typing.css). */
+.typing-area:focus-visible {
+  outline: none;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: -4rem;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-accent);
+  color: var(--color-accent-contrast);
+  border-radius: var(--radius-sm);
+  z-index: 10;
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: var(--space-3);
+}
+
+/* ----------------------------------------------------------------- layout */
+
+.app {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  width: 100%;
+  max-width: calc(var(--content-max-width) + 2 * var(--space-6));
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-6);
+}
+
+.app-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--space-6) 0;
+}
+
+.view {
+  width: 100%;
+}
+
+.view:focus {
+  outline: none;
+}
+
+/* ----------------------------------------------------------------- header */
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.brand:hover {
+  color: var(--color-accent-hover);
+}
+
+.brand-word {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-correct);
+}
+
+.main-nav {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.nav-button {
+  padding: var(--space-2) var(--space-4);
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-md);
+  color: var(--color-ui-muted);
+  cursor: pointer;
+  transition: color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.nav-button:hover {
+  color: var(--color-correct);
+  background: var(--color-surface);
+}
+
+.nav-button[aria-current="page"] {
+  color: var(--color-accent);
+}
+
+/* ----------------------------------------------------------------- footer */
+
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-ui-muted);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.storage-notice {
+  color: var(--color-error);
+}
+
+/* Menus fade away while typing and return on mouse move (see focus.js). */
+.fade-on-typing {
+  transition: opacity var(--transition-slow);
+}
+
+body.is-typing .fade-on-typing {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------- very small screens */
+
+.small-screen-message {
+  display: none;
+  min-height: 100vh;
+  padding: var(--space-6);
+  place-content: center;
+  justify-items: center;
+  gap: var(--space-3);
+  text-align: center;
+  color: var(--color-accent);
+}
+
+.small-screen-message h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--color-correct);
+}
+
+.small-screen-message p {
+  margin: 0;
+  max-width: 28ch;
+  color: var(--color-ui-text);
+}
+
+@media (max-width: 600px) {
+  .app {
+    display: none;
+  }
+
+  .small-screen-message {
+    display: grid;
+  }
+}
+
+@media (max-width: 900px) {
+  .app {
+    padding: var(--space-4);
+  }
+}
+
+.noscript {
+  padding: var(--space-5);
+  text-align: center;
+}
+
+/* --------------------------------------------------------- reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

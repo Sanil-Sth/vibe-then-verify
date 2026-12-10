@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mingotype</title>
+  <meta name="description" content="Mingotype: a calm, flamingo-themed typing test.">
+  <meta name="theme-color" content="#2b2b2e">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%232b2b2e'/%3E%3Cpath d='M19 25C9 23 8 13 14 10' fill='none' stroke='%23f4b6c2' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='14.5' cy='9' r='3.4' fill='%23f4b6c2'/%3E%3Cellipse cx='27' cy='27' rx='10' ry='7' fill='%23f4b6c2'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Nunito:wght@400;600;700&display=swap">
+
+  <link rel="stylesheet" href="styles/variables.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/typing.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/results.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="app" id="app">
+    <header class="site-header">
+      <a class="brand" href="#" id="brand" aria-label="mingotype, go to the typing test">
+        <svg class="brand-mark" viewBox="0 0 48 48" width="36" height="36" aria-hidden="true" focusable="false">
+          <!-- neck, head, beak -->
+          <path d="M19 25C9 23 8 13 14 10" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="14.5" cy="9" r="3.4" fill="currentColor"/>
+          <path d="M12.2 7.6 6.5 12l6.4-.6z" fill="var(--color-accent-hover)"/>
+          <!-- body and tail -->
+          <ellipse cx="27" cy="27" rx="10" ry="7" fill="currentColor"/>
+          <path d="M35 22c5 .2 8.500 3 9.500 8-5 .5-8.500-1.500-11-5z" fill="currentColor" opacity=".72"/>
+          <!-- legs -->
+          <path d="M26 33v11M31 32.500l3.500 6-3.500 3.500" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-word">mingotype</span>
+      </a>
+
+      <nav class="main-nav fade-on-typing" aria-label="Main">
+        <button type="button" class="nav-button" data-view="test" aria-label="Typing test">type</button>
+        <button type="button" class="nav-button" data-view="history" aria-label="History and personal bests">history</button>
+      </nav>
+    </header>
+
+    <main id="main" class="app-main">
+      <!-- ============================================================ TEST -->
+      <section id="view-test" class="view view-test" aria-label="Typing test">
+        <div id="mode-bar" class="mode-bar fade-on-typing" role="toolbar" aria-label="Test settings"></div>
+
+        <div class="live-display" id="live-display" aria-hidden="true">
+          <span id="live-progress" class="live-progress"></span>
+          <span id="live-wpm" class="live-wpm"></span>
+        </div>
+
+        <div id="typing-area" class="typing-area" tabindex="0" role="textbox" aria-multiline="true"
+             aria-readonly="true" aria-label="Typing test. Start typing to begin." aria-describedby="hint-bar">
+          <div class="words-viewport" id="words-viewport">
+            <div class="words" id="words">
+              <div class="caret" id="caret" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="focus-overlay" id="focus-overlay" aria-hidden="true">click here to focus</div>
+        </div>
+
+        <p class="hint-bar fade-on-typing" id="hint-bar">
+          <span><kbd>tab</kbd> restart</span>
+          <span><kbd>esc</kbd> leave typing area</span>
+          <span><kbd>ctrl</kbd> + <kbd>backspace</kbd> delete word</span>
+          <span id="hint-zen" hidden><kbd>shift</kbd> + <kbd>enter</kbd> finish zen</span>
+        </p>
+      </section>
+
+      <!-- ========================================================= RESULTS -->
+      <section id="view-results" class="view view-results" aria-label="Test results" tabindex="-1" hidden></section>
+
+      <!-- ========================================================= HISTORY -->
+      <section id="view-history" class="view view-history" aria-label="History" hidden></section>
+    </main>
+
+    <footer class="site-footer fade-on-typing">
+      <span id="storage-notice" class="storage-notice" role="status" hidden>
+        Saving is unavailable in this browser, so results will not be kept.
+      </span>
+      <span>mingotype · a calm place to practice touch typing</span>
+    </footer>
+  </div>
+
+  <div class="small-screen-message" role="note">
+    <svg viewBox="0 0 48 48" width="56" height="56" aria-hidden="true" focusable="false">
+      <ellipse cx="27" cy="27" rx="10" ry="7" fill="currentColor"/>
+      <path d="M19 25C9 23 8 13 14 10" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+      <circle cx="14.5" cy="9" r="3.4" fill="currentColor"/>
+    </svg>
+    <h1>mingotype needs a bigger stage</h1>
+    <p>Touch typing works best with a physical keyboard. Please visit on a laptop, desktop, or a tablet with a keyboard.</p>
+  </div>
+
+  <dialog id="confirm-dialog" class="dialog" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+    <form method="dialog">
+      <h2 id="confirm-title" class="dialog-title"></h2>
+      <p id="confirm-message" class="dialog-message"></p>
+      <div class="dialog-actions">
+        <button type="submit" value="cancel" class="btn btn-ghost" id="confirm-cancel">cancel</button>
+        <button type="submit" value="confirm" class="btn btn-primary" id="confirm-ok"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <noscript><p class="noscript">Mingotype needs JavaScript to run.</p></noscript>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

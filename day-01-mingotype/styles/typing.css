@@ -1,0 +1,162 @@
+/* typing.css — the typing area: words, characters, caret, live display. */
+
+.view-test {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+/* ---------------------------------------------------------- live display */
+
+.live-display {
+  align-self: flex-start;
+  display: flex;
+  gap: var(--space-5);
+  height: 2.5rem;
+  font-family: var(--font-mono);
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: var(--color-accent);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+body.is-running .live-display {
+  opacity: 1;
+}
+
+.live-wpm {
+  color: var(--color-ui-muted);
+}
+
+/* ------------------------------------------------------------ typing area */
+
+.typing-area {
+  position: relative;
+  width: 100%;
+  cursor: text;
+  outline: none;
+}
+
+.words-viewport {
+  position: relative;
+  height: calc(var(--typing-line-height) * var(--visible-lines));
+  overflow: hidden;
+  transition: filter var(--transition-base), opacity var(--transition-base);
+}
+
+.words {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1ch;
+  font-family: var(--font-mono);
+  font-size: var(--typing-font-size);
+  line-height: var(--typing-line-height);
+  user-select: none;
+  transition: transform var(--transition-base);
+}
+
+.word {
+  display: inline-flex;
+  height: var(--typing-line-height);
+}
+
+.word-error {
+  text-decoration: underline 2px var(--color-error);
+  text-underline-offset: 0.3em;
+}
+
+/* ------------------------------------------------------- character states */
+
+.char {
+  color: var(--color-untyped);
+}
+
+.char.correct {
+  color: var(--color-correct);
+}
+
+.char.incorrect {
+  color: var(--color-error);
+}
+
+.char.extra {
+  color: var(--color-extra);
+}
+
+/* --------------------------------------------------------------- the caret */
+
+.caret {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--caret-width);
+  height: 1.3em;
+  margin-top: calc((var(--typing-line-height) - 1.3em) / 2);
+  background: var(--color-accent);
+  border-radius: 2px;
+  pointer-events: none;
+  will-change: transform;
+  transition: transform var(--caret-move-time) ease;
+}
+
+/* Used for the very first placement so the caret doesn't glide in from afar. */
+.caret.caret-jump {
+  transition: none;
+}
+
+body:not(.is-running) .caret {
+  animation: caret-blink 1.1s steps(1) infinite;
+}
+
+@keyframes caret-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* ------------------------------------------------------------ focus overlay */
+
+.focus-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 1.125rem;
+  color: var(--color-ui-text);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-base);
+}
+
+.typing-area.is-unfocused .focus-overlay {
+  opacity: 1;
+}
+
+.typing-area.is-unfocused .words-viewport {
+  filter: blur(5px);
+  opacity: 0.55;
+}
+
+/* ---------------------------------------------------------------- hint bar */
+
+.hint-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--color-ui-muted);
+}
+
+kbd {
+  padding: 0.1rem 0.45rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.8em;
+  color: var(--color-ui-text);
+}

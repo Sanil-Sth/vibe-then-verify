@@ -1,0 +1,30 @@
+{
+  "day": 1,
+  "title": "Mingotype",
+  "summary": "A calm, flamingo-themed typing test with time, words, quote and zen modes, a results chart, personal bests and history.",
+  "type": "web-static",
+  "tier": "light",
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript (ES modules)",
+    "Canvas 2D",
+    "localStorage",
+    "Vercel (static hosting)"
+  ],
+  "tags": [
+    "typing-test",
+    "vanilla-js",
+    "canvas",
+    "localstorage",
+    "no-build"
+  ],
+  "ai_tools": [
+    "Claude"
+  ],
+  "live_url": "https://mingotype.vercel.app",
+  "demo": null,
+  "learned": "Keeping the typing logic separate from the screen made the scoring testable, and running the app in a real browser found bugs that unit tests could not.",
+  "date": "2026-12-09",
+  "status": "in-progress"
+}

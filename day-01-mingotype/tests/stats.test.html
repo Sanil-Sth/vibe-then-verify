@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>mingotype · stats tests</title>
+  <style>body { font-family: system-ui, sans-serif; padding: 1.5rem; } li { font-family: monospace; margin: .2rem 0; }</style>
+</head>
+<body>
+  <h1>Stats and storage tests</h1>
+  <p>Open through a static server (for example <code>python -m http.server</code>) and visit <code>/tests/stats.test.html</code>.</p>
+  <script type="module">
+    import { test, equal, close, ok, summarize } from './harness.js';
+    import {
+      mean, standardDeviation, calculateWpm, calculateRawWpm, calculateAccuracy,
+      calculateConsistency, countCharacters, summarizeTest,
+    } from '../src/engine/stats.js';
+    import { createStorage } from '../src/storage/storage.js';
+    import { DATA_STORAGE_KEY, HISTORY_LIMIT } from '../src/config.js';
+
+    // ------------------------------------------------------------- WPM
+    test('WPM: 300 correct characters in 60s is 60 wpm', () => close(calculateWpm(300, 60), 60));
+    test('WPM: 150 correct characters in 30s is 60 wpm', () => close(calculateWpm(150, 30), 60));
+    test('WPM: 100 characters in 15s is 80 wpm', () => close(calculateWpm(100, 15), 80));
+    test('WPM: zero or negative time gives 0', () => { equal(calculateWpm(50, 0), 0); equal(calculateWpm(50, -1), 0); });
+    test('WPM: nothing typed gives 0', () => equal(calculateWpm(0, 30), 0));
+    test('Raw WPM: 400 characters in 60s is 80 wpm', () => close(calculateRawWpm(400, 60), 80));
+
+    // -------------------------------------------------------- accuracy
+    test('Accuracy: 95 of 100 keystrokes is 95%', () => close(calculateAccuracy(95, 100), 95));
+    test('Accuracy: all correct is 100%', () => close(calculateAccuracy(40, 40), 100));
+    test('Accuracy: none typed is 0 (no divide by zero)', () => equal(calculateAccuracy(0, 0), 0));
+    test('Accuracy: all wrong is 0%', () => close(calculateAccuracy(0, 25), 0));
+
+    // ----------------------------------------------------- consistency
+    test('mean and standard deviation of [2,4,4,4,5,5,7,9]', () => {
+      close(mean([2, 4, 4, 4, 5, 5, 7, 9]), 5);
+      close(standardDeviation([2, 4, 4, 4, 5, 5, 7, 9]), 2);
+    });
+    test('Consistency: perfectly steady typing is 100%', () => close(calculateConsistency([60, 60, 60, 60]), 100));
+    test('Consistency: very uneven typing scores lower than steady typing', () => {
+      ok(calculateConsistency([10, 120, 15, 110]) < calculateConsistency([58, 62, 60, 61]));
+    });
+    test('Consistency: small spread stays high (cv 0.05 is about 95%)', () => {
+      // values 57 and 63 around a mean of 60 give cv = 0.05
+      close(calculateConsistency([57, 63, 57, 63]), 95, 0.1);
+    });
+    test('Consistency: always stays within 0..100', () => {
+      const score = calculateConsistency([1, 500, 2, 400, 3]);
+      ok(score >= 0 && score <= 100, `score was ${score}`);
+    });
+    test('Consistency: empty or silent input gives 0', () => { equal(calculateConsistency([]), 0); equal(calculateConsistency([0, 0]), 0); });
+
+    // ------------------------------------------------ character counts
+    test('countCharacters: perfect words count letters and spaces as correct', () => {
+      const counts = countCharacters(['cat', 'dog'], ['cat', 'dog'], 1);
+      // "cat" + space = 4 correct; "dog" typed (3) in the current word = 3 correct
+      equal(counts.correct, 7); equal(counts.incorrect, 0); equal(counts.extra, 0); equal(counts.missed, 0);
+    });
+    test('countCharacters: wrong, extra and missed characters', () => {
+      // "cat" typed "cxt" (1 wrong); "dog" typed "dogss" (2 extra); "sun" skipped with "s" (2 missed)
+      const counts = countCharacters(['cat', 'dog', 'sun', 'end'], ['cxt', 'dogss', 's'], 3);
+      equal(counts.incorrect, 1); equal(counts.extra, 2); equal(counts.missed, 2);
+      // correct: c,t (2) + d,o,g (3) + s (1) + the space after "dogss"? No: that word is wrong. => 6
+      equal(counts.correct, 6);
+    });
+
+    // --------------------------------------------------------- summary
+    test('summarizeTest: ties the formulas together', () => {
+      const summary = summarizeTest({
+        targets: ['hello', 'world'], typed: ['hello', 'world'], currentIndex: 1,
+        totalKeystrokes: 11, correctKeystrokes: 11, elapsedSeconds: 6, perSecondWpm: [20, 20, 20],
+      });
+      // correct = 5 + 1 space + 5 = 11 characters in 6s => 11/5/0.1 = 22 wpm
+      close(summary.wpm, 22); close(summary.rawWpm, 22); close(summary.accuracy, 100); close(summary.consistency, 100);
+    });
+
+    // --------------------------------------------------------- storage
+    function memoryBacking(initial = {}) {
+      const values = new Map(Object.entries(initial));
+      return {
+        persistent: true,
+        store: {
+          getItem: (key) => (values.has(key) ? values.get(key) : null),
+          setItem: (key, value) => values.set(key, String(value)),
+          removeItem: (key) => values.delete(key),
+        },
+      };
+    }
+    const sample = (overrides = {}) => ({
+      date: 1, mode: 'time', amount: 30, content: 'english',
+      wpm: 50, rawWpm: 55, accuracy: 95, consistency: 80, elapsedSeconds: 30, ...overrides,
+    });
+
+    test('storage: first result is a personal best, a slower one is not', () => {
+      const storage = createStorage(memoryBacking());
+      equal(storage.recordResult(sample({ wpm: 50 })).isPersonalBest, true);
+      equal(storage.recordResult(sample({ wpm: 40 })).isPersonalBest, false);
+      equal(storage.recordResult(sample({ wpm: 61 })).isPersonalBest, true);
+      equal(storage.getPersonalBests().length, 1);
+      equal(storage.getPersonalBests()[0].wpm, 61);
+    });
+    test('storage: personal bests are kept separately per mode and amount', () => {
+      const storage = createStorage(memoryBacking());
+      storage.recordResult(sample({ amount: 30 }));
+      equal(storage.recordResult(sample({ amount: 60, wpm: 10 })).isPersonalBest, true);
+      equal(storage.getPersonalBests().length, 2);
+    });
+    test('storage: code personal bests are kept separately per language', () => {
+      const storage = createStorage(memoryBacking());
+      storage.recordResult(sample({ content: 'code', language: 'python', wpm: 40 }));
+      equal(storage.recordResult(sample({ content: 'code', language: 'java', wpm: 20 })).isPersonalBest, true);
+      equal(storage.recordResult(sample({ content: 'code', language: 'python', wpm: 30 })).isPersonalBest, false);
+      equal(storage.getPersonalBests().length, 2);
+      equal(storage.getHistory()[0].language, 'python');
+    });
+    test('storage: an unknown language is dropped from saved entries', () => {
+      const bad = JSON.stringify({ version: 1, history: [sample({ content: 'code', language: 'cobol' })], bests: {} });
+      const storage = createStorage(memoryBacking({ [DATA_STORAGE_KEY]: bad }));
+      equal(storage.getHistory()[0].language, undefined);
+    });
+    test('storage: invalid saved language falls back to js', () => {
+      const storage = createStorage(memoryBacking({ 'mingotype:settings': JSON.stringify({ settings: { language: 'perl' } }) }));
+      equal(storage.loadSettings().language, 'js');
+    });
+    test('storage: history keeps only the newest entries', () => {
+      const storage = createStorage(memoryBacking());
+      for (let i = 0; i < HISTORY_LIMIT + 7; i += 1) storage.recordResult(sample({ date: i, wpm: 1 }));
+      const history = storage.getHistory();
+      equal(history.length, HISTORY_LIMIT); equal(history[0].date, HISTORY_LIMIT + 6);
+    });
+    test('storage: clearing history keeps personal bests', () => {
+      const storage = createStorage(memoryBacking());
+      storage.recordResult(sample());
+      storage.clearHistory();
+      equal(storage.getHistory().length, 0); equal(storage.getPersonalBests().length, 1);
+    });
+    test('storage: corrupted JSON does not crash and reads as empty', () => {
+      const storage = createStorage(memoryBacking({ [DATA_STORAGE_KEY]: '{not json' }));
+      equal(storage.getHistory().length, 0);
+      equal(storage.recordResult(sample()).isPersonalBest, true);
+    });
+    test('storage: wrong shapes and invalid entries are dropped', () => {
+      const bad = JSON.stringify({ version: 1, history: [sample(), { wpm: 'fast' }, null, 5], bests: { x: 'nope' } });
+      const storage = createStorage(memoryBacking({ [DATA_STORAGE_KEY]: bad }));
+      equal(storage.getHistory().length, 1); equal(storage.getPersonalBests().length, 0);
+    });
+    test('storage: unknown version is ignored', () => {
+      const storage = createStorage(memoryBacking({ [DATA_STORAGE_KEY]: JSON.stringify({ version: 99, history: [sample()], bests: {} }) }));
+      equal(storage.getHistory().length, 0);
+    });
+    test('storage: a store that throws on write does not crash', () => {
+      const failing = { persistent: true, store: { getItem: () => null, setItem: () => { throw new Error('quota'); }, removeItem() {} } };
+      const storage = createStorage(failing);
+      storage.recordResult(sample());
+      equal(storage.isPersistent(), false);
+    });
+    test('storage: invalid saved settings fall back to defaults', () => {
+      const storage = createStorage(memoryBacking({ 'mingotype:settings': JSON.stringify({ settings: { mode: 'banana', amounts: { time: 7 } } }) }));
+      const settings = storage.loadSettings();
+      equal(settings.mode, 'time'); equal(settings.amounts.time, 30);
+    });
+
+    summarize();
+  </script>
+</body>
+</html>
