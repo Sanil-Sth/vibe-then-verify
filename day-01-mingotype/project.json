@@ -26,5 +26,5 @@
   "demo": null,
   "learned": "Keeping the typing logic separate from the screen made the scoring testable, and running the app in a real browser found bugs that unit tests could not.",
   "date": "2026-12-09",
-  "status": "in-progress"
+  "status": "shipped"
 }

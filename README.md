@@ -9,11 +9,11 @@ Vibe coding makes it easy to ship things you don't understand. This repo is the 
 ## Progress
 
 <!-- PROGRESS:START -->
-**0 / 30 shipped**
+**1 / 30 shipped**
 
 | Day | Project | What it does | Size | Stack | Links | Status | Learned |
 |---|---|---|---|---|---|---|---|
-| 1 | [Mingotype](day-01-mingotype) | A calm, flamingo-themed typing test with time, words, quote and zen modes, a results chart, personal bests and history. | Light | HTML, CSS, JavaScript (ES modules), Canvas 2D, localStorage, Vercel (static hosting) | [Live](https://mingotype.vercel.app) · [Docs](day-01-mingotype/docs/HOW_IT_WORKS.md) | 🚧 in progress | Keeping the typing logic separate from the screen made the scoring testable, and running the app in a real browser found bugs that unit tests could not. |
+| 1 | [Mingotype](day-01-mingotype) | A calm, flamingo-themed typing test with time, words, quote and zen modes, a results chart, personal bests and history. | Light | HTML, CSS, JavaScript (ES modules), Canvas 2D, localStorage, Vercel (static hosting) | [Live](https://mingotype.vercel.app) · [Docs](day-01-mingotype/docs/HOW_IT_WORKS.md) | ✅ shipped | Keeping the typing logic separate from the screen made the scoring testable, and running the app in a real browser found bugs that unit tests could not. |
 <!-- PROGRESS:END -->
 
 *This table is generated from each project's `project.json`. Don't edit it by hand.*
