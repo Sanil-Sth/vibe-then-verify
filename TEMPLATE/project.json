@@ -1,15 +1,6 @@
 {
-  "day": 0,
-  "title": "",
+  "title": "{{TITLE}}",
   "summary": "",
-  "type": "web-static",
-  "tier": "standard",
-  "stack": [],
-  "tags": [],
-  "ai_tools": [],
-  "live_url": null,
-  "demo": null,
-  "learned": "",
-  "date": "",
-  "status": "planned"
+  "link": "",
+  "shipped": false
 }

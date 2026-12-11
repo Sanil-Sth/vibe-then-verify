@@ -1,35 +1,25 @@
 # {{TITLE}}
 
-> Day {{DAY}} of [Vibe, Then Verify](../README.md)
+<one line: what it is>
 
-[[TODO]] One sentence: what this does and who it is for.
+![Screenshot](screenshot.png)
 
-![Screenshot](docs/screenshot.png)
-
-**Live demo:** [[TODO]] (or write "n/a, see demo link in project.json")
-
-## What it does
-
-[[TODO]]
+**Live:** <link> · Built with <AI tool> · ~<hours>h · ~<number> prompts
 
 ## Run it
 
-From a fresh clone:
-
 ```bash
-[[TODO]] install and run commands
+<commands to run it from a fresh clone>
 ```
 
-## Tech stack
+## How it works
 
-[[TODO]]
+<The stack, and the key idea or algorithm in a few plain sentences.>
 
-## Read more
+## Prompts
 
-- [PRD](prompts/01-PRD.md) · [TRD](prompts/02-TRD.md) · [Prompts used](prompts/03-PROMPTS.md) · [Reflection](prompts/04-REFLECTION.md)
-- [How it works](docs/HOW_IT_WORKS.md)
-- [Explain-back test](docs/EXPLAIN_BACK.md)
+<The main prompts I used, in order. Rough is fine. Failures are welcome.>
 
-## Known limitations
+## Limits
 
-[[TODO]]
+<What it doesn't do. Optional.>
