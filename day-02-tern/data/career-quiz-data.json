@@ -1,0 +1,2712 @@
+{
+ "meta": {
+  "title": "IT career matcher data (working name: Disha or Bato)",
+  "version": 1,
+  "traits_scale": "career profile values are 0-4",
+  "answer_format": "scenario/choice: pick an option id; scale: integer 1-5",
+  "levels": {
+   "level1": "all 30 questions with pool=core",
+   "level2_3": "30 questions each, chosen from pool=deep by the adaptive picker"
+  }
+ },
+ "traits": [
+  {
+   "id": "build",
+   "name": "Building products",
+   "description": "Enjoys making things people use and seeing them work"
+  },
+  {
+   "id": "visual",
+   "name": "Visual and design sense",
+   "description": "Cares about look, feel and how people experience a screen"
+  },
+  {
+   "id": "logic",
+   "name": "Deep problem solving",
+   "description": "Algorithms, hard puzzles, thinking in abstractions"
+  },
+  {
+   "id": "data",
+   "name": "Data and maths",
+   "description": "Patterns, statistics, numbers, turning data into insight"
+  },
+  {
+   "id": "systems",
+   "name": "Systems and infrastructure",
+   "description": "How computers, servers, networks and operating systems run"
+  },
+  {
+   "id": "security",
+   "name": "Security mindset",
+   "description": "Thinking like an attacker or a defender"
+  },
+  {
+   "id": "hardware",
+   "name": "Hardware and devices",
+   "description": "Physical devices, circuits, sensors, low-level code"
+  },
+  {
+   "id": "people",
+   "name": "People and communication",
+   "description": "Clients, users, teaching, explaining, listening"
+  },
+  {
+   "id": "organize",
+   "name": "Planning and coordination",
+   "description": "Processes, schedules, requirements, keeping work on track"
+  },
+  {
+   "id": "detail",
+   "name": "Precision and care",
+   "description": "Careful checking, edge cases, reliability"
+  },
+  {
+   "id": "explore",
+   "name": "Exploration",
+   "description": "Comfortable with the unknown, enjoys new techniques and experiments"
+  },
+  {
+   "id": "remote",
+   "name": "Remote and global work",
+   "description": "Appeal of working for foreign clients or remotely"
+  },
+  {
+   "id": "stability",
+   "name": "Stability",
+   "description": "Prefers secure, established employers and predictable work"
+  },
+  {
+   "id": "pay",
+   "name": "Pay priority",
+   "description": "How much income matters early on"
+  },
+  {
+   "id": "pressure",
+   "name": "Pressure tolerance",
+   "description": "Comfortable with on-call duty, deadlines, high-stakes systems"
+  }
+ ],
+ "careers": [
+  {
+   "id": "frontend",
+   "name": "Frontend Developer",
+   "group": "Web and mobile apps",
+   "summary": "Builds the part of websites and web apps that people see and click.",
+   "profile": {
+    "build": 4,
+    "visual": 4,
+    "logic": 2,
+    "data": 0,
+    "systems": 0,
+    "security": 0,
+    "hardware": 0,
+    "people": 2,
+    "organize": 1,
+    "detail": 3,
+    "explore": 2,
+    "remote": 3,
+    "stability": 2,
+    "pay": 2,
+    "pressure": 1
+   },
+   "confidence": "high",
+   "evidence": "Web development is among Merojob's top in-demand IT jobs for 2026; listed range NPR 35,000-150,000+/month"
+  },
+  {
+   "id": "backend",
+   "name": "Backend Developer",
+   "group": "Web and mobile apps",
+   "summary": "Builds the servers, databases and APIs behind apps.",
+   "profile": {
+    "build": 3,
+    "visual": 0,
+    "logic": 4,
+    "data": 2,
+    "systems": 2,
+    "security": 1,
+    "hardware": 0,
+    "people": 1,
+    "organize": 1,
+    "detail": 3,
+    "explore": 2,
+    "remote": 3,
+    "stability": 2,
+    "pay": 3,
+    "pressure": 2
+   },
+   "confidence": "high",
+   "evidence": "Software development listed by Merojob as top role; range NPR 40,000-200,000+/month"
+  },
+  {
+   "id": "fullstack",
+   "name": "Full-Stack Developer",
+   "group": "Web and mobile apps",
+   "summary": "Works on both the visible side and the server side of a product.",
+   "profile": {
+    "build": 4,
+    "visual": 2,
+    "logic": 3,
+    "data": 1,
+    "systems": 1,
+    "security": 1,
+    "hardware": 0,
+    "people": 2,
+    "organize": 2,
+    "detail": 3,
+    "explore": 3,
+    "remote": 4,
+    "stability": 2,
+    "pay": 3,
+    "pressure": 2
+   },
+   "confidence": "high",
+   "evidence": "MERN-style JavaScript stacks named as most in-demand; strong fit for outsourcing agencies"
+  },
+  {
+   "id": "mobile",
+   "name": "Mobile App Developer",
+   "group": "Web and mobile apps",
+   "summary": "Builds Android and iOS apps (Flutter, React Native, native).",
+   "profile": {
+    "build": 4,
+    "visual": 3,
+    "logic": 3,
+    "data": 0,
+    "systems": 1,
+    "security": 0,
+    "hardware": 1,
+    "people": 2,
+    "organize": 1,
+    "detail": 3,
+    "explore": 2,
+    "remote": 3,
+    "stability": 2,
+    "pay": 3,
+    "pressure": 1
+   },
+   "confidence": "high",
+   "evidence": "Kumari Job: mobile development one of the fastest-growing skills; most Nepali users browse on phones"
+  },
+  {
+   "id": "uiux",
+   "name": "UI/UX Designer",
+   "group": "Design and product",
+   "summary": "Designs how products look and feel, based on how people actually use them.",
+   "profile": {
+    "build": 2,
+    "visual": 4,
+    "logic": 1,
+    "data": 1,
+    "systems": 0,
+    "security": 0,
+    "hardware": 0,
+    "people": 4,
+    "organize": 2,
+    "detail": 2,
+    "explore": 3,
+    "remote": 3,
+    "stability": 2,
+    "pay": 2,
+    "pressure": 1
+   },
+   "confidence": "medium",
+   "evidence": "Product design agencies and freelancers active; agencies like EBpearls employ UI/UX designers"
+  },
+  {
+   "id": "game",
+   "name": "Game Developer",
+   "group": "Web and mobile apps",
+   "summary": "Builds games and interactive simulations.",
+   "profile": {
+    "build": 4,
+    "visual": 3,
+    "logic": 4,
+    "data": 1,
+    "systems": 1,
+    "security": 0,
+    "hardware": 0,
+    "people": 2,
+    "organize": 1,
+    "detail": 3,
+    "explore": 4,
+    "remote": 3,
+    "stability": 1,
+    "pay": 2,
+    "pressure": 2
+   },
+   "confidence": "low",
+   "evidence": "Not verified in this research; local market likely small, more freelance and outsourcing. Treat as exploratory"
+  },
+  {
+   "id": "qa",
+   "name": "QA / Test Automation Engineer",
+   "group": "Quality and reliability",
+   "summary": "Finds bugs before users do, and writes automated tests.",
+   "profile": {
+    "build": 1,
+    "visual": 1,
+    "logic": 2,
+    "data": 0,
+    "systems": 1,
+    "security": 1,
+    "hardware": 0,
+    "people": 2,
+    "organize": 3,
+    "detail": 4,
+    "explore": 1,
+    "remote": 3,
+    "stability": 3,
+    "pay": 2,
+    "pressure": 1
+   },
+   "confidence": "high",
+   "evidence": "Active hiring at F1Soft, EBpearls, UXCam; Kumari Job says QA roles open to freshers"
+  },
+  {
+   "id": "devops",
+   "name": "DevOps / Cloud Engineer",
+   "group": "Infrastructure and security",
+   "summary": "Automates how software is built, deployed and kept running in the cloud.",
+   "profile": {
+    "build": 1,
+    "visual": 0,
+    "logic": 3,
+    "data": 1,
+    "systems": 4,
+    "security": 2,
+    "hardware": 1,
+    "people": 2,
+    "organize": 3,
+    "detail": 3,
+    "explore": 3,
+    "remote": 4,
+    "stability": 2,
+    "pay": 4,
+    "pressure": 3
+   },
+   "confidence": "high",
+   "evidence": "Merojob range NPR 80,000-350,000+/month; AWS appears in 20% of jobs on one skills tracker"
+  },
+  {
+   "id": "pentest",
+   "name": "Penetration Tester",
+   "group": "Infrastructure and security",
+   "summary": "Ethically hacks systems to find weaknesses before criminals do.",
+   "profile": {
+    "build": 1,
+    "visual": 0,
+    "logic": 4,
+    "data": 1,
+    "systems": 3,
+    "security": 4,
+    "hardware": 1,
+    "people": 1,
+    "organize": 1,
+    "detail": 4,
+    "explore": 4,
+    "remote": 3,
+    "stability": 1,
+    "pay": 4,
+    "pressure": 3
+   },
+   "confidence": "medium",
+   "evidence": "Cybersecurity listed with NPR 60,000-300,000+/month on Merojob; pentest-specific local openings not verified"
+  },
+  {
+   "id": "soc",
+   "name": "SOC / Security Analyst",
+   "group": "Infrastructure and security",
+   "summary": "Watches for attacks, investigates alerts and responds to incidents.",
+   "profile": {
+    "build": 0,
+    "visual": 0,
+    "logic": 3,
+    "data": 3,
+    "systems": 3,
+    "security": 4,
+    "hardware": 0,
+    "people": 2,
+    "organize": 3,
+    "detail": 4,
+    "explore": 2,
+    "remote": 2,
+    "stability": 3,
+    "pay": 3,
+    "pressure": 4
+   },
+   "confidence": "medium",
+   "evidence": "Banks and fintech need security staff (ISO 27001 mentioned by eSewa); role-specific listings not verified"
+  },
+  {
+   "id": "network",
+   "name": "Network Engineer / NOC",
+   "group": "Infrastructure and security",
+   "summary": "Runs the networks of ISPs, telecoms and companies.",
+   "profile": {
+    "build": 0,
+    "visual": 0,
+    "logic": 2,
+    "data": 0,
+    "systems": 4,
+    "security": 2,
+    "hardware": 3,
+    "people": 2,
+    "organize": 3,
+    "detail": 3,
+    "explore": 1,
+    "remote": 1,
+    "stability": 4,
+    "pay": 2,
+    "pressure": 4
+   },
+   "confidence": "high",
+   "evidence": "Vianet, WorldLink, Fiberworld hiring NOC and network roles; Kumari Job listings from NPR 15-18K (entry) to 60-80K (mid)"
+  },
+  {
+   "id": "sysadmin",
+   "name": "System Administrator",
+   "group": "Infrastructure and security",
+   "summary": "Keeps servers, user accounts and company IT systems healthy.",
+   "profile": {
+    "build": 0,
+    "visual": 0,
+    "logic": 2,
+    "data": 0,
+    "systems": 4,
+    "security": 2,
+    "hardware": 2,
+    "people": 2,
+    "organize": 3,
+    "detail": 3,
+    "explore": 1,
+    "remote": 2,
+    "stability": 4,
+    "pay": 2,
+    "pressure": 3
+   },
+   "confidence": "medium",
+   "evidence": "Common in banks, colleges and enterprises; fewer detailed listings found"
+  },
+  {
+   "id": "dba",
+   "name": "Database Administrator",
+   "group": "Infrastructure and security",
+   "summary": "Looks after databases: speed, backups, safety and reliability.",
+   "profile": {
+    "build": 0,
+    "visual": 0,
+    "logic": 3,
+    "data": 3,
+    "systems": 3,
+    "security": 2,
+    "hardware": 0,
+    "people": 1,
+    "organize": 3,
+    "detail": 4,
+    "explore": 1,
+    "remote": 2,
+    "stability": 4,
+    "pay": 3,
+    "pressure": 3
+   },
+   "confidence": "medium",
+   "evidence": "Needed by banks and fintech; role-specific listings not verified"
+  },
+  {
+   "id": "data_analyst",
+   "name": "Data Analyst / BI",
+   "group": "Data and AI",
+   "summary": "Turns business data into reports, dashboards and decisions (SQL, Excel, Power BI).",
+   "profile": {
+    "build": 1,
+    "visual": 2,
+    "logic": 2,
+    "data": 4,
+    "systems": 0,
+    "security": 0,
+    "hardware": 0,
+    "people": 3,
+    "organize": 3,
+    "detail": 3,
+    "explore": 2,
+    "remote": 3,
+    "stability": 3,
+    "pay": 3,
+    "pressure": 1
+   },
+   "confidence": "high",
+   "evidence": "Merojob range NPR 50,000-250,000+/month for data analyst / scientist roles; employers include fintech, telecom, banks"
+  },
+  {
+   "id": "data_eng",
+   "name": "Data Engineer",
+   "group": "Data and AI",
+   "summary": "Builds the pipelines that collect, clean and move data reliably.",
+   "profile": {
+    "build": 2,
+    "visual": 0,
+    "logic": 3,
+    "data": 4,
+    "systems": 3,
+    "security": 1,
+    "hardware": 0,
+    "people": 1,
+    "organize": 3,
+    "detail": 3,
+    "explore": 2,
+    "remote": 3,
+    "stability": 3,
+    "pay": 4,
+    "pressure": 2
+   },
+   "confidence": "medium",
+   "evidence": "Data roles at eSewa, Daraz, telecoms and outsourcing firms; title-specific listings not counted"
+  },
+  {
+   "id": "data_sci",
+   "name": "Data Scientist",
+   "group": "Data and AI",
+   "summary": "Uses statistics and machine learning to answer questions and make predictions.",
+   "profile": {
+    "build": 1,
+    "visual": 1,
+    "logic": 4,
+    "data": 4,
+    "systems": 1,
+    "security": 0,
+    "hardware": 0,
+    "people": 2,
+    "organize": 2,
+    "detail": 3,
+    "explore": 4,
+    "remote": 3,
+    "stability": 2,
+    "pay": 4,
+    "pressure": 1
+   },
+   "confidence": "medium",
+   "evidence": "Included with data roles on Merojob; many local openings ask for experience"
+  },
+  {
+   "id": "ml_eng",
+   "name": "Machine Learning Engineer",
+   "group": "Data and AI",
+   "summary": "Trains, tests and deploys machine learning models.",
+   "profile": {
+    "build": 2,
+    "visual": 0,
+    "logic": 4,
+    "data": 4,
+    "systems": 2,
+    "security": 0,
+    "hardware": 0,
+    "people": 1,
+    "organize": 2,
+    "detail": 3,
+    "explore": 4,
+    "remote": 3,
+    "stability": 2,
+    "pay": 4,
+    "pressure": 2
+   },
+   "confidence": "high",
+   "evidence": "Fusemachines, CloudFactory, eSewa hiring; most listings ask 5+ years. Freelance-market estimates NPR 30-50K beginner, 50-80K junior"
+  },
+  {
+   "id": "llm_eng",
+   "name": "AI / LLM Application Engineer",
+   "group": "Data and AI",
+   "summary": "Builds AI assistants, agents and tools on top of language models.",
+   "profile": {
+    "build": 4,
+    "visual": 1,
+    "logic": 3,
+    "data": 3,
+    "systems": 1,
+    "security": 1,
+    "hardware": 0,
+    "people": 2,
+    "organize": 2,
+    "detail": 3,
+    "explore": 4,
+    "remote": 4,
+    "stability": 1,
+    "pay": 3,
+    "pressure": 2
+   },
+   "confidence": "medium",
+   "evidence": "Emerging: Dolphin Dive listing mentions building AI agents and copilots; freelancers advertise LLM and RAG work"
+  },
+  {
+   "id": "embedded",
+   "name": "Embedded / IoT Engineer",
+   "group": "Hardware and devices",
+   "summary": "Programs devices: sensors, microcontrollers and connected products.",
+   "profile": {
+    "build": 3,
+    "visual": 0,
+    "logic": 4,
+    "data": 1,
+    "systems": 3,
+    "security": 1,
+    "hardware": 4,
+    "people": 1,
+    "organize": 2,
+    "detail": 4,
+    "explore": 3,
+    "remote": 2,
+    "stability": 2,
+    "pay": 3,
+    "pressure": 1
+   },
+   "confidence": "medium",
+   "evidence": "Nepal Digital Systems, Higain Labs, Yatri Motorcycles hiring; embedded Linux listing NPR 100-150K/month mid-level; few openings"
+  },
+  {
+   "id": "fintech",
+   "name": "Fintech / Payments Engineer",
+   "group": "Business and enterprise",
+   "summary": "Builds secure software for wallets, banks and payment networks.",
+   "profile": {
+    "build": 3,
+    "visual": 0,
+    "logic": 4,
+    "data": 2,
+    "systems": 3,
+    "security": 3,
+    "hardware": 0,
+    "people": 2,
+    "organize": 3,
+    "detail": 4,
+    "explore": 2,
+    "remote": 2,
+    "stability": 4,
+    "pay": 4,
+    "pressure": 4
+   },
+   "confidence": "high",
+   "evidence": "eSewa/F1Soft/Fonepay and Khalti are major employers; strong local demand for developers"
+  },
+  {
+   "id": "ba",
+   "name": "Business Analyst",
+   "group": "Business and enterprise",
+   "summary": "Bridges business needs and software teams by defining what to build.",
+   "profile": {
+    "build": 1,
+    "visual": 1,
+    "logic": 2,
+    "data": 3,
+    "systems": 0,
+    "security": 0,
+    "hardware": 0,
+    "people": 4,
+    "organize": 4,
+    "detail": 3,
+    "explore": 2,
+    "remote": 2,
+    "stability": 3,
+    "pay": 2,
+    "pressure": 1
+   },
+   "confidence": "medium",
+   "evidence": "Nepa Works and other firms list business analyst roles; mostly senior listings found"
+  },
+  {
+   "id": "pm",
+   "name": "Product Manager",
+   "group": "Design and product",
+   "summary": "Decides what the product should do and why, and guides the team.",
+   "profile": {
+    "build": 2,
+    "visual": 2,
+    "logic": 2,
+    "data": 2,
+    "systems": 0,
+    "security": 0,
+    "hardware": 0,
+    "people": 4,
+    "organize": 4,
+    "detail": 2,
+    "explore": 3,
+    "remote": 3,
+    "stability": 2,
+    "pay": 3,
+    "pressure": 2
+   },
+   "confidence": "low",
+   "evidence": "Common at product companies; specific Nepal listings not verified"
+  },
+  {
+   "id": "it_pm",
+   "name": "IT Project Manager",
+   "group": "Business and enterprise",
+   "summary": "Plans timelines, budgets and people to deliver IT projects.",
+   "profile": {
+    "build": 0,
+    "visual": 0,
+    "logic": 1,
+    "data": 1,
+    "systems": 1,
+    "security": 0,
+    "hardware": 0,
+    "people": 4,
+    "organize": 4,
+    "detail": 2,
+    "explore": 1,
+    "remote": 2,
+    "stability": 4,
+    "pay": 3,
+    "pressure": 3
+   },
+   "confidence": "low",
+   "evidence": "NEC lists ICT Project Manager as a graduate outcome; hiring detail not verified"
+  },
+  {
+   "id": "erp",
+   "name": "ERP / Core Banking Consultant",
+   "group": "Business and enterprise",
+   "summary": "Sets up and customizes business software for banks and companies.",
+   "profile": {
+    "build": 1,
+    "visual": 0,
+    "logic": 2,
+    "data": 2,
+    "systems": 2,
+    "security": 1,
+    "hardware": 0,
+    "people": 4,
+    "organize": 3,
+    "detail": 3,
+    "explore": 1,
+    "remote": 1,
+    "stability": 4,
+    "pay": 3,
+    "pressure": 2
+   },
+   "confidence": "medium",
+   "evidence": "RKCNL iTech hiring for ERP and Core Banking Systems work"
+  },
+  {
+   "id": "support",
+   "name": "IT Support Engineer",
+   "group": "Quality and reliability",
+   "summary": "Helps users fix computer, network and software problems.",
+   "profile": {
+    "build": 0,
+    "visual": 0,
+    "logic": 1,
+    "data": 0,
+    "systems": 3,
+    "security": 1,
+    "hardware": 2,
+    "people": 4,
+    "organize": 2,
+    "detail": 2,
+    "explore": 1,
+    "remote": 1,
+    "stability": 3,
+    "pay": 1,
+    "pressure": 2
+   },
+   "confidence": "medium",
+   "evidence": "Classic Tech advises entry via technical support roles; Nucamp lists junior cloud support at NPR 35,000-80,000/month"
+  },
+  {
+   "id": "educator",
+   "name": "IT Educator / Researcher",
+   "group": "Business and enterprise",
+   "summary": "Teaches computing or does research at a college or institute.",
+   "profile": {
+    "build": 1,
+    "visual": 0,
+    "logic": 3,
+    "data": 2,
+    "systems": 1,
+    "security": 0,
+    "hardware": 0,
+    "people": 4,
+    "organize": 3,
+    "detail": 2,
+    "explore": 4,
+    "remote": 1,
+    "stability": 4,
+    "pay": 1,
+    "pressure": 0
+   },
+   "confidence": "low",
+   "evidence": "Colleges and training institutes hire IT lecturers; not researched in detail"
+  }
+ ],
+ "questions": [
+  {
+   "id": "c01",
+   "pool": "core",
+   "type": "scenario",
+   "text": "Your college club needs a website for its big event. Which part would you grab?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Make it look great: layout, colours, small animations",
+     "w": {
+      "visual": 2,
+      "build": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Make it work: database, login and registration logic",
+     "w": {
+      "logic": 2,
+      "detail": 1,
+      "visual": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "pool": "core",
+   "type": "scenario",
+   "text": "A feature breaks the night before a demo. You would rather...",
+   "options": [
+    {
+     "id": "a",
+     "label": "Dig through the code and logs until you find the cause",
+     "w": {
+      "logic": 2,
+      "detail": 2,
+      "pressure": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Talk to the team, decide what to cut and keep everyone calm",
+     "w": {
+      "people": 2,
+      "organize": 2,
+      "pressure": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "pool": "core",
+   "type": "scenario",
+   "text": "You get a messy spreadsheet of 10,000 exam results. You would rather...",
+   "options": [
+    {
+     "id": "a",
+     "label": "Look for patterns: who improved, who dropped, and why",
+     "w": {
+      "data": 2,
+      "explore": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Skip it and build a tool other people can use",
+     "w": {
+      "build": 2,
+      "data": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "pool": "core",
+   "type": "scenario",
+   "text": "Free weekend. Which sounds more fun?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Build a small app or game and show your friends",
+     "w": {
+      "build": 2,
+      "visual": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Set up a home server and fiddle with Linux and networking",
+     "w": {
+      "systems": 2,
+      "hardware": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "pool": "core",
+   "type": "scenario",
+   "text": "Someone says 'this system is totally secure'. Your first reaction?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Challenge accepted: let me try to break it",
+     "w": {
+      "security": 2,
+      "explore": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Good. Now let's build the next feature",
+     "w": {
+      "build": 2,
+      "security": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "pool": "core",
+   "type": "scenario",
+   "text": "In a group project you naturally become the person who...",
+   "options": [
+    {
+     "id": "a",
+     "label": "Plans tasks, sets deadlines and checks progress",
+     "w": {
+      "organize": 2,
+      "people": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Disappears into the code and delivers a working module",
+     "w": {
+      "logic": 1,
+      "build": 1,
+      "organize": -1,
+      "people": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "pool": "core",
+   "type": "scenario",
+   "text": "You would rather spend a day...",
+   "options": [
+    {
+     "id": "a",
+     "label": "Reading a paper on a new technique and trying to reproduce it",
+     "w": {
+      "explore": 2,
+      "logic": 1,
+      "data": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Shipping a polished feature that real users touch tomorrow",
+     "w": {
+      "build": 2,
+      "detail": 1,
+      "explore": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "pool": "core",
+   "type": "scenario",
+   "text": "Which problem feels more satisfying to solve?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Making a slow program ten times faster",
+     "w": {
+      "logic": 2,
+      "systems": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Making a confusing screen easy for anyone to use",
+     "w": {
+      "visual": 2,
+      "people": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "pool": "core",
+   "type": "scenario",
+   "text": "A client in Australia offers you remote work at a good rate. Your honest feeling?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Great. Working for foreign clients from Nepal is my kind of plan",
+     "w": {
+      "remote": 2,
+      "pay": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "I would prefer a stable job with a known local company",
+     "w": {
+      "stability": 2,
+      "remote": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "pool": "core",
+   "type": "scenario",
+   "text": "If something goes down at 2 AM, you would rather...",
+   "options": [
+    {
+     "id": "a",
+     "label": "Be the person who gets alerted and fixes it",
+     "w": {
+      "pressure": 2,
+      "systems": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Have a job where nights are for sleeping",
+     "w": {
+      "pressure": -2,
+      "stability": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "pool": "core",
+   "type": "scenario",
+   "text": "Which sounds more like you at work?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Test everything twice; edge cases are interesting",
+     "w": {
+      "detail": 2
+     }
+    },
+    {
+     "id": "b",
+     "label": "Move fast and get something working first, polish later",
+     "w": {
+      "detail": -1,
+      "build": 1,
+      "explore": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "pool": "core",
+   "type": "scenario",
+   "text": "You would rather explain a technical idea to...",
+   "options": [
+    {
+     "id": "a",
+     "label": "A client or manager, in simple words",
+     "w": {
+      "people": 2,
+      "organize": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "A teammate who knows the tools, in full technical detail",
+     "w": {
+      "people": -1,
+      "logic": 1,
+      "detail": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "pool": "core",
+   "type": "scenario",
+   "text": "Which product would you be prouder to have worked on?",
+   "options": [
+    {
+     "id": "a",
+     "label": "A mobile wallet that millions of Nepalis use every day",
+     "w": {
+      "detail": 1,
+      "security": 1,
+      "stability": 1,
+      "pressure": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "An experimental AI tool nobody has seen before",
+     "w": {
+      "explore": 2,
+      "data": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "pool": "core",
+   "type": "scenario",
+   "text": "Which is closer to your view for a first job?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Pay matters most: I want strong income early",
+     "w": {
+      "pay": 2
+     }
+    },
+    {
+     "id": "b",
+     "label": "Learning and interesting work matter more, even if pay starts lower",
+     "w": {
+      "explore": 2,
+      "pay": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "pool": "core",
+   "type": "scale",
+   "text": "I enjoy making things look good: spacing, colours, small details.",
+   "w": {
+    "visual": 2,
+    "build": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "c16",
+   "pool": "core",
+   "type": "scale",
+   "text": "Maths and statistics feel fun to me, not just something for exams.",
+   "w": {
+    "data": 2,
+    "logic": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "c17",
+   "pool": "core",
+   "type": "scale",
+   "text": "I like understanding how computers, operating systems and networks work underneath.",
+   "w": {
+    "systems": 2,
+    "logic": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "c18",
+   "pool": "core",
+   "type": "scale",
+   "text": "I like working with physical things: wires, sensors, boards.",
+   "w": {
+    "hardware": 2
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "c19",
+   "pool": "core",
+   "type": "scale",
+   "text": "I get energy from talking to people and understanding what they need.",
+   "w": {
+    "people": 2
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "c20",
+   "pool": "core",
+   "type": "scale",
+   "text": "I am happy doing careful checks again and again to be sure nothing is wrong.",
+   "w": {
+    "detail": 2,
+    "organize": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "c21",
+   "pool": "core",
+   "type": "scale",
+   "text": "Not knowing the answer and having to figure out something new excites me.",
+   "w": {
+    "explore": 2
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "c22",
+   "pool": "core",
+   "type": "scale",
+   "text": "I like thinking like an attacker: where could this go wrong or be misused?",
+   "w": {
+    "security": 2,
+    "explore": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "c23",
+   "pool": "core",
+   "type": "scale",
+   "text": "I like putting things in order: schedules, processes, checklists.",
+   "w": {
+    "organize": 2
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "c24",
+   "pool": "core",
+   "type": "scale",
+   "text": "I would be comfortable working for companies abroad without leaving Nepal.",
+   "w": {
+    "remote": 2
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "c25",
+   "pool": "core",
+   "type": "choice",
+   "text": "After your degree, where would you most like to work?",
+   "options": [
+    {
+     "id": "a",
+     "label": "A product company or startup in Kathmandu",
+     "w": {
+      "build": 1,
+      "explore": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "An outsourcing agency serving foreign clients",
+     "w": {
+      "remote": 1,
+      "build": 1,
+      "pay": 1
+     }
+    },
+    {
+     "id": "c",
+     "label": "A bank, fintech or telecom company",
+     "w": {
+      "stability": 2,
+      "detail": 1,
+      "pressure": 1
+     }
+    },
+    {
+     "id": "d",
+     "label": "Freelancing or remote contracts",
+     "w": {
+      "remote": 2,
+      "explore": 1,
+      "stability": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c26",
+   "pool": "core",
+   "type": "choice",
+   "text": "Which kind of problem would you most like to solve?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Make something people love to use",
+     "w": {
+      "build": 2,
+      "visual": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Find insight hidden in lots of data",
+     "w": {
+      "data": 2,
+      "explore": 1
+     }
+    },
+    {
+     "id": "c",
+     "label": "Keep critical systems running and safe",
+     "w": {
+      "systems": 2,
+      "security": 1,
+      "pressure": 1
+     }
+    },
+    {
+     "id": "d",
+     "label": "Make a machine or device do something new",
+     "w": {
+      "hardware": 2,
+      "build": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c27",
+   "pool": "core",
+   "type": "choice",
+   "text": "Which would you enjoy learning most in the next six months?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Design, Figma and front-end",
+     "w": {
+      "visual": 2,
+      "build": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Linux, networking and cloud",
+     "w": {
+      "systems": 2
+     }
+    },
+    {
+     "id": "c",
+     "label": "Python, statistics and machine learning",
+     "w": {
+      "data": 2,
+      "logic": 1,
+      "explore": 1
+     }
+    },
+    {
+     "id": "d",
+     "label": "Security and ethical hacking",
+     "w": {
+      "security": 2,
+      "explore": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c28",
+   "pool": "core",
+   "type": "choice",
+   "text": "How do you feel about writing documentation, reports and requirement documents?",
+   "options": [
+    {
+     "id": "a",
+     "label": "I like it; clarity matters",
+     "w": {
+      "people": 1,
+      "organize": 1,
+      "detail": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Fine when needed",
+     "w": {
+      "organize": 0
+     }
+    },
+    {
+     "id": "c",
+     "label": "I would rather just code",
+     "w": {
+      "people": -1,
+      "detail": -1,
+      "build": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "c29",
+   "pool": "core",
+   "type": "choice",
+   "text": "In group work, which statement fits you best?",
+   "options": [
+    {
+     "id": "a",
+     "label": "I lead and coordinate",
+     "w": {
+      "organize": 2,
+      "people": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "I design the approach and solve the hard part",
+     "w": {
+      "logic": 2
+     }
+    },
+    {
+     "id": "c",
+     "label": "I make it polished and presentable",
+     "w": {
+      "visual": 2,
+      "detail": 1
+     }
+    },
+    {
+     "id": "d",
+     "label": "I test, review and catch mistakes",
+     "w": {
+      "detail": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "c30",
+   "pool": "core",
+   "type": "choice",
+   "text": "What matters most in your first job?",
+   "options": [
+    {
+     "id": "a",
+     "label": "High pay",
+     "w": {
+      "pay": 2
+     }
+    },
+    {
+     "id": "b",
+     "label": "Job security",
+     "w": {
+      "stability": 2
+     }
+    },
+    {
+     "id": "c",
+     "label": "Learning fast",
+     "w": {
+      "explore": 2
+     }
+    },
+    {
+     "id": "d",
+     "label": "Flexibility and remote work",
+     "w": {
+      "remote": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Building a web app, which half do you love?",
+   "options": [
+    {
+     "id": "a",
+     "label": "The part users see: components, responsiveness, interactions",
+     "w": {
+      "build": 2,
+      "visual": 2
+     }
+    },
+    {
+     "id": "b",
+     "label": "The part users never see: APIs, databases, security rules",
+     "w": {
+      "logic": 2,
+      "systems": 1,
+      "visual": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "A button should feel 'right'. You would rather...",
+   "options": [
+    {
+     "id": "a",
+     "label": "Fine-tune the animation and spacing until it feels perfect",
+     "w": {
+      "visual": 2,
+      "detail": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Make sure the click saves data correctly even if the internet drops",
+     "w": {
+      "logic": 1,
+      "detail": 2,
+      "systems": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "You have an idea for an app. First move?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Sketch the screens on paper or in Figma",
+     "w": {
+      "visual": 2,
+      "people": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Design the data model and API endpoints",
+     "w": {
+      "logic": 2,
+      "systems": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Which would you rather ship?",
+   "options": [
+    {
+     "id": "a",
+     "label": "An Android and iOS app on people's phones",
+     "w": {
+      "build": 2,
+      "visual": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "A web dashboard for a business",
+     "w": {
+      "build": 1,
+      "data": 1,
+      "organize": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I like noticing where real people get confused by an interface, and fixing it.",
+   "w": {
+    "people": 2,
+    "visual": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d06",
+   "pool": "deep",
+   "type": "scale",
+   "text": "Building games or interactive simulations excites me more than business apps.",
+   "w": {
+    "build": 2,
+    "explore": 1,
+    "logic": 1,
+    "stability": -1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d07",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Choose your toolbox",
+   "options": [
+    {
+     "id": "a",
+     "label": "HTML, CSS, JavaScript, React and friends",
+     "w": {
+      "build": 2,
+      "visual": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Python, Django, Node or Laravel with databases",
+     "w": {
+      "logic": 2,
+      "systems": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I would happily spend an hour making a design consistent: fonts, colours, spacing.",
+   "w": {
+    "visual": 2,
+    "detail": 2,
+    "organize": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d09",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "User research: you would rather...",
+   "options": [
+    {
+     "id": "a",
+     "label": "Interview users and watch how they use the product",
+     "w": {
+      "people": 2,
+      "visual": 1,
+      "explore": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Write the code once the requirements are clear",
+     "w": {
+      "logic": 1,
+      "people": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Data task: which feels better?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Build a clean dashboard managers check every morning",
+     "w": {
+      "data": 1,
+      "visual": 1,
+      "people": 1,
+      "build": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Build the pipeline that collects and cleans that data automatically",
+     "w": {
+      "systems": 2,
+      "logic": 1,
+      "data": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "A model gets 20% of predictions wrong. You would rather...",
+   "options": [
+    {
+     "id": "a",
+     "label": "Investigate why, with statistics and experiments",
+     "w": {
+      "data": 2,
+      "explore": 2,
+      "logic": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Make it fast, scalable and reliable in production",
+     "w": {
+      "systems": 2,
+      "detail": 1,
+      "pressure": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I would enjoy reading research papers to learn how new AI methods work.",
+   "w": {
+    "explore": 2,
+    "data": 1,
+    "logic": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d13",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Which excites you more?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Building an AI assistant that calls tools and automates workflows",
+     "w": {
+      "build": 2,
+      "explore": 2
+     }
+    },
+    {
+     "id": "b",
+     "label": "Training a new model from scratch and improving its accuracy",
+     "w": {
+      "data": 2,
+      "logic": 2,
+      "explore": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d14",
+   "pool": "deep",
+   "type": "scale",
+   "text": "SQL queries (joining, grouping, filtering) sound like a satisfying puzzle.",
+   "w": {
+    "data": 2,
+    "detail": 1,
+    "logic": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d15",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "A manager asks 'why did sales drop last month?'",
+   "options": [
+    {
+     "id": "a",
+     "label": "Explore the data and tell a clear story with charts",
+     "w": {
+      "data": 2,
+      "people": 1,
+      "visual": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Build the system that records sales correctly in the first place",
+     "w": {
+      "systems": 1,
+      "logic": 1,
+      "data": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d16",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I am fine spending days cleaning messy data before anything interesting happens.",
+   "w": {
+    "detail": 2,
+    "data": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d17",
+   "pool": "deep",
+   "type": "scale",
+   "text": "Probability, averages and uncertainty interest me.",
+   "w": {
+    "data": 2,
+    "logic": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d18",
+   "pool": "deep",
+   "type": "choice",
+   "text": "Which AI-related work sounds best?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Prompts, tools and agents that do tasks for users",
+     "w": {
+      "build": 1,
+      "explore": 2,
+      "remote": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Training and evaluating models",
+     "w": {
+      "data": 2,
+      "logic": 2
+     }
+    },
+    {
+     "id": "c",
+     "label": "Collecting, cleaning and moving data for AI teams",
+     "w": {
+      "systems": 2,
+      "data": 1
+     }
+    },
+    {
+     "id": "d",
+     "label": "Making AI products pleasant and trustworthy to use",
+     "w": {
+      "visual": 1,
+      "people": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "d19",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I would enjoy turning a vague business question into numbers and a clear recommendation.",
+   "w": {
+    "people": 1,
+    "data": 2,
+    "organize": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d20",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "A server is slow. You would rather...",
+   "options": [
+    {
+     "id": "a",
+     "label": "Dig into logs, CPU and network to find the bottleneck",
+     "w": {
+      "systems": 2,
+      "logic": 1,
+      "detail": 1,
+      "pressure": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Rewrite the application code to make it more efficient",
+     "w": {
+      "logic": 2,
+      "build": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d21",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Which toolbox sounds cooler?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Docker, Kubernetes and CI/CD pipelines",
+     "w": {
+      "systems": 2,
+      "organize": 1,
+      "explore": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Routers, switches, VLANs and firewalls",
+     "w": {
+      "systems": 2,
+      "hardware": 1,
+      "stability": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d22",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Attack or defence?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Think like an attacker and find holes before bad people do",
+     "w": {
+      "security": 2,
+      "explore": 2
+     }
+    },
+    {
+     "id": "b",
+     "label": "Defend: watch alerts, investigate incidents, respond fast",
+     "w": {
+      "security": 2,
+      "detail": 2,
+      "pressure": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "d23",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I like automating boring repetitive tasks with scripts.",
+   "w": {
+    "systems": 1,
+    "logic": 1,
+    "build": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d24",
+   "pool": "deep",
+   "type": "scale",
+   "text": "Reading logs and tracing what happened step by step feels like detective work I would enjoy.",
+   "w": {
+    "detail": 2,
+    "security": 1,
+    "systems": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d25",
+   "pool": "deep",
+   "type": "scale",
+   "text": "Looking after databases (backups, speed, reliability) sounds interesting.",
+   "w": {
+    "data": 1,
+    "detail": 2,
+    "systems": 1,
+    "stability": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d26",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Which certification would you rather chase?",
+   "options": [
+    {
+     "id": "a",
+     "label": "A cloud certification (AWS or Azure)",
+     "w": {
+      "systems": 1,
+      "remote": 1,
+      "pay": 1,
+      "explore": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "A networking certification (CCNA)",
+     "w": {
+      "systems": 2,
+      "stability": 1,
+      "hardware": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d27",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I am comfortable being on call: if alerts fire, I respond even outside office hours.",
+   "w": {
+    "pressure": 2,
+    "systems": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d28",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I would enjoy helping people fix their computer, network or software problems.",
+   "w": {
+    "people": 2,
+    "systems": 1,
+    "hardware": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d29",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Which sounds more exciting?",
+   "options": [
+    {
+     "id": "a",
+     "label": "A capture-the-flag hacking competition",
+     "w": {
+      "security": 2,
+      "explore": 2,
+      "logic": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Cutting a release pipeline from hours to minutes",
+     "w": {
+      "systems": 2,
+      "organize": 1,
+      "build": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d30",
+   "pool": "deep",
+   "type": "scale",
+   "text": "Following rules, audits and compliance checks for security does not bother me.",
+   "w": {
+    "detail": 2,
+    "organize": 1,
+    "stability": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d31",
+   "pool": "deep",
+   "type": "choice",
+   "text": "Which workplace sounds best?",
+   "options": [
+    {
+     "id": "a",
+     "label": "An ISP or telecom: networks of real cables and towers",
+     "w": {
+      "hardware": 1,
+      "systems": 2,
+      "stability": 1,
+      "pressure": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "A cloud and software product team",
+     "w": {
+      "systems": 1,
+      "remote": 1,
+      "pay": 1
+     }
+    },
+    {
+     "id": "c",
+     "label": "A bank or fintech with strict rules",
+     "w": {
+      "stability": 2,
+      "security": 1,
+      "detail": 1
+     }
+    },
+    {
+     "id": "d",
+     "label": "A small agency doing many different projects",
+     "w": {
+      "explore": 1,
+      "build": 1,
+      "stability": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d32",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "You would rather program...",
+   "options": [
+    {
+     "id": "a",
+     "label": "A microcontroller that reads a sensor and drives a motor",
+     "w": {
+      "hardware": 2,
+      "logic": 1,
+      "build": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "A web service handling thousands of requests",
+     "w": {
+      "systems": 1,
+      "logic": 1,
+      "hardware": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d33",
+   "pool": "deep",
+   "type": "scale",
+   "text": "Low-level programming in C, where memory and timing matter, sounds fun.",
+   "w": {
+    "logic": 2,
+    "hardware": 1,
+    "detail": 1,
+    "systems": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d34",
+   "pool": "deep",
+   "type": "scale",
+   "text": "Circuit diagrams, sensors and boards like Arduino or ESP32 interest me.",
+   "w": {
+    "hardware": 2,
+    "explore": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d35",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I would enjoy building a product that is a physical device plus its software.",
+   "w": {
+    "hardware": 2,
+    "build": 2
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d36",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Money systems: which feels more like you?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Making sure every rupee transaction is correct and never lost",
+     "w": {
+      "detail": 2,
+      "security": 1,
+      "stability": 1,
+      "pressure": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Designing exciting new features for the app",
+     "w": {
+      "build": 2,
+      "visual": 1,
+      "explore": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d37",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I stay careful and thorough even when a task is boring, if a mistake could cost people money.",
+   "w": {
+    "detail": 2,
+    "stability": 1,
+    "pressure": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d38",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "A bank wants new software for its branches. You would rather...",
+   "options": [
+    {
+     "id": "a",
+     "label": "Study how the bank works and configure the system to fit",
+     "w": {
+      "people": 2,
+      "organize": 1,
+      "detail": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Write the core code that handles accounts and transfers",
+     "w": {
+      "logic": 2,
+      "detail": 1,
+      "build": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d39",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I am curious how businesses run: accounting, inventory, HR, and how software supports them.",
+   "w": {
+    "people": 1,
+    "organize": 2,
+    "data": 1,
+    "stability": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d40",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I would be comfortable meeting clients in person and listening to their problems.",
+   "w": {
+    "people": 2,
+    "organize": 1,
+    "stability": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d41",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "In a team, you would rather be...",
+   "options": [
+    {
+     "id": "a",
+     "label": "The person who decides what to build and why",
+     "w": {
+      "people": 1,
+      "organize": 2,
+      "explore": 1,
+      "build": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "The person who delivers on time and removes blockers",
+     "w": {
+      "organize": 2,
+      "people": 2,
+      "pressure": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d42",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I enjoy writing clear requirements, user stories or process documents.",
+   "w": {
+    "organize": 2,
+    "detail": 1,
+    "people": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d43",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Which meeting would you actually enjoy?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Talking with customers about what they struggle with",
+     "w": {
+      "people": 2,
+      "explore": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Reviewing a roadmap and timeline with the team",
+     "w": {
+      "organize": 2,
+      "people": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d44",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I like teaching or explaining things to others.",
+   "w": {
+    "people": 2,
+    "explore": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d45",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I could imagine doing research or teaching at a college one day.",
+   "w": {
+    "explore": 2,
+    "people": 1,
+    "stability": 1,
+    "pay": -1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d46",
+   "pool": "deep",
+   "type": "scale",
+   "text": "Eventually I would rather lead people than write code.",
+   "w": {
+    "people": 2,
+    "organize": 2,
+    "build": -1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d47",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Your boss gives you an unclear goal.",
+   "options": [
+    {
+     "id": "a",
+     "label": "Great: I will define it, try small ideas and see what works",
+     "w": {
+      "explore": 2,
+      "organize": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Please clarify first; I like a clear scope",
+     "w": {
+      "organize": 1,
+      "detail": 1,
+      "explore": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d48",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I like planning budgets, timelines and negotiating.",
+   "w": {
+    "organize": 2,
+    "people": 2,
+    "pay": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d49",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Which satisfies you more?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Finding a hidden bug nobody else noticed",
+     "w": {
+      "detail": 2,
+      "explore": 1,
+      "logic": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Shipping a brand new feature",
+     "w": {
+      "build": 2,
+      "detail": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d50",
+   "pool": "deep",
+   "type": "scale",
+   "text": "When I use an app I notice small bugs and inconsistencies right away.",
+   "w": {
+    "detail": 2,
+    "visual": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d51",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I would enjoy writing scripts that automatically check software for problems.",
+   "w": {
+    "detail": 2,
+    "logic": 1,
+    "systems": 1,
+    "organize": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d52",
+   "pool": "deep",
+   "type": "choice",
+   "text": "Which outcome would feel like success in five years?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Working remotely for a global company",
+     "w": {
+      "remote": 2,
+      "pay": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "A senior role at a respected Nepali company",
+     "w": {
+      "stability": 2,
+      "organize": 1
+     }
+    },
+    {
+     "id": "c",
+     "label": "Running my own product or startup",
+     "w": {
+      "explore": 2,
+      "build": 1,
+      "stability": -2
+     }
+    },
+    {
+     "id": "d",
+     "label": "A Master's or PhD abroad, then deciding",
+     "w": {
+      "explore": 1,
+      "data": 1,
+      "stability": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d53",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Two offers. Which one?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Higher pay, long hours and pressure",
+     "w": {
+      "pay": 2,
+      "pressure": 2
+     }
+    },
+    {
+     "id": "b",
+     "label": "Lower pay, calm hours",
+     "w": {
+      "pay": -1,
+      "pressure": -2,
+      "stability": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d54",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I am comfortable constantly relearning tools because tech changes fast.",
+   "w": {
+    "explore": 2,
+    "remote": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d55",
+   "pool": "deep",
+   "type": "scenario",
+   "text": "Your ideal work rhythm?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Deep focus alone for hours",
+     "w": {
+      "people": -1,
+      "logic": 1,
+      "remote": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "Talking and collaborating through the day",
+     "w": {
+      "people": 2,
+      "organize": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "d56",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I like seeing results quickly, the same day, instead of after months.",
+   "w": {
+    "build": 2,
+    "pressure": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d57",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I would like to go deep in one technical area rather than do a bit of everything.",
+   "w": {
+    "logic": 1,
+    "detail": 1,
+    "systems": 1,
+    "build": -1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d58",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I like a bit of everything: design, backend, deployment. Not just one thing.",
+   "w": {
+    "build": 2,
+    "explore": 1,
+    "visual": 1,
+    "systems": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  },
+  {
+   "id": "d59",
+   "pool": "deep",
+   "type": "choice",
+   "text": "Which side project sounds best?",
+   "options": [
+    {
+     "id": "a",
+     "label": "A budgeting app for friends",
+     "w": {
+      "build": 1,
+      "data": 1
+     }
+    },
+    {
+     "id": "b",
+     "label": "A home weather station with sensors",
+     "w": {
+      "hardware": 2
+     }
+    },
+    {
+     "id": "c",
+     "label": "A chatbot that answers questions about college rules",
+     "w": {
+      "explore": 1,
+      "data": 1,
+      "build": 1
+     }
+    },
+    {
+     "id": "d",
+     "label": "A tool that scans a website for security issues",
+     "w": {
+      "security": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "d60",
+   "pool": "deep",
+   "type": "scale",
+   "text": "I like the idea of building tools that other developers use.",
+   "w": {
+    "logic": 1,
+    "systems": 1,
+    "build": 1,
+    "explore": 1
+   },
+   "scale": {
+    "min": "Not me at all",
+    "max": "Very much me"
+   }
+  }
+ ]
+}
