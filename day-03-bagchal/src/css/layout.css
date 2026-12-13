@@ -1,0 +1,327 @@
+/* layout.css: where things go. Three columns on desktop, one column on a phone.
+ *
+ *   Desktop (900px and wider):   rail | board with player cards | right panel
+ *   Phone:                       opponent card, board, player card, bottom bar
+ *                                (the rail and the right panel fold into a menu drawer)
+ */
+
+/* ---------------------------------------------------------------- Game screen */
+
+.app {
+  display: grid;
+  grid-template-columns: var(--rail-w) minmax(0, 1fr) var(--panel-w);
+  gap: var(--pad);
+  height: 100dvh;
+  padding: var(--pad);
+}
+
+/* Left rail */
+.rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+}
+
+.rail-spacer {
+  flex: 1;
+}
+
+.rail-link {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: none;
+  color: var(--text-muted);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.rail-link:hover:not([aria-disabled="true"]) {
+  background: var(--panel-raised);
+  color: var(--text);
+}
+
+.rail-link[aria-current="page"] {
+  background: var(--panel-raised);
+  color: var(--accent-text);
+}
+
+.rail-link[aria-disabled="true"] {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* Centre: the board and the two player cards.
+ * The column is as wide as the board. The board is as wide as the space allows,
+ * but never so wide that the cards and the board stop fitting on the screen. */
+.stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+}
+
+.board-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  width: min(100%, calc(100dvh - 2 * var(--pad) - 2 * var(--card-h) - var(--turn-h) - 3 * var(--gap)));
+}
+
+.board-wrap {
+  width: 100%;
+  aspect-ratio: 1;
+  position: relative; /* the phone speech bubble is placed over the board */
+}
+
+/* Player cards */
+.player-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: var(--card-h);
+  padding: 0 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+}
+
+/* The side whose turn it is gets an accent edge on its card */
+.player-card.is-active {
+  border-color: var(--accent);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.avatar {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+
+.card-names {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.card-name {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-side {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-left: auto;
+  text-align: right;
+  font-size: var(--text-sm);
+  line-height: 1.3;
+}
+
+.card-status {
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.card-counts {
+  color: var(--text-muted);
+}
+
+.card-menu {
+  display: none; /* only on a phone */
+  flex: none;
+}
+
+/* The bar under the board: whose move it is, or how the game ended */
+.turn-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: var(--turn-h);
+  padding: 0 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.25;
+}
+
+/* Pass and play: two people share one screen, so the bar says loudly who moves. */
+.turn-bar.is-loud {
+  background: var(--accent);
+  border-color: transparent;
+  color: var(--accent-ink);
+}
+
+.turn-bar-text {
+  min-width: 0;
+}
+
+.turn-bar-actions {
+  display: flex;
+  flex: none;
+  gap: 8px;
+}
+
+/* Right panel */
+.side-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  min-height: 0;
+}
+
+.move-list-card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  padding: 14px 16px;
+}
+
+.move-list-card h2 {
+  margin-bottom: 8px;
+}
+
+.move-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  color: var(--text-muted);
+}
+
+.move-list li {
+  padding: 2px 0;
+}
+
+.move-list li:last-child {
+  color: var(--text);
+}
+
+.move-list-empty {
+  color: var(--text-muted);
+}
+
+.panel-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Phone bottom bar and menu drawer */
+.bottom-bar {
+  display: none;
+}
+
+.drawer {
+  width: min(340px, 88vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0 0 0 auto;
+  padding: var(--pad);
+  border: 0;
+  border-left: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+}
+
+.drawer[open] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+.drawer::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.drawer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.drawer .move-list-card {
+  padding: 12px 0 0;
+  background: none;
+  border: 0;
+  border-top: 1px solid var(--border);
+  border-radius: 0;
+}
+
+/* ---------------------------------------------------------------- Phone */
+
+@media (max-width: 899px) {
+  .app {
+    grid-template-columns: minmax(0, 1fr);
+    height: auto;
+    min-height: 100dvh;
+    padding: 12px var(--pad) calc(var(--bar-h) + 12px);
+  }
+
+  .rail,
+  .side-panel {
+    display: none;
+  }
+
+  .stage {
+    align-items: flex-start;
+  }
+
+  .board-column {
+    width: min(100%, calc(100dvh - 24px - var(--bar-h) - 12px - 2 * var(--card-h) - var(--turn-h) - 3 * var(--gap)));
+    /* never narrower than a usable board, even on a very short screen */
+    min-width: min(100%, 260px);
+  }
+
+  .card-menu {
+    display: inline-flex;
+  }
+
+  .bottom-bar {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    gap: 8px;
+    height: var(--bar-h);
+    padding: 10px var(--pad);
+    background: var(--panel);
+    border-top: 1px solid var(--border);
+  }
+
+  .bottom-bar .btn {
+    flex: 1;
+    min-width: 0;
+    padding: 0 8px;
+  }
+}

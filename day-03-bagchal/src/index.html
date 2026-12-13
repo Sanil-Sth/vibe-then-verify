@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Bagchal</title>
+    <meta name="description" content="Bagchal, the tigers and goats board game from Nepal. Play against Raju or Baje, or with a friend." />
+
+    <link rel="icon" type="image/png" href="img/favicon.png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+    <!-- Mukta covers Latin and Devanagari in one family. This is the only network request the game makes. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/board.css" />
+    <link rel="stylesheet" href="css/screens.css" />
+
+    <!-- Runs before the page is drawn, so the right theme is there from the first frame.
+         Uses a saved choice if there is one, otherwise the device setting. -->
+    <script>
+      (function () {
+        var theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        try {
+          var saved = JSON.parse(localStorage.getItem("bagchal.settings"));
+          if (saved && (saved.theme === "light" || saved.theme === "dark")) theme = saved.theme;
+        } catch (e) {}
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>Bagchal needs JavaScript to run.</noscript>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

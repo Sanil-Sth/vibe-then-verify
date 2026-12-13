@@ -1,0 +1,64 @@
+/* tokens.css: every colour, size and font used by the interface, in one place.
+ *
+ * Wood and gold are used ONLY on the board and the pieces (see board.css).
+ * Everything else is flat, with one accent colour: saffron gold.
+ *
+ * Dark is the default. The light theme is switched on with data-theme="light"
+ * on the <html> element (see js/ui/theme.js). */
+
+:root {
+  color-scheme: dark;
+
+  /* Font. Mukta covers both Latin and Devanagari, so English and Nepali match. */
+  --font: "Mukta", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Type scale (rem). Nepali runs longer than English, so nothing is sized to fit one word. */
+  --text-sm: 0.8125rem;
+  --text-md: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.625rem;
+
+  /* Shape */
+  --radius-control: 8px;
+  --radius-card: 12px;
+
+  /* Sizes of the layout pieces */
+  --pad: 16px;
+  --gap: 12px;
+  --rail-w: 64px;
+  --panel-w: 296px;
+  --card-h: 60px;
+  --turn-h: 48px;
+  --bar-h: 64px;
+
+  /* Colours: dark theme */
+  --page: #1c1b19;
+  --panel: #262522;
+  --panel-raised: #2e2c29;
+  --text: #ecebe8;
+  --text-muted: #a3a09a;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --accent: #e0a030; /* fills and borders */
+  --accent-ink: #1c1b19; /* text on top of an accent fill */
+  --accent-text: #e0a030; /* accent used as text or an icon on a panel */
+  --danger: #d9604f;
+  --danger-text: #ef8a7b;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --page: #f4f2ee;
+  --panel: #ffffff;
+  --panel-raised: #f9f8f5;
+  --text: #1d1c1a;
+  --text-muted: #6b6862;
+  --border: rgba(0, 0, 0, 0.1);
+  --border-strong: rgba(0, 0, 0, 0.22);
+  --accent: #c98a12;
+  --accent-ink: #1d1c1a;
+  --accent-text: #8a5c00; /* the light accent is too pale to read as text on white, so text uses this darker one */
+  --danger: #b8432f;
+  --danger-text: #b8432f;
+}

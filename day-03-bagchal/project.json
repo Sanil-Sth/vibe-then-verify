@@ -1,0 +1,31 @@
+{
+  "day": 3,
+  "title": "Bagchal",
+  "summary": "A browser version of the Nepali board game Bagchal (tigers and goats) with two computer opponents, pass and play, undo and hints, and English and Nepali.",
+  "type": "web-static",
+  "tier": "deep",
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript (ES modules)",
+    "SVG",
+    "Web Audio API",
+    "Node test runner"
+  ],
+  "tags": [
+    "game",
+    "board-game",
+    "nepal",
+    "ai-opponent",
+    "minimax",
+    "i18n"
+  ],
+  "ai_tools": [
+    "Claude (planning and build)",
+    "GPT image model (assets)"
+  ],
+  "live_url": "https://bagchal.vercel.app/",
+  "demo": null,
+  "learned": "Keeping the rules engine separate and tested made the UI easy to trust, but only checking in a real browser found the visual bugs.",
+  "date": "2026-12-10",
+  "status": "shipped"}

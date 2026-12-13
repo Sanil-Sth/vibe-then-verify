@@ -1,0 +1,190 @@
+/* board.css: the wooden board, the pieces and the highlights.
+ *
+ * This is the ONLY place wood and gold appear. The board looks the same in the
+ * dark and the light theme, so its colours are fixed here and not in tokens.css. */
+
+.board {
+  --board-tint: rgba(26, 17, 9, 0.16); /* a flat overlay that calms the wood grain */
+  --gold: #d3a94f; /* thin inlay lines */
+  --gold-dark: #8a6a2a;
+  --engrave: rgba(34, 19, 8, 0.72); /* engraved lines */
+  --hint: #f2bb4b; /* move highlights: a lighter saffron that reads on wood */
+  --glow-tiger: #f2bb4b;
+  --glow-goat: #dcefe4; /* a cool white-green */
+  --mark: #f6e6bd; /* last-move marker */
+
+  display: block;
+  width: 100%;
+  height: 100%;
+  /* a soft shadow: the board is an object sitting on the page */
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.35));
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.board .tint {
+  fill: var(--board-tint);
+}
+
+/* ---- Board lines: two styles, chosen by LINE_STYLE in board-view.js ---- */
+
+.board .lines {
+  fill: none;
+  stroke-linecap: round;
+}
+
+.board .lines-inlay {
+  stroke: var(--gold);
+  stroke-width: 0.55;
+}
+
+.board .lines-engraved {
+  stroke: var(--engrave);
+  stroke-width: 0.7;
+}
+
+.board .point-dot {
+  fill: var(--gold);
+  stroke: var(--gold-dark);
+  stroke-width: 0.3;
+}
+
+/* ---- Pieces ---- */
+
+.board .piece-inner {
+  transition: transform 120ms ease-out;
+}
+
+/* A selected piece lifts a little */
+.board .piece.is-selected .piece-inner {
+  transform: translateY(-0.9px);
+}
+
+.board .glow-ring {
+  fill: none;
+  stroke-width: 0.9;
+}
+
+.board .glow-halo {
+  fill: none;
+  stroke-width: 1.8;
+  opacity: 0.55;
+}
+
+.board .glow-tiger {
+  stroke: var(--glow-tiger);
+}
+
+.board .glow-goat {
+  stroke: var(--glow-goat);
+}
+
+/* ---- Highlights ---- */
+
+.board .dest-dot {
+  fill: var(--hint);
+  opacity: 0.9;
+}
+
+/* A capture lands on a ring as well as a dot, so a capture is never a surprise */
+.board .dest-ring {
+  fill: none;
+  stroke: var(--hint);
+  stroke-width: 0.8;
+}
+
+/* While goats are being placed, every empty point shows a faint dot */
+.board .place-dot {
+  fill: #fff;
+  opacity: 0.32;
+}
+
+.board .last-to {
+  fill: none;
+  stroke: var(--mark);
+  stroke-width: 0.5;
+  opacity: 0.6;
+}
+
+.board .last-from {
+  fill: var(--mark);
+  opacity: 0.55;
+}
+
+/* ---- Tap targets: invisible, but big enough for a thumb ---- */
+
+.board .tap {
+  fill: transparent;
+  cursor: default;
+}
+
+.board.is-interactive .tap {
+  cursor: pointer;
+}
+
+/* A clicked or tapped point must not get the browser's default square focus box (Chromium
+ * draws one on focused SVG shapes even after a mouse click). Keyboard focus gets a round ring. */
+.board .tap:focus {
+  outline: none;
+}
+
+.board .tap:focus-visible {
+  outline: none;
+  stroke: var(--hint);
+  stroke-width: 0.6;
+}
+
+/* ---- Invalid tap: a small shake, no popup ---- */
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-1.1px);
+  }
+  40% {
+    transform: translateX(1.1px);
+  }
+  60% {
+    transform: translateX(-0.7px);
+  }
+  80% {
+    transform: translateX(0.7px);
+  }
+}
+
+.board .shake {
+  animation: shake 240ms ease-in-out;
+}
+
+.board .ghost {
+  fill: #fff;
+  opacity: 0.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .board .shake {
+    animation: none;
+  }
+
+  .board .piece-inner {
+    transition: none;
+  }
+}
+
+/* Hint: a gentle ring on the suggested piece and on the point it should go to */
+.board .hint-ring {
+  fill: none;
+  stroke: var(--hint);
+  stroke-width: 0.7;
+  stroke-dasharray: 2 1.6;
+}
+
+.board .hint-dot {
+  fill: var(--hint);
+  opacity: 0.85;
+}

@@ -1,0 +1,717 @@
+/* screens.css: every screen except the game (the game's layout is in layout.css).
+ * Flat and calm: panels, borders, one saffron accent. No wood or gold here. */
+
+/* ---------------------------------------------------------------- Page frame */
+
+.shell {
+  display: grid;
+  grid-template-columns: var(--rail-w) minmax(0, 1fr);
+  gap: var(--pad);
+  min-height: 100dvh;
+  padding: var(--pad);
+}
+
+.shell .rail {
+  position: sticky;
+  top: var(--pad);
+  height: calc(100dvh - 2 * var(--pad));
+}
+
+.page {
+  min-width: 0;
+}
+
+.page-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  width: min(640px, 100%);
+  /* Centre the column in the space to the right of the rail, so a wide window
+     does not leave all the empty space on one side. */
+  margin-inline: auto;
+  padding: 24px 0 56px;
+}
+
+.top-nav {
+  display: none;
+}
+
+.page-title {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.lead {
+  font-size: var(--text-lg);
+  line-height: 1.5;
+}
+
+.note,
+.field-help {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-large {
+  min-height: 52px;
+  padding: 0 24px;
+  font-size: var(--text-lg);
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  font-weight: 400;
+}
+
+.tag:empty {
+  display: none;
+}
+
+/* ---------------------------------------------------------------- Welcome */
+
+.solo {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  padding: var(--pad);
+}
+
+.solo-tools {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.solo-body {
+  display: grid;
+  grid-template-columns: minmax(0, 440px) minmax(0, 480px);
+  align-items: center;
+  justify-content: center;
+  gap: 64px;
+  width: min(1040px, 100%);
+  margin: 4vh auto 0;
+  padding-bottom: 48px;
+}
+
+.solo-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.solo-text .form {
+  align-items: flex-start;
+}
+
+.logo {
+  display: block;
+  flex: none;
+  border-radius: 50%;
+}
+
+.rail-logo {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 8px;
+  border-radius: var(--radius-control);
+}
+
+.rail-logo:hover {
+  background: var(--panel-raised);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* The board on Welcome and Home: a picture, same wood and gold in both themes. */
+.showcase {
+  width: min(100%, 480px, calc(100dvh - 160px));
+  margin: 0;
+  aspect-ratio: 1;
+  justify-self: center;
+}
+
+.wordmark {
+  font-size: 2.25rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.wordmark-other {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+/* ---------------------------------------------------------------- Forms */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+}
+
+.form-wide {
+  gap: 24px;
+}
+
+.field-label {
+  font-weight: 600;
+  font-size: var(--text-md);
+}
+
+.input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-control);
+  background: var(--panel);
+  color: var(--text);
+  font: 400 var(--text-lg) / 1 var(--font);
+}
+
+.input[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.field-error {
+  min-height: 1.25em;
+  color: var(--danger-text);
+  font-size: var(--text-sm);
+}
+
+.field-error:empty {
+  display: none;
+}
+
+/* Radio buttons drawn as cards (Setup) */
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+.choices legend {
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.choice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.choice {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 72px;
+  padding: 10px 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  cursor: pointer;
+}
+
+.choice:hover {
+  border-color: var(--border-strong);
+}
+
+.choice:has(.choice-input:checked) {
+  border-color: var(--accent);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.choice:has(.choice-input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* The radio circle itself is hidden; the whole card shows the state */
+.choice-input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.choice .avatar {
+  width: 56px;
+  height: 56px;
+  flex: none;
+}
+
+.choice-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.choice-title {
+  font-weight: 600;
+}
+
+.choice-about {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  line-height: 1.4;
+}
+
+/* ---------------------------------------------------------------- Home */
+
+.page-body-wide {
+  align-items: stretch;
+  width: min(1120px, 100%);
+}
+
+.home-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 480px);
+  align-items: center;
+  gap: 56px;
+  min-height: calc(100dvh - 2 * var(--pad) - 80px);
+}
+
+.home-main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.home-head {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.greeting {
+  color: var(--text-muted);
+}
+
+.home-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: min(320px, 100%);
+}
+
+.offer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 16px;
+}
+
+.offer h2,
+.rules h2,
+.modal h2 {
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+
+/* ---------------------------------------------------------------- Result */
+
+.result-points {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--accent-text);
+}
+
+.quote {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0;
+  padding: 12px 16px;
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+}
+
+.quote .avatar {
+  width: 56px;
+  height: 56px;
+  flex: none;
+}
+
+.quote-name {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+.quote-text {
+  margin: 2px 0 0;
+  font-size: var(--text-lg);
+}
+
+/* ---------------------------------------------------------------- History */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap);
+  width: 100%;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+}
+
+.stat-value {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.stat-label {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+.records {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.record {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+}
+
+.record-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-weight: 600;
+}
+
+.record-points {
+  color: var(--accent-text);
+}
+
+.record-sub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+.rules {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  padding: 16px;
+}
+
+.rules p {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+/* ---------------------------------------------------------------- Settings */
+
+.settings {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+}
+
+.setting {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding: 14px 16px;
+}
+
+.setting + .setting {
+  border-top: 1px solid var(--border);
+}
+
+.setting-value {
+  color: var(--text-muted);
+}
+
+.segments {
+  display: inline-flex;
+  padding: 3px;
+  background: var(--panel-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+}
+
+.segment {
+  min-height: 44px; /* a touch target of at least 44px, as the spec asks */
+  padding: 0 16px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--text-muted);
+  font: 600 var(--text-md) / 1 var(--font);
+  cursor: pointer;
+}
+
+.segment[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+/* ---------------------------------------------------------------- How to play */
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.step h2 {
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+
+.step p {
+  line-height: 1.55;
+}
+
+.diagram {
+  width: min(280px, 100%);
+  margin-top: 8px;
+}
+
+.diagram-line {
+  stroke: var(--border-strong);
+  stroke-width: 2;
+}
+
+.diagram-empty {
+  fill: none;
+  stroke: var(--text-muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.diagram-arrow {
+  stroke: var(--accent-text);
+  stroke-width: 2;
+}
+
+.diagram-arrowhead {
+  fill: var(--accent-text);
+}
+
+/* ---------------------------------------------------------------- Game extras */
+
+.card-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.drawer-toggles {
+  display: flex;
+  gap: 8px;
+}
+
+.btn.is-armed {
+  border-color: var(--danger);
+  color: var(--danger-text);
+}
+
+.modal {
+  width: min(380px, calc(100vw - 32px));
+  padding: 20px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-card);
+  background: var(--panel);
+  color: var(--text);
+}
+
+.modal[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* ---------------------------------------------------------------- Phone */
+
+@media (max-width: 899px) {
+  /* On a phone the board picture is hidden so the form and Play stay at the top. */
+  .showcase {
+    display: none;
+  }
+
+  .solo-body {
+    grid-template-columns: minmax(0, 1fr);
+    width: min(480px, 100%);
+    margin-top: 6vh;
+  }
+
+  .home-split {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .shell {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px var(--pad);
+  }
+
+  .shell .rail {
+    display: none;
+  }
+
+  .top-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .top-nav-links {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .top-nav-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 10px;
+    border-radius: var(--radius-control);
+    color: var(--text-muted);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .top-nav-link[aria-current="page"] {
+    background: var(--panel-raised);
+    color: var(--accent-text);
+  }
+
+  .page-body {
+    padding-top: 12px;
+  }
+}
+
+/* ---------------------------------------------------------------- Speech bubbles
+ * Two bubbles with the same text: one in the right panel (desktop) and one over the top of
+ * the board (phone). CSS shows only the one that fits the screen. */
+
+.speech {
+  position: relative;
+  margin: 0;
+  padding: 10px 14px;
+  background: var(--panel);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-card);
+  line-height: 1.45;
+}
+
+.speech[hidden] {
+  display: none;
+}
+
+.speech-board {
+  display: none;
+}
+
+@media (max-width: 899px) {
+  .speech-panel {
+    display: none;
+  }
+
+  /* On a phone the bubble floats over the top edge of the board for a few seconds.
+   * Taps go straight through it to the board. */
+  .speech-board {
+    display: block;
+    position: absolute;
+    z-index: 2;
+    top: 8px;
+    left: 8px;
+    right: 8px;
+    width: fit-content;
+    max-width: calc(100% - 16px);
+    margin-inline: auto;
+    pointer-events: none;
+    transition: opacity 300ms ease;
+  }
+
+  .speech-board[hidden] {
+    display: none;
+  }
+
+  .speech-board.is-faded {
+    opacity: 0;
+  }
+}
