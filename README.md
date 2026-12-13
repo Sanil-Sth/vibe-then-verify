@@ -16,7 +16,7 @@ Building with AI is easy. Understanding what you build is harder. This is an att
 |---|---|---|---|---|
 | 1 | [Mingotype](day-01-mingotype) | A calm, flamingo-themed typing test with time, words, quote and zen modes, a results chart, personal bests and history. | [Live](https://mingotype.vercel.app) | ✅ |
 | 2 | [tern](day-02-tern) | A career quiz for CS and IT students in Nepal that ranks IT careers and explains each match. | [Live](https://terncareer.vercel.app/) | ✅ |
-| 3 | [Bagchal](day-03-bagchal) | A browser version of the Nepali board game Bagchal (tigers and goats) with two computer opponents, pass and play, undo and hints, and English and Nepali. | [Live](https://bagchal.vercel.app/) | ✅ |
+| 3 | [Bagchal](day-03-bagchal) | A browser version of the Nepali board game Bagchal (tigers and goats) with two computer opponents, pass and play, undo and hints, and English and Nepali. | [Live](https://bagchalgame.vercel.app/) | ✅ |
 <!-- PROGRESS:END -->
 
 ## How it works
