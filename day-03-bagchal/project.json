@@ -24,7 +24,7 @@
     "Claude (planning and build)",
     "GPT image model (assets)"
   ],
-  "live_url": "https://bagchal.vercel.app/",
+  "live_url": "https://bagchalgame.vercel.app/",
   "demo": null,
   "learned": "Keeping the rules engine separate and tested made the UI easy to trust, but only checking in a real browser found the visual bugs.",
   "date": "2026-12-10",
