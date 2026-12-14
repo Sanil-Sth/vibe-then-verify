@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "s001",
+    "term": "rizz",
+    "english_equivalent": "charisma",
+    "meaning": "Natural charm that makes people like talking to you.",
+    "example": "He had the whole class laughing; his rizz is unreal.",
+    "vibe_check": "Fine with friends and jokes; skip it in formal emails.",
+    "headline": "RIZZ: CHARISMA SHOCKER",
+    "tone": "positive"
+  },
+  {
+    "id": "s002",
+    "term": "mid",
+    "english_equivalent": "mediocre",
+    "meaning": "Not good and not bad, just average and unexciting.",
+    "example": "The movie was mid, I expected more.",
+    "vibe_check": "Okay for food or films; can hurt if aimed at a friend's work.",
+    "headline": "MID: AVERAGE ALERT, NOBODY IMPRESSED",
+    "tone": "negative"
+  },
+  {
+    "id": "s003",
+    "term": "ghosting",
+    "english_equivalent": "ignoring",
+    "meaning": "Suddenly stopping all contact with someone without any explanation.",
+    "example": "He ghosted me after we planned the trip.",
+    "vibe_check": "Fine to describe it; doing it to people is unkind.",
+    "headline": "GHOSTING: PHONE HAUNTED BY SILENCE",
+    "tone": "negative"
+  },
+  {
+    "id": "s004",
+    "term": "no cap",
+    "english_equivalent": "no lie",
+    "meaning": "A way of saying you are telling the truth.",
+    "example": "That exam was really hard, no cap.",
+    "vibe_check": "Great in casual chat; skip it in essays and interviews.",
+    "headline": "NO CAP: HONESTY BREAKS OUT",
+    "tone": "neutral"
+  },
+  {
+    "id": "s005",
+    "term": "cap",
+    "english_equivalent": "lie",
+    "meaning": "A lie or a big exaggeration.",
+    "example": "You studied all night? That's cap.",
+    "vibe_check": "Fine for joking with friends; harsh if you accuse someone seriously.",
+    "headline": "CAP: LIE DETECTED, FRIENDS STUNNED",
+    "tone": "negative"
+  },
+  {
+    "id": "s006",
+    "term": "slay",
+    "english_equivalent": "do very well",
+    "meaning": "To do something extremely well and with style.",
+    "example": "She slayed her speech at the school event.",
+    "vibe_check": "Great for cheering on a friend; odd at a serious event.",
+    "headline": "SLAY: LOCAL STAR CONQUERS EVERYTHING",
+    "tone": "positive"
+  },
+  {
+    "id": "s007",
+    "term": "bet",
+    "english_equivalent": "okay, sure",
+    "meaning": "A casual way to say okay, sure or deal.",
+    "example": "Meet at five? Bet.",
+    "vibe_check": "Good for texts with friends; use a polite reply with teachers.",
+    "headline": "BET: DEAL STRUCK IN ONE WORD",
+    "tone": "neutral"
+  },
+  {
+    "id": "s008",
+    "term": "lowkey",
+    "english_equivalent": "slightly, secretly",
+    "meaning": "Somewhat or quietly, not in an obvious way.",
+    "example": "I lowkey enjoyed the math class.",
+    "vibe_check": "Perfect for soft opinions; unclear in formal writing.",
+    "headline": "LOWKEY: SECRET FEELINGS EXPOSED",
+    "tone": "neutral"
+  },
+  {
+    "id": "s009",
+    "term": "highkey",
+    "english_equivalent": "very much, openly",
+    "meaning": "Very much and openly, the opposite of lowkey.",
+    "example": "I highkey want momo right now.",
+    "vibe_check": "Fun for strong feelings; avoid in serious writing.",
+    "headline": "HIGHKEY: NO SECRETS, ALL FEELINGS",
+    "tone": "playful"
+  },
+  {
+    "id": "s010",
+    "term": "sus",
+    "english_equivalent": "suspicious",
+    "meaning": "Short for suspicious; seeming untrustworthy.",
+    "example": "His excuse for missing class sounds sus.",
+    "vibe_check": "Fine for jokes; do not use it to accuse someone seriously.",
+    "headline": "SUS: SUSPICIOUS BEHAVIOR SPOTTED",
+    "tone": "negative"
+  },
+  {
+    "id": "s011",
+    "term": "salty",
+    "english_equivalent": "bitter, upset",
+    "meaning": "Annoyed or bitter, often after losing something.",
+    "example": "He is salty because he lost the game.",
+    "vibe_check": "Okay for teasing; can annoy someone who is truly upset.",
+    "headline": "SALTY: DEFEAT LEAVES PLAYER BITTER",
+    "tone": "negative"
+  },
+  {
+    "id": "s012",
+    "term": "flex",
+    "english_equivalent": "show off",
+    "meaning": "To show off something you are proud of.",
+    "example": "He flexed his new phone in front of everyone.",
+    "vibe_check": "Playful teasing is fine; real bragging annoys people.",
+    "headline": "FLEX: SHOW-OFF CAUGHT IN ACT",
+    "tone": "playful"
+  },
+  {
+    "id": "s013",
+    "term": "drip",
+    "english_equivalent": "stylish look",
+    "meaning": "A very stylish outfit or look.",
+    "example": "Nice jacket, that is real drip.",
+    "vibe_check": "A good compliment for outfits; odd for other topics.",
+    "headline": "DRIP: FASHION FLOOD HITS TOWN",
+    "tone": "positive"
+  },
+  {
+    "id": "s014",
+    "term": "goat",
+    "english_equivalent": "the best ever",
+    "meaning": "Short for greatest of all time; the very best at something.",
+    "example": "Our science teacher is the goat.",
+    "vibe_check": "Strong praise; fine for jokes, but people may debate it.",
+    "headline": "GOAT: GREATEST EVER, EXPERTS AGREE",
+    "tone": "positive"
+  },
+  {
+    "id": "s015",
+    "term": "bussin",
+    "english_equivalent": "delicious",
+    "meaning": "Extremely good, especially about food.",
+    "example": "This momo is bussin.",
+    "vibe_check": "Great for food; strange for anything else.",
+    "headline": "BUSSIN: MOMO SENSATION SHOCKS CITY",
+    "tone": "positive"
+  },
+  {
+    "id": "s016",
+    "term": "cringe",
+    "english_equivalent": "embarrassing",
+    "meaning": "Making you feel embarrassed for someone else.",
+    "example": "His old dance video is so cringe.",
+    "vibe_check": "Fine among friends in private; mean to say to someone's face.",
+    "headline": "CRINGE: EMBARRASSMENT HITS RECORD LEVELS",
+    "tone": "negative"
+  },
+  {
+    "id": "s017",
+    "term": "delulu",
+    "english_equivalent": "unrealistic",
+    "meaning": "Short for delusional; believing in something unrealistic.",
+    "example": "I am delulu, but I think I can top the class.",
+    "vibe_check": "Best used jokingly about yourself; can hurt if used on someone's dream.",
+    "headline": "DELULU: DREAMER FLOATS PAST REALITY",
+    "tone": "playful"
+  },
+  {
+    "id": "s018",
+    "term": "yeet",
+    "english_equivalent": "throw hard",
+    "meaning": "To throw something with a lot of force.",
+    "example": "He yeeted the ball over the fence.",
+    "vibe_check": "Fun with friends; not for polite writing.",
+    "headline": "YEET: FLYING OBJECT STUNS WITNESSES",
+    "tone": "playful"
+  },
+  {
+    "id": "s019",
+    "term": "ratio",
+    "english_equivalent": "outvoted online",
+    "meaning": "When replies to a post get more likes than the post, showing people disagree.",
+    "example": "His post got ratioed after everyone disagreed.",
+    "vibe_check": "Mostly used online; confusing in spoken chat.",
+    "headline": "RATIO: COMMENTS CRUSH ORIGINAL POST",
+    "tone": "neutral"
+  },
+  {
+    "id": "s020",
+    "term": "stan",
+    "english_equivalent": "super fan",
+    "meaning": "A very devoted fan of a person or thing.",
+    "example": "I stan that band and know every song.",
+    "vibe_check": "Fun for fandoms; avoid using it to mock someone's interests.",
+    "headline": "STAN: SUPERFAN REFUSES TO CALM DOWN",
+    "tone": "positive"
+  },
+  {
+    "id": "s021",
+    "term": "touch grass",
+    "english_equivalent": "go outside",
+    "meaning": "Advice to stop spending so much time online.",
+    "example": "You have been gaming all day, go touch grass.",
+    "vibe_check": "A friendly joke; can sound rude if someone is upset.",
+    "headline": "TOUCH GRASS: GAMER ORDERED OUTDOORS",
+    "tone": "playful"
+  },
+  {
+    "id": "s022",
+    "term": "main character",
+    "english_equivalent": "star of the story",
+    "meaning": "Acting as if you are the star of your own story.",
+    "example": "She walked in like the main character.",
+    "vibe_check": "A fun tease or compliment; can sound selfish if meant seriously.",
+    "headline": "MAIN CHARACTER: HERO ENTERS, CROWD WATCHES",
+    "tone": "playful"
+  },
+  {
+    "id": "s023",
+    "term": "glow up",
+    "english_equivalent": "big improvement",
+    "meaning": "A big positive change in looks, skills or confidence.",
+    "example": "Her English had a real glow up this year.",
+    "vibe_check": "Kind praise; avoid hinting that someone was bad before.",
+    "headline": "GLOW UP: TRANSFORMATION STUNS ENTIRE CLASS",
+    "tone": "positive"
+  },
+  {
+    "id": "s024",
+    "term": "based",
+    "english_equivalent": "true to yourself",
+    "meaning": "Being yourself and not caring what others think.",
+    "example": "Saying you prefer old songs is based.",
+    "vibe_check": "Praise for honesty; some people use it in arguments, so be careful.",
+    "headline": "BASED: BOLD OPINION STANDS ALONE",
+    "tone": "positive"
+  },
+  {
+    "id": "s025",
+    "term": "extra",
+    "english_equivalent": "over the top",
+    "meaning": "Doing too much or being very dramatic.",
+    "example": "Bringing a banner to a small quiz? That's extra.",
+    "vibe_check": "A playful tease; unkind if you mock someone's happiness.",
+    "headline": "EXTRA: DRAMA LEVELS BEYOND NORMAL",
+    "tone": "playful"
+  },
+  {
+    "id": "s026",
+    "term": "shook",
+    "english_equivalent": "shocked",
+    "meaning": "Surprised or upset in a big way.",
+    "example": "I was shook when the results came out.",
+    "vibe_check": "Casual chat only; not for formal writing.",
+    "headline": "SHOOK: SHOCK RATTLES WHOLE CLASSROOM",
+    "tone": "neutral"
+  },
+  {
+    "id": "s027",
+    "term": "spill the tea",
+    "english_equivalent": "share gossip",
+    "meaning": "To share gossip or surprising news.",
+    "example": "Come on, spill the tea about the school trip.",
+    "vibe_check": "Fine among friends; gossip can hurt people.",
+    "headline": "TEA SPILLED: GOSSIP FLOODS THE CANTEEN",
+    "tone": "playful"
+  },
+  {
+    "id": "s028",
+    "term": "rent free",
+    "english_equivalent": "stuck in my mind",
+    "meaning": "Describes something you cannot stop thinking about.",
+    "example": "That song is living rent free in my head.",
+    "vibe_check": "Fun for songs and memes; can sound obsessive about a person.",
+    "headline": "RENT FREE: SONG REFUSES TO LEAVE HEAD",
+    "tone": "playful"
+  },
+  {
+    "id": "s029",
+    "term": "bruh",
+    "english_equivalent": "oh no, really",
+    "meaning": "A reaction to something silly, surprising or disappointing.",
+    "example": "Bruh, I forgot my charger again.",
+    "vibe_check": "Fine with friends; rude to say to teachers.",
+    "headline": "BRUH: SHOCK AND DISBELIEF IN ONE WORD",
+    "tone": "neutral"
+  },
+  {
+    "id": "s030",
+    "term": "fr",
+    "english_equivalent": "for real",
+    "meaning": "Short for for real; used to agree or stress something.",
+    "example": "This homework is too long, fr.",
+    "vibe_check": "Good for texts and chats; not for essays.",
+    "headline": "FR: AGREEMENT CONFIRMED, NO DOUBT",
+    "tone": "neutral"
+  },
+  {
+    "id": "s031",
+    "term": "ngl",
+    "english_equivalent": "not going to lie",
+    "meaning": "Short for not gonna lie; used before an honest opinion.",
+    "example": "Ngl, that quiz was actually fun.",
+    "vibe_check": "Good for casual honesty; it can come before harsh words.",
+    "headline": "NGL: HONEST OPINION INCOMING",
+    "tone": "neutral"
+  },
+  {
+    "id": "s032",
+    "term": "aura",
+    "english_equivalent": "cool presence",
+    "meaning": "The cool or impressive feeling a person gives off.",
+    "example": "He fixed the projector in one second, so plus aura.",
+    "vibe_check": "Fun for jokes like plus or minus aura; not for serious praise.",
+    "headline": "AURA: COOLNESS LEVELS HIT PEAK",
+    "tone": "positive"
+  },
+  {
+    "id": "s033",
+    "term": "brain rot",
+    "english_equivalent": "silly online content",
+    "meaning": "Silly online content that fills your head, or too much of it.",
+    "example": "Three hours of short videos gave me brain rot.",
+    "vibe_check": "A joke about your own habits; do not use it to insult others.",
+    "headline": "BRAIN ROT: ENDLESS SCROLL STRIKES AGAIN",
+    "tone": "negative"
+  },
+  {
+    "id": "s034",
+    "term": "cooked",
+    "english_equivalent": "in big trouble",
+    "meaning": "In serious trouble or very likely to fail.",
+    "example": "I did not study, so I am cooked.",
+    "vibe_check": "Fine for joking about yourself; avoid it for someone's real problems.",
+    "headline": "COOKED: STUDENT DOOMED BEFORE EXAM",
+    "tone": "negative"
+  },
+  {
+    "id": "s035",
+    "term": "locked in",
+    "english_equivalent": "fully focused",
+    "meaning": "Giving all your attention to a task.",
+    "example": "I am locked in for exam week.",
+    "vibe_check": "Great for motivation; fine in most casual chat.",
+    "headline": "LOCKED IN: FOCUS REACHES MAXIMUM",
+    "tone": "positive"
+  },
+  {
+    "id": "s036",
+    "term": "take the L",
+    "english_equivalent": "accept a loss",
+    "meaning": "To accept defeat or a loss.",
+    "example": "We lost the match, so we take the L.",
+    "vibe_check": "Shows good sportsmanship; sounds mocking if said to someone else.",
+    "headline": "TAKE THE L: LOSS ACCEPTED, SORT OF",
+    "tone": "neutral"
+  },
+  {
+    "id": "s037",
+    "term": "W",
+    "english_equivalent": "a win",
+    "meaning": "A win or a good result.",
+    "example": "A surprise holiday today? Big W.",
+    "vibe_check": "Positive and friendly; the opposite is L.",
+    "headline": "W: VICTORY DECLARED, CROWD CHEERS",
+    "tone": "positive"
+  },
+  {
+    "id": "s038",
+    "term": "vibe",
+    "english_equivalent": "mood",
+    "meaning": "The mood or feeling of a person or place.",
+    "example": "This cafe has a calm vibe.",
+    "vibe_check": "Safe in casual speech; too vague for essays.",
+    "headline": "VIBE: MOOD DETECTED IN LOCAL CAFE",
+    "tone": "neutral"
+  },
+  {
+    "id": "s039",
+    "term": "ate",
+    "english_equivalent": "did amazingly",
+    "meaning": "Did something extremely well, leaving no crumbs.",
+    "example": "She ate that presentation.",
+    "vibe_check": "Great for cheering friends; confusing for people who do not know it.",
+    "headline": "ATE: PRESENTATION DEVOURED, NO CRUMBS",
+    "tone": "positive"
+  },
+  {
+    "id": "s040",
+    "term": "understood the assignment",
+    "english_equivalent": "did exactly right",
+    "meaning": "Did something exactly right, and with great style.",
+    "example": "Her costume understood the assignment.",
+    "vibe_check": "Good praise for friends; works as a sarcastic joke too.",
+    "headline": "ASSIGNMENT UNDERSTOOD: PERFECT SCORE REPORTED",
+    "tone": "positive"
+  },
+  {
+    "id": "s041",
+    "term": "lit",
+    "english_equivalent": "exciting",
+    "meaning": "Very exciting, fun or full of energy.",
+    "example": "The concert last night was lit.",
+    "vibe_check": "Good for parties and events; sounds a bit dated to some teens.",
+    "headline": "LIT: PARTY SO BRIGHT, NEIGHBORS WORRIED",
+    "tone": "positive"
+  },
+  {
+    "id": "s042",
+    "term": "fire",
+    "english_equivalent": "excellent",
+    "meaning": "Really excellent or impressive.",
+    "example": "Your new song is fire.",
+    "vibe_check": "Strong praise for music, food and outfits; odd for serious topics.",
+    "headline": "FIRE: TRACK SO HOT, FIREFIGHTERS CALLED",
+    "tone": "positive"
+  },
+  {
+    "id": "s043",
+    "term": "slaps",
+    "english_equivalent": "is really good",
+    "meaning": "Sounds really good, mostly said about music or food.",
+    "example": "This new song slaps.",
+    "vibe_check": "Good for music and food; silly for other things.",
+    "headline": "SLAPS: SONG HITS, EARS CELEBRATE",
+    "tone": "positive"
+  },
+  {
+    "id": "s044",
+    "term": "hits different",
+    "english_equivalent": "feels special",
+    "meaning": "Feels special or better in a way that is hard to explain.",
+    "example": "Hot tea hits different on a rainy day.",
+    "vibe_check": "Nice for small joys; too vague for formal writing.",
+    "headline": "HITS DIFFERENT: RAINY DAY TEA MYSTERY",
+    "tone": "positive"
+  },
+  {
+    "id": "s045",
+    "term": "banger",
+    "english_equivalent": "great song",
+    "meaning": "An excellent, energetic song.",
+    "example": "That track is a total banger.",
+    "vibe_check": "Only for music; do not use it for other things.",
+    "headline": "BANGER: SONG SHAKES WHOLE NEIGHBORHOOD",
+    "tone": "positive"
+  },
+  {
+    "id": "s046",
+    "term": "clutch",
+    "english_equivalent": "success under pressure",
+    "meaning": "Doing something well at an important moment.",
+    "example": "Her last-minute answer was clutch.",
+    "vibe_check": "Great for sports and exams; casual speech only.",
+    "headline": "CLUTCH: HERO SAVES DAY AT LAST SECOND",
+    "tone": "positive"
+  },
+  {
+    "id": "s047",
+    "term": "weak",
+    "english_equivalent": "so funny",
+    "meaning": "Laughing so hard that you feel helpless.",
+    "example": "That joke has me weak.",
+    "vibe_check": "Fine for jokes; confusing if you mean real weakness.",
+    "headline": "WEAK: JOKE SO FUNNY, KNEES GIVE OUT",
+    "tone": "playful"
+  },
+  {
+    "id": "s048",
+    "term": "iykyk",
+    "english_equivalent": "if you know, you know",
+    "meaning": "A hint about something only some people understand.",
+    "example": "Late-night maggi in the hostel, iykyk.",
+    "vibe_check": "Fun for inside jokes; can feel left out for others.",
+    "headline": "IYKYK: SECRET CLUB MEMBERS NODDING",
+    "tone": "playful"
+  },
+  {
+    "id": "s049",
+    "term": "tbh",
+    "english_equivalent": "to be honest",
+    "meaning": "Short for to be honest.",
+    "example": "Tbh, I preferred the old syllabus.",
+    "vibe_check": "Good in texts and chats; not for formal writing.",
+    "headline": "TBH: HONESTY ARRIVES IN THREE LETTERS",
+    "tone": "neutral"
+  },
+  {
+    "id": "s050",
+    "term": "irl",
+    "english_equivalent": "in real life",
+    "meaning": "In the real world, not online.",
+    "example": "We chat online, but I met her irl yesterday.",
+    "vibe_check": "Fine in casual messages; skip it in schoolwork.",
+    "headline": "IRL: ONLINE FRIENDS MEET, WORLD SURVIVES",
+    "tone": "neutral"
+  },
+  {
+    "id": "s051",
+    "term": "fomo",
+    "english_equivalent": "fear of missing out",
+    "meaning": "Worry that others are having fun without you.",
+    "example": "I went to the party because of fomo.",
+    "vibe_check": "Widely understood; fine in casual talk.",
+    "headline": "FOMO: PARTY FEAR GRIPS NATION",
+    "tone": "negative"
+  },
+  {
+    "id": "s052",
+    "term": "yolo",
+    "english_equivalent": "you only live once",
+    "meaning": "A saying used to explain trying something exciting.",
+    "example": "Yolo, let's try the bungee jump!",
+    "vibe_check": "Older slang that now sounds jokey; avoid when safety matters.",
+    "headline": "YOLO: LIFE SHORT, BUNGEE JUMP BOOKED",
+    "tone": "playful"
+  },
+  {
+    "id": "s053",
+    "term": "squad",
+    "english_equivalent": "close friends",
+    "meaning": "Your close group of friends.",
+    "example": "My squad is coming to the match.",
+    "vibe_check": "Friendly and common; fine anywhere casual.",
+    "headline": "SQUAD ASSEMBLES: FRIENDSHIP ALERT RAISED",
+    "tone": "positive"
+  },
+  {
+    "id": "s054",
+    "term": "bestie",
+    "english_equivalent": "best friend",
+    "meaning": "A very close friend.",
+    "example": "My bestie always helps me revise.",
+    "vibe_check": "Warm and casual; too chatty for formal use.",
+    "headline": "BESTIE: LOYALTY CONFIRMED, SNACKS SHARED",
+    "tone": "positive"
+  },
+  {
+    "id": "s055",
+    "term": "fam",
+    "english_equivalent": "close friends or family",
+    "meaning": "Close friends who feel like family.",
+    "example": "Thanks, fam, you saved me.",
+    "vibe_check": "Friendly with friends; odd with strangers.",
+    "headline": "FAM: FRIENDS TURN OUT TO BE FAMILY",
+    "tone": "positive"
+  },
+  {
+    "id": "s056",
+    "term": "hype",
+    "english_equivalent": "excited",
+    "meaning": "Very excited, or to make people excited.",
+    "example": "I am so hype for the match tonight.",
+    "vibe_check": "Good for events and games; fine in most casual talk.",
+    "headline": "HYPE: EXCITEMENT LEVELS REACH ORBIT",
+    "tone": "positive"
+  },
+  {
+    "id": "s057",
+    "term": "chill",
+    "english_equivalent": "relax",
+    "meaning": "Calm and relaxed, or to relax.",
+    "example": "Let's chill at home this weekend.",
+    "vibe_check": "Safe and common; fine in most casual talk.",
+    "headline": "CHILL: WEEKEND PLANS CANCELLED FOR RELAXATION",
+    "tone": "positive"
+  },
+  {
+    "id": "s058",
+    "term": "the ick",
+    "english_equivalent": "sudden turn-off",
+    "meaning": "A sudden feeling of dislike toward someone or something.",
+    "example": "He chewed loudly and I got the ick.",
+    "vibe_check": "Playful, but can sound unkind about real people.",
+    "headline": "THE ICK: SUDDEN DISLIKE STRIKES WITHOUT WARNING",
+    "tone": "negative"
+  },
+  {
+    "id": "s059",
+    "term": "big yikes",
+    "english_equivalent": "very embarrassing",
+    "meaning": "A reaction to something awkward or embarrassing.",
+    "example": "He called the teacher mom by mistake, big yikes.",
+    "vibe_check": "Fine as a joke; do not use it to shame someone.",
+    "headline": "BIG YIKES: AWKWARDNESS REACHES NEW HEIGHTS",
+    "tone": "negative"
+  },
+  {
+    "id": "s060",
+    "term": "mood",
+    "english_equivalent": "relatable feeling",
+    "meaning": "Something you strongly relate to.",
+    "example": "Sleeping till noon on Sunday, mood.",
+    "vibe_check": "Safe and friendly in casual chat.",
+    "headline": "MOOD: EVERYONE FEELS THE SAME THING",
+    "tone": "neutral"
+  },
+  {
+    "id": "s061",
+    "term": "sheesh",
+    "english_equivalent": "wow",
+    "meaning": "A sound people make when they are impressed.",
+    "example": "Sheesh, you scored full marks!",
+    "vibe_check": "Friendly praise; not for formal talk.",
+    "headline": "SHEESH: JAWS DROP AT SHOCKING RESULTS",
+    "tone": "positive"
+  },
+  {
+    "id": "s062",
+    "term": "bop",
+    "english_equivalent": "good song",
+    "meaning": "A catchy, enjoyable song.",
+    "example": "This song is such a bop.",
+    "vibe_check": "Only for music.",
+    "headline": "BOP: CATCHY SONG TRAPS ENTIRE CLASS",
+    "tone": "positive"
+  },
+  {
+    "id": "s063",
+    "term": "snatched",
+    "english_equivalent": "looking great",
+    "meaning": "Looking very stylish or sharp.",
+    "example": "Your outfit is snatched.",
+    "vibe_check": "A compliment for outfits; confusing for people who do not know it.",
+    "headline": "SNATCHED: OUTFIT STEALS THE SHOW",
+    "tone": "positive"
+  },
+  {
+    "id": "s064",
+    "term": "pressed",
+    "english_equivalent": "upset over something small",
+    "meaning": "Annoyed about something unimportant.",
+    "example": "Why are you pressed over a seat?",
+    "vibe_check": "A playful tease; can make an upset person angrier.",
+    "headline": "PRESSED: SEAT CHANGE CAUSES MAJOR DRAMA",
+    "tone": "negative"
+  },
+  {
+    "id": "s065",
+    "term": "shade",
+    "english_equivalent": "subtle insult",
+    "meaning": "A sneaky insult, often in the phrase throwing shade.",
+    "example": "She threw shade at my haircut.",
+    "vibe_check": "Good for describing it; unkind to do to others.",
+    "headline": "SHADE THROWN: SNEAKY INSULT SPOTTED",
+    "tone": "negative"
+  },
+  {
+    "id": "s066",
+    "term": "receipts",
+    "english_equivalent": "proof",
+    "meaning": "Evidence that shows something is true.",
+    "example": "I have receipts: here are the messages.",
+    "vibe_check": "Fun in jokes; use real evidence for serious matters.",
+    "headline": "RECEIPTS SHOWN: TRUTH CAUGHT ON SCREEN",
+    "tone": "neutral"
+  },
+  {
+    "id": "s067",
+    "term": "clapback",
+    "english_equivalent": "sharp reply",
+    "meaning": "A quick, clever reply to criticism.",
+    "example": "Her clapback to the rude comment was perfect.",
+    "vibe_check": "Fine for witty replies; avoid escalating real arguments.",
+    "headline": "CLAPBACK: SHARP REPLY STUNS CRITICS",
+    "tone": "playful"
+  },
+  {
+    "id": "s068",
+    "term": "gatekeep",
+    "english_equivalent": "keep secret",
+    "meaning": "To keep something good secret from others.",
+    "example": "I won't gatekeep: this cafe has the best momo.",
+    "vibe_check": "Used jokingly in casual chat.",
+    "headline": "GATEKEEP: SECRET CAFE GUARDED BY FRIENDS",
+    "tone": "playful"
+  },
+  {
+    "id": "s069",
+    "term": "vibing",
+    "english_equivalent": "enjoying the moment",
+    "meaning": "Relaxing and enjoying a good mood.",
+    "example": "We were just vibing to music.",
+    "vibe_check": "Safe and casual.",
+    "headline": "VIBING: GOOD MOOD SPOTTED, NO WORK DONE",
+    "tone": "positive"
+  },
+  {
+    "id": "s070",
+    "term": "yapping",
+    "english_equivalent": "talking too much",
+    "meaning": "Talking a lot, often about nothing important.",
+    "example": "He was yapping about cricket all lunch.",
+    "vibe_check": "Teasing among friends; unkind if meant seriously.",
+    "headline": "YAPPING: ENDLESS TALK RUINS LUNCH BREAK",
+    "tone": "playful"
+  },
+  {
+    "id": "s071",
+    "term": "npc",
+    "english_equivalent": "acting without thought",
+    "meaning": "Someone who seems to act on autopilot, like a game character.",
+    "example": "Walking into the same door again? Total NPC.",
+    "vibe_check": "Joking only; can insult people.",
+    "headline": "NPC: PERSON FOLLOWS SCRIPT, FREE WILL MISSING",
+    "tone": "negative"
+  },
+  {
+    "id": "s072",
+    "term": "grind",
+    "english_equivalent": "work hard",
+    "meaning": "To work hard for a long time to reach a goal.",
+    "example": "I am on the grind for my exams.",
+    "vibe_check": "Positive and common; fine in most casual talk.",
+    "headline": "GRIND: STUDENT WORKS ALL NIGHT, SURVIVES",
+    "tone": "positive"
+  },
+  {
+    "id": "s073",
+    "term": "pov",
+    "english_equivalent": "point of view",
+    "meaning": "Used to set up a relatable scene, often in online videos.",
+    "example": "POV: you open your result and see full marks.",
+    "vibe_check": "Mostly online; confusing in spoken chat.",
+    "headline": "POV: STUDENT OPENS RESULT, SCREAMS",
+    "tone": "neutral"
+  },
+  {
+    "id": "s074",
+    "term": "era",
+    "english_equivalent": "phase of life",
+    "meaning": "A period when you focus on one thing.",
+    "example": "I am in my studying era now.",
+    "vibe_check": "Playful and casual; fine with friends.",
+    "headline": "ERA: STUDENT ENTERS STUDYING PHASE",
+    "tone": "playful"
+  },
+  {
+    "id": "s075",
+    "term": "skibidi",
+    "english_equivalent": "nonsense",
+    "meaning": "A silly word from internet memes with no fixed meaning.",
+    "example": "He kept saying skibidi just to annoy us.",
+    "vibe_check": "Silly and age-specific; many adults will not know it.",
+    "headline": "SKIBIDI: NONSENSE WORD TAKES OVER CLASS",
+    "tone": "playful"
+  },
+  {
+    "id": "s076",
+    "term": "fanum tax",
+    "english_equivalent": "taking a friend's food",
+    "meaning": "Jokingly taking a bite of a friend's food.",
+    "example": "I paid the fanum tax on his fries.",
+    "vibe_check": "Fun among close friends; ask first.",
+    "headline": "FANUM TAX: FRIES STOLEN, FRIENDSHIP SURVIVES",
+    "tone": "playful"
+  },
+  {
+    "id": "s077",
+    "term": "it's giving",
+    "english_equivalent": "it feels like",
+    "meaning": "Says something has the feel or look of something else.",
+    "example": "This room is giving library vibes.",
+    "vibe_check": "Fun and casual; avoid in formal writing.",
+    "headline": "IT'S GIVING: VIBES DETECTED IN LOCAL LIBRARY",
+    "tone": "playful"
+  },
+  {
+    "id": "s078",
+    "term": "say less",
+    "english_equivalent": "I understand",
+    "meaning": "Means you already agree and need no more explanation.",
+    "example": "Free pizza? Say less.",
+    "vibe_check": "Casual with friends; too relaxed for teachers.",
+    "headline": "SAY LESS: DEAL ACCEPTED, NO DETAILS NEEDED",
+    "tone": "neutral"
+  },
+  {
+    "id": "s079",
+    "term": "legit",
+    "english_equivalent": "real, truly",
+    "meaning": "Real and honest, or used to mean truly.",
+    "example": "This shop is legit; I bought two shirts there.",
+    "vibe_check": "Fine in speech; a bit casual for essays.",
+    "headline": "LEGIT: REAL DEAL CONFIRMED BY SHOPPERS",
+    "tone": "positive"
+  },
+  {
+    "id": "s080",
+    "term": "finna",
+    "english_equivalent": "about to",
+    "meaning": "Short for fixing to; about to do something.",
+    "example": "I am finna start my homework.",
+    "vibe_check": "Casual speech; not for formal writing.",
+    "headline": "FINNA: HOMEWORK ABOUT TO BEGIN, ALLEGEDLY",
+    "tone": "neutral"
+  },
+  {
+    "id": "s081",
+    "term": "tweaking",
+    "english_equivalent": "overreacting",
+    "meaning": "Acting strange or overreacting about something.",
+    "example": "Why are you tweaking over one mark?",
+    "vibe_check": "Joking only; can sound rude to someone upset.",
+    "headline": "TWEAKING: STUDENT PANICS OVER SINGLE MARK",
+    "tone": "negative"
+  },
+  {
+    "id": "s082",
+    "term": "glaze",
+    "english_equivalent": "over-praise",
+    "meaning": "To praise someone too much.",
+    "example": "Stop glazing him; it was just one goal.",
+    "vibe_check": "A joking tease; can sound rude.",
+    "headline": "GLAZE: PRAISE OVERLOAD, EGO INFLATES",
+    "tone": "playful"
+  },
+  {
+    "id": "s083",
+    "term": "bro",
+    "english_equivalent": "friend",
+    "meaning": "A casual word for a friend.",
+    "example": "Bro, you saved me with those notes.",
+    "vibe_check": "Friendly with friends; not for teachers or elders.",
+    "headline": "BRO: FRIENDSHIP SUMMED UP IN ONE WORD",
+    "tone": "neutral"
+  },
+  {
+    "id": "s084",
+    "term": "cheugy",
+    "english_equivalent": "outdated",
+    "meaning": "Out of style or trying too hard to be trendy.",
+    "example": "Those old photo filters are so cheugy now.",
+    "vibe_check": "A tease; can sting if aimed at someone's taste.",
+    "headline": "CHEUGY: OUTDATED TREND CAUGHT IN PUBLIC",
+    "tone": "negative"
+  },
+  {
+    "id": "s085",
+    "term": "hot take",
+    "english_equivalent": "bold opinion",
+    "meaning": "A strong opinion meant to surprise people.",
+    "example": "Hot take: homework should be optional.",
+    "vibe_check": "Fun in debates and chats; be ready to defend it.",
+    "headline": "HOT TAKE: BOLD OPINION RATTLES CLASSROOM",
+    "tone": "playful"
+  },
+  {
+    "id": "s086",
+    "term": "doomscrolling",
+    "english_equivalent": "endless bad-news scrolling",
+    "meaning": "Reading bad news online for a very long time.",
+    "example": "I stayed up doomscrolling instead of sleeping.",
+    "vibe_check": "A good word for your own habits; widely understood.",
+    "headline": "DOOMSCROLLING: BAD NEWS TRAPS SLEEPY SCROLLER",
+    "tone": "negative"
+  },
+  {
+    "id": "s087",
+    "term": "catfish",
+    "english_equivalent": "fake online person",
+    "meaning": "Someone who pretends to be another person online.",
+    "example": "That profile was a catfish using stolen photos.",
+    "vibe_check": "Useful for online safety talks; be careful before accusing anyone.",
+    "headline": "CATFISH: FAKE PROFILE FOOLS ENTIRE CLASS",
+    "tone": "negative"
+  },
+  {
+    "id": "s088",
+    "term": "ship",
+    "english_equivalent": "support a pair",
+    "meaning": "To want two people or characters to be together.",
+    "example": "I ship the two heroes in that show.",
+    "vibe_check": "Safe for fictional characters; keep real people out of it.",
+    "headline": "SHIP: FANS SAIL WITH FAVORITE PAIR",
+    "tone": "playful"
+  },
+  {
+    "id": "s089",
+    "term": "troll",
+    "english_equivalent": "online teaser",
+    "meaning": "Someone who annoys others online on purpose.",
+    "example": "Do not feed the troll; just ignore him.",
+    "vibe_check": "Good for describing behavior; avoid labeling real people.",
+    "headline": "TROLL: COMMENT SECTION UNDER SIEGE",
+    "tone": "negative"
+  },
+  {
+    "id": "s090",
+    "term": "clout",
+    "english_equivalent": "online influence",
+    "meaning": "Fame or influence, especially on the internet.",
+    "example": "He did that stunt just for clout.",
+    "vibe_check": "Often said with criticism; not always a compliment.",
+    "headline": "CLOUT: INFLUENCE CHASED, DIGNITY LOST",
+    "tone": "negative"
+  },
+  {
+    "id": "s091",
+    "term": "binge",
+    "english_equivalent": "watch many episodes",
+    "meaning": "To do something a lot at once, like watching many episodes.",
+    "example": "I binged the whole series in one weekend.",
+    "vibe_check": "Common and safe; fine in casual talk.",
+    "headline": "BINGE: WHOLE SERIES FINISHED IN ONE SITTING",
+    "tone": "playful"
+  },
+  {
+    "id": "s092",
+    "term": "left on read",
+    "english_equivalent": "message seen but ignored",
+    "meaning": "Someone saw your message but did not reply.",
+    "example": "She left me on read after my question.",
+    "vibe_check": "Describe the situation kindly; there may be a good reason.",
+    "headline": "LEFT ON READ: MESSAGE SEEN, REPLY MISSING",
+    "tone": "negative"
+  },
+  {
+    "id": "s093",
+    "term": "flop",
+    "english_equivalent": "big failure",
+    "meaning": "Something that fails badly.",
+    "example": "The movie was a total flop.",
+    "vibe_check": "Fine for films and products; harsh for people.",
+    "headline": "FLOP: BIG PROJECT FAILS, AUDIENCE LEAVES",
+    "tone": "negative"
+  },
+  {
+    "id": "s094",
+    "term": "secure the bag",
+    "english_equivalent": "earn money or success",
+    "meaning": "To work hard and win a big reward.",
+    "example": "She secured the bag with a full scholarship.",
+    "vibe_check": "Positive and casual; skip it in formal writing.",
+    "headline": "SECURE THE BAG: SCHOLARSHIP WINS BIG",
+    "tone": "positive"
+  },
+  {
+    "id": "s095",
+    "term": "side quest",
+    "english_equivalent": "small extra activity",
+    "meaning": "A small activity apart from your main task.",
+    "example": "Finding momo was our side quest on the trip.",
+    "vibe_check": "Fun gaming language; fine with friends.",
+    "headline": "SIDE QUEST: DETOUR LEADS TO BETTER MOMO",
+    "tone": "playful"
+  },
+  {
+    "id": "s096",
+    "term": "boujee",
+    "english_equivalent": "fancy",
+    "meaning": "Wanting or showing expensive and fancy things.",
+    "example": "That boujee cafe sells tiny cakes for huge prices.",
+    "vibe_check": "A tease; can sound judgmental if meant seriously.",
+    "headline": "BOUJEE: FANCY CAFE CHARGES FANCY PRICES",
+    "tone": "playful"
+  },
+  {
+    "id": "s097",
+    "term": "periodt",
+    "english_equivalent": "end of discussion",
+    "meaning": "Means there is no more arguing because it is final.",
+    "example": "We are watching this movie, periodt.",
+    "vibe_check": "Playful with friends; rude with elders.",
+    "headline": "PERIODT: DISCUSSION OVER, NO APPEALS",
+    "tone": "playful"
+  },
+  {
+    "id": "s098",
+    "term": "red flag",
+    "english_equivalent": "warning sign",
+    "meaning": "A sign that something may be wrong.",
+    "example": "Never replying to messages is a red flag.",
+    "vibe_check": "A useful phrase for warning signs; fine in most chats.",
+    "headline": "RED FLAG: WARNING SIGN WAVES HIGH",
+    "tone": "negative"
+  },
+  {
+    "id": "s099",
+    "term": "plot twist",
+    "english_equivalent": "surprise turn",
+    "meaning": "A surprising change in a story or in real life.",
+    "example": "Plot twist: the quiet kid won the contest.",
+    "vibe_check": "Fun anywhere casual.",
+    "headline": "PLOT TWIST: SHOCK CHANGES EVERYTHING",
+    "tone": "playful"
+  },
+  {
+    "id": "s100",
+    "term": "sleep on",
+    "english_equivalent": "underrate",
+    "meaning": "To ignore or underestimate something good.",
+    "example": "Do not sleep on that cheap cafe; it is great.",
+    "vibe_check": "Fine in casual speech.",
+    "headline": "SLEPT ON: HIDDEN GEM FINALLY NOTICED",
+    "tone": "positive"
+  }
+]

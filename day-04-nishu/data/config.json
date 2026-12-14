@@ -1,0 +1,60 @@
+{
+  "scale_min": 1,
+  "scale_max": 10,
+  "start_level": 5,
+  "test_length": 20,
+  "daily_band_above": 1,
+  "retest_after_days": 14,
+  "editor_notes": [
+    {
+      "min_level": 1,
+      "max_level": 1,
+      "text": "EXTRA! Local reader starts small. The only way from here is up."
+    },
+    {
+      "min_level": 2,
+      "max_level": 2,
+      "text": "Early edition: the basics are in, the long words are still scary."
+    },
+    {
+      "min_level": 3,
+      "max_level": 3,
+      "text": "Getting warmer. Everyday words no longer make you sweat."
+    },
+    {
+      "min_level": 4,
+      "max_level": 4,
+      "text": "Steady progress reported. The crossword page is starting to look friendly."
+    },
+    {
+      "min_level": 5,
+      "max_level": 5,
+      "text": "Mid-table reader. Solid ground, with plenty of room to climb."
+    },
+    {
+      "min_level": 6,
+      "max_level": 6,
+      "text": "Rising fast. Longer words are starting to look less scary."
+    },
+    {
+      "min_level": 7,
+      "max_level": 7,
+      "text": "Solid. Words get spicier from here, so keep reading."
+    },
+    {
+      "min_level": 8,
+      "max_level": 8,
+      "text": "Sharp reader spotted. The library is taking notes."
+    },
+    {
+      "min_level": 9,
+      "max_level": 9,
+      "text": "Near the top shelf. Even the dictionary is impressed."
+    },
+    {
+      "min_level": 10,
+      "max_level": 10,
+      "text": "STOP THE PRESSES! Top of the scale. Only the rare words are left."
+    }
+  ]
+}

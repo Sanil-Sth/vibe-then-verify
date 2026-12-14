@@ -1,0 +1,66 @@
+/* base.css: colors, fonts, reset, page basics.
+   Rules of this design: flat colors, hard 3px ink outlines, hard offset shadows, no soft shadows. */
+
+:root {
+  --paper: #f3e6c4;        /* warm newsprint */
+  --paper-deep: #e9d8a8;   /* slightly darker newsprint for panels */
+  --ink: #15120f;          /* ink black */
+  --red: #cf2419;          /* the one strong red */
+  --salmon: #f5ac8b;       /* Gen Z supplement paper */
+  --salmon-deep: #ee9770;
+
+  --line: 3px;             /* outline thickness */
+  --rule: 1.5px;           /* thin column rules */
+  --shadow: 5px 5px 0 var(--ink);
+
+  --font-head: 'Anton', 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  --font-body: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --font-type: 'Special Elite', 'Courier New', monospace;
+
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --maxw: 1120px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.125rem;      /* 18px: large and readable */
+  line-height: 1.55;
+  min-height: 100vh;
+  overflow-x: clip;         /* big art may bleed off the edge without a sideways scrollbar */
+}
+body[data-route='genz'] { background: var(--salmon); }
+
+h1, h2, h3, p, ul, ol, blockquote { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img { max-width: 100%; height: auto; display: block; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+
+h1, h2, h3 {
+  font-family: var(--font-head);
+  font-weight: 400;          /* Anton is already heavy */
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.02;
+}
+
+:focus-visible { outline: 4px solid var(--red); outline-offset: 3px; }
+main:focus { outline: none; }
+
+.skip {
+  position: absolute; left: -999px; top: 0;
+  background: var(--ink); color: var(--paper); padding: .5rem 1rem; z-index: 100;
+}
+.skip:focus { left: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}

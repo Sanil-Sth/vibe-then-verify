@@ -1,0 +1,6783 @@
+[
+  {
+    "id": "w001",
+    "word": "ambiguous",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "am-BIG-yoo-us",
+    "meaning": "Having more than one possible meaning, so it is unclear.",
+    "example": "The teacher's ambiguous instructions left the class confused about the deadline.",
+    "synonym": [
+      "unclear",
+      "vague"
+    ],
+    "antonym": [
+      "clear",
+      "obvious"
+    ],
+    "origin": "Latin ambiguus, meaning doubtful or uncertain",
+    "quiz_options": [
+      "Extremely large and impressive in size.",
+      "Done in a hurry without thinking carefully.",
+      "Easy to understand at first glance."
+    ]
+  },
+  {
+    "id": "w002",
+    "word": "reluctant",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "rih-LUK-tunt",
+    "meaning": "Unwilling to do something and slow to agree to it.",
+    "example": "She was reluctant to speak in front of the whole college.",
+    "synonym": [
+      "unwilling",
+      "hesitant"
+    ],
+    "antonym": [
+      "eager",
+      "willing"
+    ],
+    "origin": "Latin reluctari, meaning to struggle against",
+    "quiz_options": [
+      "Very excited and full of energy.",
+      "Able to be trusted completely.",
+      "Tired after doing a lot of work."
+    ]
+  },
+  {
+    "id": "w003",
+    "word": "inevitable",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "in-EV-ih-tuh-bul",
+    "meaning": "Certain to happen and impossible to avoid.",
+    "example": "With so little revision, failing the exam felt inevitable.",
+    "synonym": [
+      "unavoidable",
+      "certain"
+    ],
+    "antonym": [
+      "avoidable",
+      "unlikely"
+    ],
+    "origin": "Latin inevitabilis, meaning unavoidable",
+    "quiz_options": [
+      "Too small to be noticed.",
+      "Impossible to believe or trust.",
+      "Likely to happen only once."
+    ]
+  },
+  {
+    "id": "w004",
+    "word": "benevolent",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "buh-NEV-uh-lunt",
+    "meaning": "Kind and generous, wanting to help other people.",
+    "example": "The benevolent businessman paid school fees for fifty village children.",
+    "synonym": [
+      "kind",
+      "generous"
+    ],
+    "antonym": [
+      "cruel",
+      "selfish"
+    ],
+    "origin": "Latin bene volens, meaning well-wishing",
+    "quiz_options": [
+      "Quick to become angry at small things.",
+      "Very clever but dishonest.",
+      "Strict and unwilling to change rules."
+    ]
+  },
+  {
+    "id": "w005",
+    "word": "meticulous",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "muh-TIK-yuh-lus",
+    "meaning": "Very careful and paying close attention to every small detail.",
+    "example": "He kept meticulous notes during every lecture.",
+    "synonym": [
+      "careful",
+      "thorough"
+    ],
+    "antonym": [
+      "careless",
+      "sloppy"
+    ],
+    "origin": "Latin metus, meaning fear; the meaning later shifted to very careful",
+    "quiz_options": [
+      "Moving very fast without stopping.",
+      "Interested only in money.",
+      "Confused and unable to decide."
+    ]
+  },
+  {
+    "id": "w006",
+    "word": "pragmatic",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "prag-MAT-ik",
+    "meaning": "Dealing with problems in a practical way rather than with ideas.",
+    "example": "A pragmatic student picks subjects that lead to real job options.",
+    "synonym": [
+      "practical",
+      "realistic"
+    ],
+    "antonym": [
+      "idealistic",
+      "impractical"
+    ],
+    "origin": "Greek pragmatikos, meaning skilled in business or action",
+    "quiz_options": [
+      "Believing that everything will turn out perfectly.",
+      "Showing great respect for old traditions.",
+      "Easily upset by small problems."
+    ]
+  },
+  {
+    "id": "w007",
+    "word": "scrutinize",
+    "difficulty": 5,
+    "part_of_speech": "verb",
+    "pronunciation": "SKROO-tuh-nyze",
+    "meaning": "To examine something very closely and carefully.",
+    "example": "The editor will scrutinize every line before the article is printed.",
+    "synonym": [
+      "examine",
+      "inspect"
+    ],
+    "antonym": [
+      "ignore",
+      "overlook"
+    ],
+    "origin": "Latin scrutari, meaning to search or examine",
+    "quiz_options": [
+      "To copy something quickly from another person.",
+      "To praise someone in front of others.",
+      "To hide something so nobody can find it."
+    ]
+  },
+  {
+    "id": "w008",
+    "word": "diligent",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "DIL-ih-junt",
+    "meaning": "Showing steady, careful effort in work or study.",
+    "example": "Diligent students revise a little every day instead of cramming.",
+    "synonym": [
+      "hardworking",
+      "industrious"
+    ],
+    "antonym": [
+      "lazy",
+      "careless"
+    ],
+    "origin": "Latin diligens, meaning careful and attentive",
+    "quiz_options": [
+      "Naturally gifted without needing to try.",
+      "Always arriving late to class.",
+      "Very proud of one's own success."
+    ]
+  },
+  {
+    "id": "w009",
+    "word": "eloquent",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "EL-uh-kwunt",
+    "meaning": "Able to speak or write clearly and in a convincing way.",
+    "example": "The eloquent speaker moved the audience to tears.",
+    "synonym": [
+      "articulate",
+      "expressive"
+    ],
+    "antonym": [
+      "inarticulate",
+      "tongue-tied"
+    ],
+    "origin": "Latin eloqui, meaning to speak out",
+    "quiz_options": [
+      "Speaking very loudly in public.",
+      "Unable to speak because of fear.",
+      "Speaking many languages perfectly."
+    ]
+  },
+  {
+    "id": "w010",
+    "word": "obsolete",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "ob-suh-LEET",
+    "meaning": "No longer used because something newer and better has replaced it.",
+    "example": "Floppy disks became obsolete once USB drives appeared.",
+    "synonym": [
+      "outdated",
+      "old-fashioned"
+    ],
+    "antonym": [
+      "modern",
+      "current"
+    ],
+    "origin": "Latin obsolescere, meaning to fall into disuse",
+    "quiz_options": [
+      "Very expensive and difficult to buy.",
+      "Broken but easy to repair.",
+      "Newly invented and not yet tested."
+    ]
+  },
+  {
+    "id": "w011",
+    "word": "mitigate",
+    "difficulty": 5,
+    "part_of_speech": "verb",
+    "pronunciation": "MIT-ih-gayt",
+    "meaning": "To make something bad less serious, harmful or painful.",
+    "example": "Planting trees can mitigate the effects of air pollution in the city.",
+    "synonym": [
+      "reduce",
+      "lessen"
+    ],
+    "antonym": [
+      "worsen",
+      "increase"
+    ],
+    "origin": "Latin mitigare, meaning to soften",
+    "quiz_options": [
+      "To measure something very exactly.",
+      "To move something to a safer place.",
+      "To blame someone else for a mistake."
+    ]
+  },
+  {
+    "id": "w012",
+    "word": "prudent",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "PROO-dunt",
+    "meaning": "Careful and sensible, thinking ahead to avoid trouble.",
+    "example": "It is prudent to save some money before starting a business.",
+    "synonym": [
+      "wise",
+      "sensible"
+    ],
+    "antonym": [
+      "reckless",
+      "foolish"
+    ],
+    "origin": "Latin prudens, meaning foreseeing or wise",
+    "quiz_options": [
+      "Too shy to speak with strangers.",
+      "Quick to judge other people.",
+      "Very proud of one's own wealth."
+    ]
+  },
+  {
+    "id": "w013",
+    "word": "candid",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "KAN-did",
+    "meaning": "Honest and direct, even when the truth is not pleasant.",
+    "example": "Thank you for your candid feedback on my project.",
+    "synonym": [
+      "honest",
+      "frank"
+    ],
+    "antonym": [
+      "dishonest",
+      "evasive"
+    ],
+    "origin": "Latin candidus, meaning white, pure or sincere",
+    "quiz_options": [
+      "Sweet and pleasant to taste.",
+      "Pretending to be someone else.",
+      "Done without any planning at all."
+    ]
+  },
+  {
+    "id": "w014",
+    "word": "frugal",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "FROO-gul",
+    "meaning": "Careful about spending money and avoiding waste.",
+    "example": "As a frugal student, she cooked at home instead of eating out.",
+    "synonym": [
+      "thrifty",
+      "economical"
+    ],
+    "antonym": [
+      "wasteful",
+      "extravagant"
+    ],
+    "origin": "Latin frugalis, related to frux, meaning fruit or produce",
+    "quiz_options": [
+      "Very rich and fond of luxury.",
+      "Greedy for more food than needed.",
+      "Unable to earn enough money."
+    ]
+  },
+  {
+    "id": "w015",
+    "word": "tangible",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "TAN-juh-bul",
+    "meaning": "Real enough to be touched or clearly seen as real.",
+    "example": "The new library was a tangible result of years of fundraising.",
+    "synonym": [
+      "concrete",
+      "real"
+    ],
+    "antonym": [
+      "intangible",
+      "imaginary"
+    ],
+    "origin": "Latin tangere, meaning to touch",
+    "quiz_options": [
+      "Twisted or tangled in a confusing way.",
+      "Very delicate and easy to break.",
+      "Hidden from view on purpose."
+    ]
+  },
+  {
+    "id": "w016",
+    "word": "resilient",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "rih-ZIL-yunt",
+    "meaning": "Able to recover quickly after difficulties or bad experiences.",
+    "example": "Resilient students learn from failure and try again.",
+    "synonym": [
+      "tough",
+      "adaptable"
+    ],
+    "antonym": [
+      "fragile",
+      "vulnerable"
+    ],
+    "origin": "Latin resilire, meaning to jump back",
+    "quiz_options": [
+      "Unwilling to accept help from others.",
+      "Living in the same place for many years.",
+      "Slow to react to sudden changes."
+    ]
+  },
+  {
+    "id": "w017",
+    "word": "dilemma",
+    "difficulty": 5,
+    "part_of_speech": "noun",
+    "pronunciation": "dih-LEM-uh",
+    "meaning": "A difficult situation where you must choose between two options.",
+    "example": "She faced a dilemma: join her friends or study for the exam.",
+    "synonym": [
+      "quandary",
+      "predicament"
+    ],
+    "antonym": [],
+    "origin": "Greek di-, meaning two, and lemma, meaning proposition",
+    "quiz_options": [
+      "A short break between two lessons.",
+      "A mistake that is made twice.",
+      "A secret agreement between two people."
+    ]
+  },
+  {
+    "id": "w018",
+    "word": "plausible",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "PLAW-zuh-bul",
+    "meaning": "Seeming reasonable and possible to believe.",
+    "example": "His excuse for being late sounded plausible, so the teacher accepted it.",
+    "synonym": [
+      "believable",
+      "credible"
+    ],
+    "antonym": [
+      "implausible",
+      "unbelievable"
+    ],
+    "origin": "Latin plausibilis, meaning deserving applause",
+    "quiz_options": [
+      "Loud and attracting a lot of attention.",
+      "Proven true by scientific tests.",
+      "Easy to bend without breaking."
+    ]
+  },
+  {
+    "id": "w019",
+    "word": "skeptical",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "SKEP-tih-kul",
+    "meaning": "Doubting that something is true or will really work.",
+    "example": "I was skeptical about the ad that promised perfect grades in one week.",
+    "synonym": [
+      "doubtful",
+      "suspicious"
+    ],
+    "antonym": [
+      "convinced",
+      "trusting"
+    ],
+    "origin": "Greek skeptikos, meaning thoughtful or inquiring",
+    "quiz_options": [
+      "Extremely afraid of unknown places.",
+      "Always happy and positive about everything.",
+      "Careless about spelling and grammar."
+    ]
+  },
+  {
+    "id": "w020",
+    "word": "versatile",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "VUR-suh-tul",
+    "meaning": "Able to do many different things or be used in many ways.",
+    "example": "Python is a versatile language used for websites, games and data analysis.",
+    "synonym": [
+      "flexible",
+      "adaptable"
+    ],
+    "antonym": [
+      "limited",
+      "specialized"
+    ],
+    "origin": "Latin versatilis, meaning turning or movable",
+    "quiz_options": [
+      "Famous in many different countries.",
+      "Written in verse like a poem.",
+      "Strong enough to carry heavy loads."
+    ]
+  },
+  {
+    "id": "w021",
+    "word": "hypothesis",
+    "difficulty": 5,
+    "part_of_speech": "noun",
+    "pronunciation": "hy-POTH-uh-sis",
+    "meaning": "An idea that is suggested as an explanation and still needs testing.",
+    "example": "Our hypothesis was that plants grow faster with more sunlight.",
+    "synonym": [
+      "theory",
+      "assumption"
+    ],
+    "antonym": [
+      "fact",
+      "proof"
+    ],
+    "origin": "Greek hypothesis, meaning foundation or supposition",
+    "quiz_options": [
+      "The final answer at the end of an experiment.",
+      "A tool used to measure small objects.",
+      "A rule that no one is allowed to question."
+    ]
+  },
+  {
+    "id": "w022",
+    "word": "considerably",
+    "difficulty": 5,
+    "part_of_speech": "adverb",
+    "pronunciation": "kun-SID-ur-uh-blee",
+    "meaning": "By a large amount; to a great degree.",
+    "example": "Prices in Kathmandu have risen considerably over the last five years.",
+    "synonym": [
+      "greatly",
+      "significantly"
+    ],
+    "antonym": [
+      "slightly",
+      "barely"
+    ],
+    "origin": "From consider, from Latin considerare, meaning to examine closely",
+    "quiz_options": [
+      "In a kind and thoughtful way.",
+      "After a very long delay.",
+      "Only once in a while."
+    ]
+  },
+  {
+    "id": "w023",
+    "word": "emphasize",
+    "difficulty": 5,
+    "part_of_speech": "verb",
+    "pronunciation": "EM-fuh-size",
+    "meaning": "To give special importance to something so people notice it.",
+    "example": "The teacher emphasized the need to read the question twice.",
+    "synonym": [
+      "stress",
+      "highlight"
+    ],
+    "antonym": [
+      "downplay",
+      "ignore"
+    ],
+    "origin": "Greek emphasis, meaning indication or appearance",
+    "quiz_options": [
+      "To make something larger than it really is.",
+      "To repeat something until people are bored.",
+      "To say something very quietly."
+    ]
+  },
+  {
+    "id": "w024",
+    "word": "contemplate",
+    "difficulty": 5,
+    "part_of_speech": "verb",
+    "pronunciation": "KON-tum-playt",
+    "meaning": "To think about something deeply for a long time.",
+    "example": "He sat by the river and contemplated his choice of university.",
+    "synonym": [
+      "consider",
+      "ponder"
+    ],
+    "antonym": [
+      "ignore",
+      "dismiss"
+    ],
+    "origin": "Latin contemplari, meaning to observe or consider",
+    "quiz_options": [
+      "To complain about something repeatedly.",
+      "To plan a celebration with friends.",
+      "To look at something only for a second."
+    ]
+  },
+  {
+    "id": "w025",
+    "word": "subtle",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "SUT-ul",
+    "meaning": "Small or delicate and not obvious, so it is hard to notice.",
+    "example": "There was a subtle difference between the two shades of blue.",
+    "synonym": [
+      "delicate",
+      "faint"
+    ],
+    "antonym": [
+      "obvious",
+      "blatant"
+    ],
+    "origin": "Latin subtilis, meaning fine or delicate",
+    "quiz_options": [
+      "Loud and impossible to ignore.",
+      "Having a very sharp or bitter taste.",
+      "Cheap and made from poor materials."
+    ]
+  },
+  {
+    "id": "w026",
+    "word": "vivid",
+    "difficulty": 5,
+    "part_of_speech": "adjective",
+    "pronunciation": "VIV-id",
+    "meaning": "Very clear, bright or detailed, so it feels real.",
+    "example": "She has vivid memories of watching the festival lights as a child.",
+    "synonym": [
+      "bright",
+      "lifelike"
+    ],
+    "antonym": [
+      "dull",
+      "faint"
+    ],
+    "origin": "Latin vividus, meaning full of life",
+    "quiz_options": [
+      "Old and covered in dust.",
+      "Hard to remember or recall.",
+      "Greatly exaggerated or untrue."
+    ]
+  },
+  {
+    "id": "w027",
+    "word": "obstacle",
+    "difficulty": 5,
+    "part_of_speech": "noun",
+    "pronunciation": "OB-stuh-kul",
+    "meaning": "Something that blocks your way or makes progress difficult.",
+    "example": "Poor internet was the biggest obstacle to her online classes.",
+    "synonym": [
+      "barrier",
+      "hurdle"
+    ],
+    "antonym": [
+      "help",
+      "advantage"
+    ],
+    "origin": "Latin obstaculum, meaning something standing in the way",
+    "quiz_options": [
+      "A prize given for hard work.",
+      "A short and simple instruction.",
+      "A place where people meet and talk."
+    ]
+  },
+  {
+    "id": "w028",
+    "word": "thrive",
+    "difficulty": 5,
+    "part_of_speech": "verb",
+    "pronunciation": "THRYVE",
+    "meaning": "To grow, develop and be successful or healthy.",
+    "example": "Many small businesses thrive during the festival season.",
+    "synonym": [
+      "flourish",
+      "prosper"
+    ],
+    "antonym": [
+      "decline",
+      "struggle"
+    ],
+    "origin": "From Old Norse, meaning to grow and prosper",
+    "quiz_options": [
+      "To shake with cold or fear.",
+      "To throw something with great force.",
+      "To survive only with great difficulty."
+    ]
+  },
+  {
+    "id": "w029",
+    "word": "deliberately",
+    "difficulty": 5,
+    "part_of_speech": "adverb",
+    "pronunciation": "dih-LIB-ur-it-lee",
+    "meaning": "On purpose, after thinking about it, and not by accident.",
+    "example": "He deliberately chose a quiet seat so he could focus.",
+    "synonym": [
+      "intentionally",
+      "purposely"
+    ],
+    "antonym": [
+      "accidentally",
+      "unintentionally"
+    ],
+    "origin": "Latin deliberare, meaning to weigh carefully",
+    "quiz_options": [
+      "Slowly and with great difficulty.",
+      "Without caring about other people.",
+      "Very quickly and without thinking."
+    ]
+  },
+  {
+    "id": "w030",
+    "word": "consensus",
+    "difficulty": 5,
+    "part_of_speech": "noun",
+    "pronunciation": "kun-SEN-sus",
+    "meaning": "General agreement among all the people in a group.",
+    "example": "After a long debate, the committee reached a consensus on the new rules.",
+    "synonym": [
+      "agreement",
+      "harmony"
+    ],
+    "antonym": [
+      "disagreement",
+      "conflict"
+    ],
+    "origin": "Latin consensus, meaning agreement",
+    "quiz_options": [
+      "A count of how many people live in a place.",
+      "A vote won by only a few people.",
+      "A formal written complaint."
+    ]
+  },
+  {
+    "id": "w031",
+    "word": "ambivalent",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "am-BIV-uh-lunt",
+    "meaning": "Having mixed feelings about something, unsure whether you like it.",
+    "example": "He felt ambivalent about moving abroad because he would miss his family.",
+    "synonym": [
+      "uncertain",
+      "undecided"
+    ],
+    "antonym": [
+      "certain",
+      "decided"
+    ],
+    "origin": "A modern word built from Latin ambi-, meaning both",
+    "quiz_options": [
+      "Strongly against something and refusing to discuss it.",
+      "Able to use both hands equally well.",
+      "Very happy and excited about something."
+    ]
+  },
+  {
+    "id": "w032",
+    "word": "arbitrary",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "AR-bih-trer-ee",
+    "meaning": "Based on random choice or personal whim, not on reason.",
+    "example": "The rule seemed arbitrary because nobody could explain the reason for it.",
+    "synonym": [
+      "random",
+      "unreasoned"
+    ],
+    "antonym": [
+      "logical",
+      "reasoned"
+    ],
+    "origin": "Latin arbitrarius, meaning depending on the will of a judge",
+    "quiz_options": [
+      "Decided by a group after long discussion.",
+      "Related to a legal court or judge.",
+      "Done in a very fair and equal way."
+    ]
+  },
+  {
+    "id": "w033",
+    "word": "comprehensive",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "kom-prih-HEN-siv",
+    "meaning": "Including all or nearly all the important parts of something.",
+    "example": "The guidebook gives a comprehensive list of hiking trails in Nepal.",
+    "synonym": [
+      "complete",
+      "thorough"
+    ],
+    "antonym": [
+      "partial",
+      "limited"
+    ],
+    "origin": "Latin comprehendere, meaning to seize or include",
+    "quiz_options": [
+      "Easy for beginners to understand quickly.",
+      "Written in a very short form.",
+      "Checked and approved by experts."
+    ]
+  },
+  {
+    "id": "w034",
+    "word": "conventional",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "kun-VEN-shuh-nul",
+    "meaning": "Following the usual, accepted way of doing things.",
+    "example": "She chose a conventional career instead of starting her own business.",
+    "synonym": [
+      "traditional",
+      "standard"
+    ],
+    "antonym": [
+      "unconventional",
+      "unusual"
+    ],
+    "origin": "Latin conventio, meaning a coming together or agreement",
+    "quiz_options": [
+      "Related to a large public meeting.",
+      "Very modern and full of new ideas.",
+      "Suitable for a formal ceremony."
+    ]
+  },
+  {
+    "id": "w035",
+    "word": "discrepancy",
+    "difficulty": 6,
+    "part_of_speech": "noun",
+    "pronunciation": "dis-KREP-un-see",
+    "meaning": "A difference between two things that should be the same.",
+    "example": "The teacher found a discrepancy between the two sets of marks.",
+    "synonym": [
+      "difference",
+      "inconsistency"
+    ],
+    "antonym": [
+      "agreement",
+      "match"
+    ],
+    "origin": "Latin discrepare, meaning to sound differently",
+    "quiz_options": [
+      "A small gift given to say thank you.",
+      "A sudden loss of money or goods.",
+      "A polite way of refusing an offer."
+    ]
+  },
+  {
+    "id": "w036",
+    "word": "elaborate",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "ih-LAB-ur-it",
+    "meaning": "Having many carefully planned parts and a lot of detail.",
+    "example": "The family prepared an elaborate feast for the Dashain celebration.",
+    "synonym": [
+      "detailed",
+      "complex"
+    ],
+    "antonym": [
+      "simple",
+      "plain"
+    ],
+    "origin": "Latin elaborare, meaning to work out with effort",
+    "quiz_options": [
+      "Cheap and made in a hurry.",
+      "Very old and slightly damaged.",
+      "Done in secret without telling anyone."
+    ]
+  },
+  {
+    "id": "w037",
+    "word": "feasible",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "FEE-zuh-bul",
+    "meaning": "Possible to do and likely to work in practice.",
+    "example": "Finishing the project in two weeks is feasible if we share the work.",
+    "synonym": [
+      "possible",
+      "workable"
+    ],
+    "antonym": [
+      "impossible",
+      "impractical"
+    ],
+    "origin": "Old French faisable, from faire, meaning to do",
+    "quiz_options": [
+      "Likely to cause serious trouble later.",
+      "Costing much more than expected.",
+      "Easy to forget after a short time."
+    ]
+  },
+  {
+    "id": "w038",
+    "word": "inherent",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "in-HEER-unt",
+    "meaning": "Existing as a natural and permanent part of something.",
+    "example": "Some risk is inherent in every business.",
+    "synonym": [
+      "built-in",
+      "natural"
+    ],
+    "antonym": [
+      "external",
+      "acquired"
+    ],
+    "origin": "Latin inhaerere, meaning to stick to",
+    "quiz_options": [
+      "Passed on in a will after someone dies.",
+      "Added later by someone else.",
+      "Easy to see from far away."
+    ]
+  },
+  {
+    "id": "w039",
+    "word": "integrity",
+    "difficulty": 6,
+    "part_of_speech": "noun",
+    "pronunciation": "in-TEG-rih-tee",
+    "meaning": "Being honest and always following strong moral principles.",
+    "example": "The judge was respected for his integrity and refused every bribe.",
+    "synonym": [
+      "honesty",
+      "honor"
+    ],
+    "antonym": [
+      "dishonesty",
+      "corruption"
+    ],
+    "origin": "Latin integer, meaning whole or complete",
+    "quiz_options": [
+      "Great intelligence and quick thinking.",
+      "The ability to lead large groups.",
+      "Skill in solving difficult puzzles."
+    ]
+  },
+  {
+    "id": "w040",
+    "word": "negligent",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "NEG-lih-junt",
+    "meaning": "Failing to take proper care of something or someone.",
+    "example": "The negligent driver forgot to check his brakes before the trip.",
+    "synonym": [
+      "careless",
+      "neglectful"
+    ],
+    "antonym": [
+      "careful",
+      "attentive"
+    ],
+    "origin": "Latin neglegere, meaning to disregard",
+    "quiz_options": [
+      "Willing to forgive other people's mistakes.",
+      "Always negotiating to get a better deal.",
+      "Unable to see or hear well."
+    ]
+  },
+  {
+    "id": "w041",
+    "word": "ostentatious",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "os-ten-TAY-shus",
+    "meaning": "Showing off wealth or importance in order to impress people.",
+    "example": "His ostentatious gold watch made everyone in the room stare.",
+    "synonym": [
+      "showy",
+      "flashy"
+    ],
+    "antonym": [
+      "modest",
+      "humble"
+    ],
+    "origin": "Latin ostentare, meaning to display",
+    "quiz_options": [
+      "Very strict and serious in manner.",
+      "Quietly generous to people in need.",
+      "Quick to become angry in public."
+    ]
+  },
+  {
+    "id": "w042",
+    "word": "paradox",
+    "difficulty": 6,
+    "part_of_speech": "noun",
+    "pronunciation": "PAR-uh-doks",
+    "meaning": "A statement that seems to contradict itself but may still be true.",
+    "example": "It is a paradox that the more you learn, the more you realize you don't know.",
+    "synonym": [
+      "contradiction",
+      "puzzle"
+    ],
+    "antonym": [],
+    "origin": "Greek paradoxos, meaning contrary to expectation",
+    "quiz_options": [
+      "A rule that applies to everyone equally.",
+      "A short story that teaches a lesson.",
+      "A mistake that is easy to fix."
+    ]
+  },
+  {
+    "id": "w043",
+    "word": "persevere",
+    "difficulty": 6,
+    "part_of_speech": "verb",
+    "pronunciation": "pur-suh-VEER",
+    "meaning": "To keep trying to do something even when it is difficult.",
+    "example": "If you persevere with daily practice, your English will improve.",
+    "synonym": [
+      "persist",
+      "continue"
+    ],
+    "antonym": [
+      "quit",
+      "give up"
+    ],
+    "origin": "Latin perseverare, meaning to continue steadily",
+    "quiz_options": [
+      "To change your plan whenever problems appear.",
+      "To search carefully for a lost object.",
+      "To follow someone secretly."
+    ]
+  },
+  {
+    "id": "w044",
+    "word": "profound",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "pruh-FOUND",
+    "meaning": "Very deep, strong or serious in meaning or feeling.",
+    "example": "The earthquake had a profound effect on the whole community.",
+    "synonym": [
+      "deep",
+      "intense"
+    ],
+    "antonym": [
+      "shallow",
+      "superficial"
+    ],
+    "origin": "Latin profundus, meaning deep",
+    "quiz_options": [
+      "Easy to see and understand quickly.",
+      "Likely to disappear after a short time.",
+      "Funny in a way that makes people laugh."
+    ]
+  },
+  {
+    "id": "w045",
+    "word": "spontaneous",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "spon-TAY-nee-us",
+    "meaning": "Happening naturally without being planned or forced.",
+    "example": "Their spontaneous trip to Pokhara was the best weekend of the year.",
+    "synonym": [
+      "unplanned",
+      "impulsive"
+    ],
+    "antonym": [
+      "planned",
+      "deliberate"
+    ],
+    "origin": "Latin sponte, meaning of one's own accord",
+    "quiz_options": [
+      "Arranged carefully many weeks ahead.",
+      "Done only when someone gives an order.",
+      "Repeated again and again every day."
+    ]
+  },
+  {
+    "id": "w046",
+    "word": "substantial",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "sub-STAN-shul",
+    "meaning": "Large in amount, size or importance.",
+    "example": "She received a substantial scholarship that covered all her fees.",
+    "synonym": [
+      "considerable",
+      "significant"
+    ],
+    "antonym": [
+      "small",
+      "minor"
+    ],
+    "origin": "Latin substantia, meaning essence or material",
+    "quiz_options": [
+      "Used in place of something else.",
+      "Weak and easy to break.",
+      "Available only for a short time."
+    ]
+  },
+  {
+    "id": "w047",
+    "word": "superficial",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "soo-per-FISH-ul",
+    "meaning": "Only on the surface and lacking deeper thought or detail.",
+    "example": "A superficial reading of the book will not prepare you for the exam.",
+    "synonym": [
+      "shallow",
+      "surface-level"
+    ],
+    "antonym": [
+      "deep",
+      "thorough"
+    ],
+    "origin": "Latin superficies, meaning surface",
+    "quiz_options": [
+      "Better than all the others.",
+      "Related to the supernatural or spirits.",
+      "Large enough to cover a wide area."
+    ]
+  },
+  {
+    "id": "w048",
+    "word": "transparent",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "trans-PAIR-unt",
+    "meaning": "Easy to see through, or open and honest about actions.",
+    "example": "The school promised to be transparent about how it spends fee money.",
+    "synonym": [
+      "clear",
+      "open"
+    ],
+    "antonym": [
+      "opaque",
+      "secretive"
+    ],
+    "origin": "Latin trans, meaning through, and parere, meaning to appear",
+    "quiz_options": [
+      "Moving from one place to another.",
+      "Changing shape quickly and often.",
+      "Hard to see because it is very small."
+    ]
+  },
+  {
+    "id": "w049",
+    "word": "unanimous",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "yoo-NAN-uh-mus",
+    "meaning": "Agreed on by everyone, with no one disagreeing.",
+    "example": "The class made a unanimous decision to visit the museum.",
+    "synonym": [
+      "united",
+      "agreed"
+    ],
+    "antonym": [
+      "divided",
+      "split"
+    ],
+    "origin": "Latin unus, meaning one, and animus, meaning mind",
+    "quiz_options": [
+      "Chosen by a small group in secret.",
+      "Known only by name and not by face.",
+      "Decided by a single powerful person."
+    ]
+  },
+  {
+    "id": "w050",
+    "word": "validate",
+    "difficulty": 6,
+    "part_of_speech": "verb",
+    "pronunciation": "VAL-ih-dayt",
+    "meaning": "To prove or confirm that something is true or acceptable.",
+    "example": "The test results validate our idea that sleep improves memory.",
+    "synonym": [
+      "confirm",
+      "verify"
+    ],
+    "antonym": [
+      "disprove",
+      "reject"
+    ],
+    "origin": "Latin validus, meaning strong",
+    "quiz_options": [
+      "To make something look more attractive.",
+      "To measure the size of something exactly.",
+      "To change something to fit new rules."
+    ]
+  },
+  {
+    "id": "w051",
+    "word": "whimsical",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "WIM-zih-kul",
+    "meaning": "Playful and unusual in a way that is charming but not practical.",
+    "example": "The cafe had whimsical decorations, including chairs hanging from the ceiling.",
+    "synonym": [
+      "playful",
+      "quirky"
+    ],
+    "antonym": [
+      "serious",
+      "practical"
+    ],
+    "origin": "From whimsy, a word of uncertain origin",
+    "quiz_options": [
+      "Sad and full of deep thoughts.",
+      "Fast and always in a hurry.",
+      "Strict and following every rule."
+    ]
+  },
+  {
+    "id": "w052",
+    "word": "abundant",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "uh-BUN-dunt",
+    "meaning": "Existing in very large amounts, more than enough.",
+    "example": "Fresh vegetables are abundant in the market during the summer.",
+    "synonym": [
+      "plentiful",
+      "ample"
+    ],
+    "antonym": [
+      "scarce",
+      "rare"
+    ],
+    "origin": "Latin abundare, meaning to overflow",
+    "quiz_options": [
+      "Expensive and hard to find.",
+      "Left behind and forgotten.",
+      "Coming from another country."
+    ]
+  },
+  {
+    "id": "w053",
+    "word": "acquire",
+    "difficulty": 6,
+    "part_of_speech": "verb",
+    "pronunciation": "uh-KWYR",
+    "meaning": "To get or gain something, often through effort over time.",
+    "example": "Students acquire new vocabulary by reading a little every day.",
+    "synonym": [
+      "obtain",
+      "gain"
+    ],
+    "antonym": [
+      "lose",
+      "give up"
+    ],
+    "origin": "Latin acquirere, meaning to get in addition",
+    "quiz_options": [
+      "To ask for something politely.",
+      "To search for something that is lost.",
+      "To give something to charity."
+    ]
+  },
+  {
+    "id": "w054",
+    "word": "coherent",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "koh-HEER-unt",
+    "meaning": "Logical and clear, with all the parts fitting well together.",
+    "example": "Her essay was coherent, and every paragraph supported the main idea.",
+    "synonym": [
+      "logical",
+      "clear"
+    ],
+    "antonym": [
+      "confused",
+      "disjointed"
+    ],
+    "origin": "Latin cohaerere, meaning to stick together",
+    "quiz_options": [
+      "Written in very formal language.",
+      "Full of long and difficult words.",
+      "Copied from another source."
+    ]
+  },
+  {
+    "id": "w055",
+    "word": "compel",
+    "difficulty": 6,
+    "part_of_speech": "verb",
+    "pronunciation": "kum-PEL",
+    "meaning": "To force someone to do something or to make it necessary.",
+    "example": "Rising prices compelled many families to cut their spending.",
+    "synonym": [
+      "force",
+      "oblige"
+    ],
+    "antonym": [
+      "allow",
+      "discourage"
+    ],
+    "origin": "Latin compellere, meaning to drive together",
+    "quiz_options": [
+      "To compare two things carefully.",
+      "To invite someone to a party.",
+      "To finish a task before the deadline."
+    ]
+  },
+  {
+    "id": "w056",
+    "word": "exaggerate",
+    "difficulty": 6,
+    "part_of_speech": "verb",
+    "pronunciation": "ig-ZAJ-uh-rayt",
+    "meaning": "To describe something as bigger or better than it really is.",
+    "example": "He tends to exaggerate, so the fish he caught was not really that big.",
+    "synonym": [
+      "overstate",
+      "inflate"
+    ],
+    "antonym": [
+      "understate",
+      "downplay"
+    ],
+    "origin": "Latin exaggerare, meaning to heap up",
+    "quiz_options": [
+      "To correct a mistake in a calm way.",
+      "To tell the exact truth in every detail.",
+      "To forget something important."
+    ]
+  },
+  {
+    "id": "w057",
+    "word": "hinder",
+    "difficulty": 6,
+    "part_of_speech": "verb",
+    "pronunciation": "HIN-dur",
+    "meaning": "To make it difficult for someone to do something or make progress.",
+    "example": "Heavy rain can hinder the work of rescue teams.",
+    "synonym": [
+      "obstruct",
+      "hamper"
+    ],
+    "antonym": [
+      "help",
+      "assist"
+    ],
+    "origin": "Old English hindrian, meaning to hold back",
+    "quiz_options": [
+      "To hide something behind another object.",
+      "To follow someone from far behind.",
+      "To make something happen sooner."
+    ]
+  },
+  {
+    "id": "w058",
+    "word": "impartial",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "im-PAR-shul",
+    "meaning": "Fair and not favoring any one side over another.",
+    "example": "A referee must stay impartial and treat both teams equally.",
+    "synonym": [
+      "fair",
+      "neutral"
+    ],
+    "antonym": [
+      "biased",
+      "unfair"
+    ],
+    "origin": "Built from in-, meaning not, and partial",
+    "quiz_options": [
+      "Only half finished or incomplete.",
+      "Strongly supporting one particular side.",
+      "Unable to make any decision."
+    ]
+  },
+  {
+    "id": "w059",
+    "word": "lenient",
+    "difficulty": 6,
+    "part_of_speech": "adjective",
+    "pronunciation": "LEE-nee-unt",
+    "meaning": "Not strict, especially when giving punishment or enforcing rules.",
+    "example": "The teacher was lenient and allowed extra time for the late students.",
+    "synonym": [
+      "tolerant",
+      "merciful"
+    ],
+    "antonym": [
+      "strict",
+      "harsh"
+    ],
+    "origin": "Latin lenire, meaning to soften",
+    "quiz_options": [
+      "Very thin and tall in appearance.",
+      "Slow to understand new ideas.",
+      "Always willing to lend money."
+    ]
+  },
+  {
+    "id": "w060",
+    "word": "contradict",
+    "difficulty": 6,
+    "part_of_speech": "verb",
+    "pronunciation": "kon-truh-DIKT",
+    "meaning": "To say the opposite of what someone else has said.",
+    "example": "The new evidence contradicts the witness's earlier story.",
+    "synonym": [
+      "deny",
+      "oppose"
+    ],
+    "antonym": [
+      "agree",
+      "confirm"
+    ],
+    "origin": "Latin contra, meaning against, and dicere, meaning to speak",
+    "quiz_options": [
+      "To repeat what someone said word for word.",
+      "To ask a question about something unclear.",
+      "To explain a topic in simple words."
+    ]
+  },
+  {
+    "id": "w061",
+    "word": "adequate",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "AD-ih-kwit",
+    "meaning": "Enough in amount or quality for what is needed.",
+    "example": "The room was small but adequate for two students.",
+    "synonym": [
+      "enough",
+      "sufficient"
+    ],
+    "antonym": [
+      "inadequate",
+      "insufficient"
+    ],
+    "origin": "Latin adaequare, meaning to make equal",
+    "quiz_options": [
+      "Extremely good and better than expected.",
+      "Too much and more than needed.",
+      "Suitable only for young children."
+    ]
+  },
+  {
+    "id": "w062",
+    "word": "anticipate",
+    "difficulty": 4,
+    "part_of_speech": "verb",
+    "pronunciation": "an-TIS-ih-payt",
+    "meaning": "To expect something and prepare for it before it happens.",
+    "example": "We anticipate heavy traffic on the road during the festival.",
+    "synonym": [
+      "expect",
+      "foresee"
+    ],
+    "antonym": [
+      "doubt"
+    ],
+    "origin": "Latin anticipare, meaning to take beforehand",
+    "quiz_options": [
+      "To forget about something important.",
+      "To complain after something has happened.",
+      "To feel surprised when something happens."
+    ]
+  },
+  {
+    "id": "w063",
+    "word": "apparent",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "uh-PAIR-unt",
+    "meaning": "Easy to see or understand; clear to everyone.",
+    "example": "It was apparent from her smile that she had passed the exam.",
+    "synonym": [
+      "obvious",
+      "clear"
+    ],
+    "antonym": [
+      "hidden",
+      "unclear"
+    ],
+    "origin": "Latin apparere, meaning to appear",
+    "quiz_options": [
+      "Hidden and hard to find.",
+      "Related to a person's parents.",
+      "Doubtful and not fully trusted."
+    ]
+  },
+  {
+    "id": "w064",
+    "word": "awkward",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "AWK-wurd",
+    "meaning": "Uncomfortable or clumsy, making you feel embarrassed.",
+    "example": "There was an awkward silence after he forgot her name.",
+    "synonym": [
+      "clumsy",
+      "uncomfortable"
+    ],
+    "antonym": [
+      "graceful",
+      "comfortable"
+    ],
+    "origin": "From Old Norse afugr, meaning turned the wrong way",
+    "quiz_options": [
+      "Very skilled and graceful in movement.",
+      "Calm and relaxed in any situation.",
+      "Extremely proud of oneself."
+    ]
+  },
+  {
+    "id": "w065",
+    "word": "beneficial",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "ben-uh-FISH-ul",
+    "meaning": "Helpful and having a good effect.",
+    "example": "Regular exercise is beneficial for both body and mind.",
+    "synonym": [
+      "helpful",
+      "useful"
+    ],
+    "antonym": [
+      "harmful",
+      "damaging"
+    ],
+    "origin": "Latin beneficium, meaning a good deed",
+    "quiz_options": [
+      "Likely to cause damage over time.",
+      "Related to money kept in a bank.",
+      "Costing a lot of money."
+    ]
+  },
+  {
+    "id": "w066",
+    "word": "cautious",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "KAW-shus",
+    "meaning": "Careful to avoid danger or mistakes.",
+    "example": "Be cautious when crossing the road during rush hour.",
+    "synonym": [
+      "careful",
+      "wary"
+    ],
+    "antonym": [
+      "reckless",
+      "careless"
+    ],
+    "origin": "Latin cautio, meaning care or caution",
+    "quiz_options": [
+      "Eager to take big risks.",
+      "Loud and quick to argue.",
+      "Easily bored with routine work."
+    ]
+  },
+  {
+    "id": "w067",
+    "word": "compromise",
+    "difficulty": 4,
+    "part_of_speech": "noun",
+    "pronunciation": "KOM-pruh-myze",
+    "meaning": "An agreement where each side gives up something to settle a disagreement.",
+    "example": "We reached a compromise: pizza for dinner and a movie of her choice.",
+    "synonym": [
+      "agreement",
+      "settlement"
+    ],
+    "antonym": [
+      "conflict",
+      "disagreement"
+    ],
+    "origin": "Latin compromissum, meaning a mutual promise",
+    "quiz_options": [
+      "A strong argument won by one side.",
+      "A secret promise that is broken later.",
+      "A complete refusal to talk."
+    ]
+  },
+  {
+    "id": "w068",
+    "word": "convince",
+    "difficulty": 4,
+    "part_of_speech": "verb",
+    "pronunciation": "kun-VINS",
+    "meaning": "To make someone believe something is true or agree to do it.",
+    "example": "She convinced her parents to let her join the science club.",
+    "synonym": [
+      "persuade",
+      "assure"
+    ],
+    "antonym": [
+      "discourage",
+      "dissuade"
+    ],
+    "origin": "Latin convincere, meaning to overcome",
+    "quiz_options": [
+      "To trick someone into giving money.",
+      "To punish someone for a mistake.",
+      "To carry something to another place."
+    ]
+  },
+  {
+    "id": "w069",
+    "word": "crucial",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "KROO-shul",
+    "meaning": "Extremely important for success or for the final result.",
+    "example": "Sleep is crucial for remembering what you studied.",
+    "synonym": [
+      "essential",
+      "critical"
+    ],
+    "antonym": [
+      "unimportant",
+      "minor"
+    ],
+    "origin": "Latin crux, meaning cross",
+    "quiz_options": [
+      "Slightly useful but not needed.",
+      "Cruel and unkind to others.",
+      "Related to a very old tradition."
+    ]
+  },
+  {
+    "id": "w070",
+    "word": "distinct",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "dih-STINKT",
+    "meaning": "Clearly different or separate from other things.",
+    "example": "Nepali and Hindi have distinct sounds, even though they share a script.",
+    "synonym": [
+      "separate",
+      "different"
+    ],
+    "antonym": [
+      "similar",
+      "identical"
+    ],
+    "origin": "Latin distinctus, meaning separated",
+    "quiz_options": [
+      "Almost the same as another thing.",
+      "Hard to hear or see.",
+      "No longer fresh and starting to spoil."
+    ]
+  },
+  {
+    "id": "w071",
+    "word": "efficient",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "ih-FISH-unt",
+    "meaning": "Doing work well without wasting time, money or energy.",
+    "example": "An efficient student plans the week before starting to study.",
+    "synonym": [
+      "productive",
+      "capable"
+    ],
+    "antonym": [
+      "wasteful",
+      "inefficient"
+    ],
+    "origin": "Latin efficere, meaning to accomplish",
+    "quiz_options": [
+      "Slow and wasting a lot of effort.",
+      "Very expensive to make.",
+      "Strong and difficult to break."
+    ]
+  },
+  {
+    "id": "w072",
+    "word": "estimate",
+    "difficulty": 4,
+    "part_of_speech": "verb",
+    "pronunciation": "ES-tuh-mayt",
+    "meaning": "To guess the size, cost or amount of something by rough calculation.",
+    "example": "Can you estimate how long the bus ride to Pokhara will take?",
+    "synonym": [
+      "guess",
+      "calculate"
+    ],
+    "antonym": [],
+    "origin": "Latin aestimare, meaning to value or judge",
+    "quiz_options": [
+      "To count the exact number of items.",
+      "To destroy something completely.",
+      "To ask for a price in advance."
+    ]
+  },
+  {
+    "id": "w073",
+    "word": "evident",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "EV-ih-dunt",
+    "meaning": "Easy to see and clear to the mind.",
+    "example": "His nervousness was evident from the way his hands were shaking.",
+    "synonym": [
+      "obvious",
+      "plain"
+    ],
+    "antonym": [
+      "hidden",
+      "unclear"
+    ],
+    "origin": "Latin evidens, meaning clear",
+    "quiz_options": [
+      "Hidden on purpose by someone.",
+      "Likely to happen in the future.",
+      "Based on a rumor with no proof."
+    ]
+  },
+  {
+    "id": "w074",
+    "word": "fundamental",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "fun-duh-MEN-tul",
+    "meaning": "Forming the basic and most important part of something.",
+    "example": "Reading carefully is a fundamental skill for every subject.",
+    "synonym": [
+      "basic",
+      "essential"
+    ],
+    "antonym": [
+      "minor",
+      "secondary"
+    ],
+    "origin": "Latin fundamentum, meaning foundation",
+    "quiz_options": [
+      "Extra and not really needed.",
+      "Very new and not yet tested.",
+      "Related to money collected for a cause."
+    ]
+  },
+  {
+    "id": "w075",
+    "word": "genuine",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "JEN-yoo-in",
+    "meaning": "Real and honest, not fake or pretended.",
+    "example": "She gave a genuine smile when she saw her old friend.",
+    "synonym": [
+      "real",
+      "sincere"
+    ],
+    "antonym": [
+      "fake",
+      "false"
+    ],
+    "origin": "Latin genuinus, meaning natural or authentic",
+    "quiz_options": [
+      "Made to look like the real thing.",
+      "Very clever and intelligent.",
+      "Related to a person's family tree."
+    ]
+  },
+  {
+    "id": "w076",
+    "word": "hesitate",
+    "difficulty": 4,
+    "part_of_speech": "verb",
+    "pronunciation": "HEZ-ih-tayt",
+    "meaning": "To pause before doing something because you feel unsure.",
+    "example": "Please do not hesitate to ask if you need help.",
+    "synonym": [
+      "pause",
+      "wait"
+    ],
+    "antonym": [
+      "proceed",
+      "rush"
+    ],
+    "origin": "Latin haesitare, meaning to be undecided",
+    "quiz_options": [
+      "To rush ahead without thinking.",
+      "To dislike something very strongly.",
+      "To forgive someone very quickly."
+    ]
+  },
+  {
+    "id": "w077",
+    "word": "inspire",
+    "difficulty": 4,
+    "part_of_speech": "verb",
+    "pronunciation": "in-SPYR",
+    "meaning": "To fill someone with the wish or energy to do something good.",
+    "example": "Her story of hard work inspired the whole class.",
+    "synonym": [
+      "motivate",
+      "encourage"
+    ],
+    "antonym": [
+      "discourage",
+      "depress"
+    ],
+    "origin": "Latin inspirare, meaning to breathe into",
+    "quiz_options": [
+      "To discourage someone from trying.",
+      "To examine something very closely.",
+      "To make a rule for other people."
+    ]
+  },
+  {
+    "id": "w078",
+    "word": "overcome",
+    "difficulty": 4,
+    "part_of_speech": "verb",
+    "pronunciation": "oh-vur-KUM",
+    "meaning": "To succeed in dealing with a problem or difficulty.",
+    "example": "He overcame his fear of public speaking by practicing every day.",
+    "synonym": [
+      "conquer",
+      "defeat"
+    ],
+    "antonym": [
+      "surrender",
+      "fail"
+    ],
+    "origin": "Old English ofercuman, meaning to come over",
+    "quiz_options": [
+      "To arrive too early for an event.",
+      "To give up when a problem appears.",
+      "To come back from a long trip."
+    ]
+  },
+  {
+    "id": "w079",
+    "word": "reliable",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "rih-LY-uh-bul",
+    "meaning": "Able to be trusted to do what is expected.",
+    "example": "A reliable friend always keeps their promises.",
+    "synonym": [
+      "dependable",
+      "trustworthy"
+    ],
+    "antonym": [
+      "unreliable",
+      "undependable"
+    ],
+    "origin": "From rely, from Latin religare, meaning to bind",
+    "quiz_options": [
+      "Likely to fail when needed.",
+      "Very popular among many people.",
+      "Bound by a strict written agreement."
+    ]
+  },
+  {
+    "id": "w080",
+    "word": "reveal",
+    "difficulty": 4,
+    "part_of_speech": "verb",
+    "pronunciation": "rih-VEEL",
+    "meaning": "To show or tell something that was hidden or secret.",
+    "example": "The teacher will reveal the exam results on Friday.",
+    "synonym": [
+      "show",
+      "disclose"
+    ],
+    "antonym": [
+      "hide",
+      "conceal"
+    ],
+    "origin": "Latin revelare, meaning to uncover",
+    "quiz_options": [
+      "To cover something with a cloth.",
+      "To enjoy a party very loudly.",
+      "To steal something secretly."
+    ]
+  },
+  {
+    "id": "w081",
+    "word": "sufficient",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "suh-FISH-unt",
+    "meaning": "Enough for a particular purpose.",
+    "example": "Two hours of revision was not sufficient for such a long chapter.",
+    "synonym": [
+      "enough",
+      "adequate"
+    ],
+    "antonym": [
+      "insufficient",
+      "inadequate"
+    ],
+    "origin": "Latin sufficere, meaning to supply or be enough",
+    "quiz_options": [
+      "Too much to carry easily.",
+      "Not enough for the need.",
+      "Suffering from pain or sadness."
+    ]
+  },
+  {
+    "id": "w082",
+    "word": "temporary",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "TEM-puh-rer-ee",
+    "meaning": "Lasting for only a short time.",
+    "example": "The bridge is temporary, so a stronger one will be built next year.",
+    "synonym": [
+      "short-term",
+      "brief"
+    ],
+    "antonym": [
+      "permanent",
+      "lasting"
+    ],
+    "origin": "Latin temporarius, meaning lasting for a time",
+    "quiz_options": [
+      "Lasting for a very long time.",
+      "Related to weather and seasons.",
+      "Expensive and made with great care."
+    ]
+  },
+  {
+    "id": "w083",
+    "word": "urgent",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "UR-junt",
+    "meaning": "Needing immediate action or attention.",
+    "example": "She sent an urgent message asking for help.",
+    "synonym": [
+      "pressing",
+      "critical"
+    ],
+    "antonym": [
+      "unimportant",
+      "minor"
+    ],
+    "origin": "Latin urgere, meaning to press or drive",
+    "quiz_options": [
+      "Slow and not important.",
+      "Related to cities and towns.",
+      "Costing more than expected."
+    ]
+  },
+  {
+    "id": "w084",
+    "word": "vital",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "VY-tul",
+    "meaning": "Absolutely necessary; essential for life or success.",
+    "example": "Clean water is vital for every living thing.",
+    "synonym": [
+      "essential",
+      "necessary"
+    ],
+    "antonym": [
+      "unimportant",
+      "trivial"
+    ],
+    "origin": "Latin vita, meaning life",
+    "quiz_options": [
+      "Not needed and easy to replace.",
+      "Very old and out of date.",
+      "Friendly and full of jokes."
+    ]
+  },
+  {
+    "id": "w085",
+    "word": "witness",
+    "difficulty": 4,
+    "part_of_speech": "noun",
+    "pronunciation": "WIT-nis",
+    "meaning": "A person who sees an event happen and can describe it.",
+    "example": "A witness told the police that the car had gone through a red light.",
+    "synonym": [
+      "observer",
+      "onlooker"
+    ],
+    "antonym": [],
+    "origin": "Old English witnes, meaning knowledge or testimony",
+    "quiz_options": [
+      "A person who commits a crime.",
+      "A judge who gives the final decision.",
+      "A guess made without any evidence."
+    ]
+  },
+  {
+    "id": "w086",
+    "word": "modest",
+    "difficulty": 4,
+    "part_of_speech": "adjective",
+    "pronunciation": "MOD-ist",
+    "meaning": "Not boastful; humble about your own abilities or success.",
+    "example": "Despite winning the national prize, he stayed modest and polite.",
+    "synonym": [
+      "humble",
+      "unassuming"
+    ],
+    "antonym": [
+      "boastful",
+      "vain"
+    ],
+    "origin": "Latin modestus, meaning keeping within measure",
+    "quiz_options": [
+      "Boastful and proud of success.",
+      "Very large and impressive.",
+      "Fashionable and following the latest trends."
+    ]
+  },
+  {
+    "id": "w087",
+    "word": "negotiate",
+    "difficulty": 4,
+    "part_of_speech": "verb",
+    "pronunciation": "nih-GOH-shee-ayt",
+    "meaning": "To discuss something formally in order to reach an agreement.",
+    "example": "The workers negotiated with the company for better pay.",
+    "synonym": [
+      "bargain",
+      "discuss"
+    ],
+    "antonym": [],
+    "origin": "Latin negotium, meaning business",
+    "quiz_options": [
+      "To refuse to talk to the other side.",
+      "To travel across a difficult area.",
+      "To cancel an agreement suddenly."
+    ]
+  },
+  {
+    "id": "w088",
+    "word": "reputation",
+    "difficulty": 4,
+    "part_of_speech": "noun",
+    "pronunciation": "rep-yuh-TAY-shun",
+    "meaning": "The general opinion people have about someone or something.",
+    "example": "The school has a good reputation for science teaching.",
+    "synonym": [
+      "standing",
+      "name"
+    ],
+    "antonym": [],
+    "origin": "Latin reputare, meaning to think over",
+    "quiz_options": [
+      "The act of repeating something many times.",
+      "A written request for a favor.",
+      "A place where records are stored."
+    ]
+  },
+  {
+    "id": "w089",
+    "word": "sympathy",
+    "difficulty": 4,
+    "part_of_speech": "noun",
+    "pronunciation": "SIM-puh-thee",
+    "meaning": "Feeling sorry for someone who is suffering or in trouble.",
+    "example": "We sent a card to show our sympathy after the family lost their home.",
+    "synonym": [
+      "compassion",
+      "pity"
+    ],
+    "antonym": [
+      "indifference",
+      "coldness"
+    ],
+    "origin": "Greek sympatheia, meaning fellow feeling",
+    "quiz_options": [
+      "Anger toward someone who did wrong.",
+      "Pride in one's own success.",
+      "Jealousy toward someone more successful."
+    ]
+  },
+  {
+    "id": "w090",
+    "word": "tolerate",
+    "difficulty": 4,
+    "part_of_speech": "verb",
+    "pronunciation": "TOL-uh-rayt",
+    "meaning": "To accept something unpleasant without complaining or stopping it.",
+    "example": "I can tolerate noise, but I cannot study in a crowded room.",
+    "synonym": [
+      "endure",
+      "accept"
+    ],
+    "antonym": [
+      "reject",
+      "forbid"
+    ],
+    "origin": "Latin tolerare, meaning to bear or endure",
+    "quiz_options": [
+      "To punish someone strictly.",
+      "To make loud noise in protest.",
+      "To demand something firmly."
+    ]
+  },
+  {
+    "id": "w091",
+    "word": "adversity",
+    "difficulty": 7,
+    "part_of_speech": "noun",
+    "pronunciation": "ad-VUR-sih-tee",
+    "meaning": "Difficulty or misfortune that a person has to face.",
+    "example": "She studied hard in spite of the adversity of poverty.",
+    "synonym": [
+      "hardship",
+      "misfortune"
+    ],
+    "antonym": [
+      "prosperity",
+      "good fortune"
+    ],
+    "origin": "Latin adversus, meaning turned against",
+    "quiz_options": [
+      "Great success and good luck.",
+      "A strong opinion that is hard to change.",
+      "A friendly competition between groups."
+    ]
+  },
+  {
+    "id": "w092",
+    "word": "alleviate",
+    "difficulty": 7,
+    "part_of_speech": "verb",
+    "pronunciation": "uh-LEE-vee-ayt",
+    "meaning": "To make pain or a problem less severe.",
+    "example": "New buses should alleviate the traffic problem in the city.",
+    "synonym": [
+      "ease",
+      "relieve"
+    ],
+    "antonym": [
+      "worsen",
+      "aggravate"
+    ],
+    "origin": "Latin allevare, meaning to lift up or lighten",
+    "quiz_options": [
+      "To make a problem worse.",
+      "To lift something to a higher place.",
+      "To announce something publicly."
+    ]
+  },
+  {
+    "id": "w093",
+    "word": "anomaly",
+    "difficulty": 7,
+    "part_of_speech": "noun",
+    "pronunciation": "uh-NOM-uh-lee",
+    "meaning": "Something that is different from what is normal or expected.",
+    "example": "One very low score was an anomaly in her otherwise perfect results.",
+    "synonym": [
+      "oddity",
+      "irregularity"
+    ],
+    "antonym": [
+      "norm",
+      "standard"
+    ],
+    "origin": "Greek anomalos, meaning uneven or irregular",
+    "quiz_options": [
+      "A common event that happens every day.",
+      "A strong feeling of anger.",
+      "A formal list of names."
+    ]
+  },
+  {
+    "id": "w094",
+    "word": "apathy",
+    "difficulty": 7,
+    "part_of_speech": "noun",
+    "pronunciation": "AP-uh-thee",
+    "meaning": "Lack of interest, enthusiasm or concern about something.",
+    "example": "Voter apathy was high because many people felt their vote did not matter.",
+    "synonym": [
+      "indifference",
+      "unconcern"
+    ],
+    "antonym": [
+      "enthusiasm",
+      "concern"
+    ],
+    "origin": "Greek apatheia, meaning without feeling",
+    "quiz_options": [
+      "Great excitement about new ideas.",
+      "Deep sympathy for another person's pain.",
+      "Strong anger toward unfair rules."
+    ]
+  },
+  {
+    "id": "w095",
+    "word": "audacious",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "aw-DAY-shus",
+    "meaning": "Bold and willing to take risks, sometimes in a shocking way.",
+    "example": "It was an audacious plan to build a school in the high mountains.",
+    "synonym": [
+      "daring",
+      "bold"
+    ],
+    "antonym": [
+      "timid",
+      "cautious"
+    ],
+    "origin": "Latin audax, meaning bold",
+    "quiz_options": [
+      "Afraid and nervous in crowds.",
+      "Related to hearing sounds.",
+      "Quiet and polite in manner."
+    ]
+  },
+  {
+    "id": "w096",
+    "word": "austere",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "aw-STEER",
+    "meaning": "Plain and simple, with no luxury or comfort.",
+    "example": "The monk lived in an austere room with only a bed and a lamp.",
+    "synonym": [
+      "plain",
+      "strict"
+    ],
+    "antonym": [
+      "luxurious",
+      "lavish"
+    ],
+    "origin": "Greek austeros, meaning harsh or severe",
+    "quiz_options": [
+      "Rich, colorful and heavily decorated.",
+      "Friendly and open with strangers.",
+      "Cheerful and full of laughter."
+    ]
+  },
+  {
+    "id": "w097",
+    "word": "elusive",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "ih-LOO-siv",
+    "meaning": "Hard to find, catch or understand.",
+    "example": "The snow leopard is elusive, and few people ever see one.",
+    "synonym": [
+      "slippery",
+      "evasive"
+    ],
+    "antonym": [
+      "obvious",
+      "clear"
+    ],
+    "origin": "Latin eludere, meaning to escape",
+    "quiz_options": [
+      "Easy to find and catch.",
+      "Famous and admired by many people.",
+      "Rich and fond of luxury."
+    ]
+  },
+  {
+    "id": "w098",
+    "word": "conspicuous",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "kun-SPIK-yoo-us",
+    "meaning": "Easy to see; standing out clearly.",
+    "example": "In his bright orange jacket, he was conspicuous in the crowd.",
+    "synonym": [
+      "noticeable",
+      "obvious"
+    ],
+    "antonym": [
+      "hidden",
+      "inconspicuous"
+    ],
+    "origin": "Latin conspicuus, meaning visible",
+    "quiz_options": [
+      "Hidden and hard to notice.",
+      "Planning something in secret with others.",
+      "Very dishonest in business."
+    ]
+  },
+  {
+    "id": "w099",
+    "word": "cynical",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "SIN-ih-kul",
+    "meaning": "Believing that people only act for selfish reasons.",
+    "example": "He became cynical after many promises were broken.",
+    "synonym": [
+      "distrustful",
+      "pessimistic"
+    ],
+    "antonym": [
+      "trusting",
+      "optimistic"
+    ],
+    "origin": "Greek kynikos, from a school of ancient philosophers",
+    "quiz_options": [
+      "Cheerful and trusting of everyone.",
+      "Shaped like a tube.",
+      "Very generous with money."
+    ]
+  },
+  {
+    "id": "w100",
+    "word": "disparity",
+    "difficulty": 7,
+    "part_of_speech": "noun",
+    "pronunciation": "dis-PAIR-ih-tee",
+    "meaning": "A large and often unfair difference between two things.",
+    "example": "There is a big disparity between city and village school facilities.",
+    "synonym": [
+      "gap",
+      "inequality"
+    ],
+    "antonym": [
+      "equality",
+      "similarity"
+    ],
+    "origin": "Latin disparitas, meaning inequality",
+    "quiz_options": [
+      "Complete agreement between two sides.",
+      "A feeling of great hopelessness.",
+      "A fast journey between two places."
+    ]
+  },
+  {
+    "id": "w101",
+    "word": "eccentric",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "ik-SEN-trik",
+    "meaning": "Behaving in a strange or unusual way, often harmlessly.",
+    "example": "Our eccentric neighbor wears a raincoat even on sunny days.",
+    "synonym": [
+      "odd",
+      "unconventional"
+    ],
+    "antonym": [
+      "normal",
+      "conventional"
+    ],
+    "origin": "Greek ekkentros, meaning out of the center",
+    "quiz_options": [
+      "Perfectly ordinary and predictable.",
+      "Located in the exact center.",
+      "Easily frightened by loud noise."
+    ]
+  },
+  {
+    "id": "w102",
+    "word": "empirical",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "em-PEER-ih-kul",
+    "meaning": "Based on observation and experiment rather than theory.",
+    "example": "The doctor wanted empirical evidence before approving the new medicine.",
+    "synonym": [
+      "observed",
+      "experimental"
+    ],
+    "antonym": [
+      "theoretical",
+      "hypothetical"
+    ],
+    "origin": "Greek empeirikos, meaning experienced",
+    "quiz_options": [
+      "Related to a king or an empire.",
+      "Based only on imagination and guesses.",
+      "Passed down through a family."
+    ]
+  },
+  {
+    "id": "w103",
+    "word": "ephemeral",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "ih-FEM-ur-ul",
+    "meaning": "Lasting for a very short time.",
+    "example": "The beauty of cherry blossoms is ephemeral, lasting only a few days.",
+    "synonym": [
+      "fleeting",
+      "brief"
+    ],
+    "antonym": [
+      "lasting",
+      "permanent"
+    ],
+    "origin": "Greek ephemeros, meaning lasting only a day",
+    "quiz_options": [
+      "Lasting for many centuries.",
+      "Related to the study of stars.",
+      "Soft and light like a feather."
+    ]
+  },
+  {
+    "id": "w104",
+    "word": "exacerbate",
+    "difficulty": 7,
+    "part_of_speech": "verb",
+    "pronunciation": "ig-ZAS-ur-bayt",
+    "meaning": "To make a bad situation or feeling worse.",
+    "example": "Shouting at him will only exacerbate the problem.",
+    "synonym": [
+      "worsen",
+      "aggravate"
+    ],
+    "antonym": [
+      "improve",
+      "soothe"
+    ],
+    "origin": "Latin exacerbare, meaning to irritate",
+    "quiz_options": [
+      "To make something clearer and simpler.",
+      "To measure something with great accuracy.",
+      "To remove something completely."
+    ]
+  },
+  {
+    "id": "w105",
+    "word": "gregarious",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "grih-GAIR-ee-us",
+    "meaning": "Enjoying the company of other people; sociable.",
+    "example": "She is gregarious and makes friends wherever she goes.",
+    "synonym": [
+      "sociable",
+      "outgoing"
+    ],
+    "antonym": [
+      "shy",
+      "solitary"
+    ],
+    "origin": "Latin grex, meaning flock",
+    "quiz_options": [
+      "Fond of eating large meals.",
+      "Very shy and quiet.",
+      "Easily angered by other people."
+    ]
+  },
+  {
+    "id": "w106",
+    "word": "hierarchy",
+    "difficulty": 7,
+    "part_of_speech": "noun",
+    "pronunciation": "HY-uh-rar-kee",
+    "meaning": "A system where people or things are ranked one above another.",
+    "example": "In the army, there is a strict hierarchy from soldier to general.",
+    "synonym": [
+      "ranking",
+      "order"
+    ],
+    "antonym": [],
+    "origin": "Greek hierarkhia, meaning rule of a high priest",
+    "quiz_options": [
+      "A holy place used for prayer.",
+      "A fear of very high places.",
+      "A group of equal friends."
+    ]
+  },
+  {
+    "id": "w107",
+    "word": "impetus",
+    "difficulty": 7,
+    "part_of_speech": "noun",
+    "pronunciation": "IM-pih-tus",
+    "meaning": "A force or motivation that makes something start or move faster.",
+    "example": "The earthquake gave new impetus to the reconstruction plan.",
+    "synonym": [
+      "stimulus",
+      "momentum"
+    ],
+    "antonym": [
+      "hindrance"
+    ],
+    "origin": "Latin impetus, meaning attack or rush",
+    "quiz_options": [
+      "Something that stops all progress.",
+      "A sudden feeling of pity.",
+      "A small and unimportant detail."
+    ]
+  },
+  {
+    "id": "w108",
+    "word": "reticent",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "RET-ih-sunt",
+    "meaning": "Unwilling to share thoughts or feelings freely; quiet.",
+    "example": "He was reticent about his past and rarely talked about home.",
+    "synonym": [
+      "reserved",
+      "quiet"
+    ],
+    "antonym": [
+      "talkative",
+      "outspoken"
+    ],
+    "origin": "Latin reticere, meaning to keep silent",
+    "quiz_options": [
+      "Eager to talk about everything.",
+      "Related to the eyes.",
+      "Careless and untidy in habits."
+    ]
+  },
+  {
+    "id": "w109",
+    "word": "lucid",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "LOO-sid",
+    "meaning": "Clear and easy to understand; thinking clearly.",
+    "example": "The professor gave a lucid explanation of a very difficult topic.",
+    "synonym": [
+      "clear",
+      "rational"
+    ],
+    "antonym": [
+      "confused",
+      "unclear"
+    ],
+    "origin": "Latin lucidus, meaning bright or clear",
+    "quiz_options": [
+      "Confusing and hard to follow.",
+      "Lucky and fortunate.",
+      "Related to money and wealth."
+    ]
+  },
+  {
+    "id": "w110",
+    "word": "meander",
+    "difficulty": 7,
+    "part_of_speech": "verb",
+    "pronunciation": "mee-AN-dur",
+    "meaning": "To wander slowly or follow a winding path with no fixed direction.",
+    "example": "The river meanders through the valley before reaching the sea.",
+    "synonym": [
+      "wander",
+      "wind"
+    ],
+    "antonym": [
+      "rush"
+    ],
+    "origin": "Greek Maiandros, the name of a winding river in Turkey",
+    "quiz_options": [
+      "To rush straight toward a goal.",
+      "To argue with someone loudly.",
+      "To measure a long distance."
+    ]
+  },
+  {
+    "id": "w111",
+    "word": "nostalgia",
+    "difficulty": 7,
+    "part_of_speech": "noun",
+    "pronunciation": "nos-TAL-juh",
+    "meaning": "A warm, sometimes sad feeling when remembering the past.",
+    "example": "The old song filled him with nostalgia for his school days.",
+    "synonym": [
+      "longing",
+      "reminiscence"
+    ],
+    "antonym": [],
+    "origin": "Greek nostos, meaning return home, and algos, meaning pain",
+    "quiz_options": [
+      "Fear of what the future will bring.",
+      "A feeling of strong anger.",
+      "Excitement before a long trip."
+    ]
+  },
+  {
+    "id": "w112",
+    "word": "ominous",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "OM-ih-nus",
+    "meaning": "Suggesting that something bad is going to happen.",
+    "example": "Dark clouds gathered in an ominous way over the hills.",
+    "synonym": [
+      "threatening",
+      "menacing"
+    ],
+    "antonym": [
+      "promising",
+      "encouraging"
+    ],
+    "origin": "Latin ominosus, from omen, meaning a sign of the future",
+    "quiz_options": [
+      "Happy and promising good news.",
+      "Related to a single person only.",
+      "Left out or forgotten."
+    ]
+  },
+  {
+    "id": "w113",
+    "word": "pervasive",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "pur-VAY-siv",
+    "meaning": "Spreading through every part of something.",
+    "example": "Smartphones have a pervasive influence on teenage life.",
+    "synonym": [
+      "widespread",
+      "prevalent"
+    ],
+    "antonym": [
+      "rare",
+      "limited"
+    ],
+    "origin": "Latin pervadere, meaning to go through",
+    "quiz_options": [
+      "Rare and found in very few places.",
+      "Strange and hard to explain.",
+      "Careless about important matters."
+    ]
+  },
+  {
+    "id": "w114",
+    "word": "reclusive",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "rih-KLOO-siv",
+    "meaning": "Preferring to live alone and avoid other people.",
+    "example": "The reclusive author never gave interviews or attended parties.",
+    "synonym": [
+      "solitary",
+      "withdrawn"
+    ],
+    "antonym": [
+      "sociable",
+      "outgoing"
+    ],
+    "origin": "Latin recludere, meaning to shut away",
+    "quiz_options": [
+      "Fond of meeting many new people.",
+      "Ready to forgive any mistake.",
+      "Extremely rich and powerful."
+    ]
+  },
+  {
+    "id": "w115",
+    "word": "scrupulous",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "SKROO-pyuh-lus",
+    "meaning": "Very careful to do what is right, fair and exact.",
+    "example": "The accountant was scrupulous and checked every figure twice.",
+    "synonym": [
+      "honest",
+      "careful"
+    ],
+    "antonym": [
+      "unscrupulous",
+      "careless"
+    ],
+    "origin": "Latin scrupulus, meaning a small sharp stone",
+    "quiz_options": [
+      "Ready to break rules for personal gain.",
+      "Very quick but careless in work.",
+      "Fond of telling jokes."
+    ]
+  },
+  {
+    "id": "w116",
+    "word": "tenacious",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "tuh-NAY-shus",
+    "meaning": "Holding firmly to a goal and refusing to give up.",
+    "example": "A tenacious student, she applied to scholarships until one said yes.",
+    "synonym": [
+      "determined",
+      "persistent"
+    ],
+    "antonym": [
+      "weak",
+      "yielding"
+    ],
+    "origin": "Latin tenax, meaning holding fast",
+    "quiz_options": [
+      "Easily discouraged by failure.",
+      "Related to the number ten.",
+      "Very kind toward animals."
+    ]
+  },
+  {
+    "id": "w117",
+    "word": "volatile",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "VOL-uh-tul",
+    "meaning": "Likely to change suddenly; unstable and hard to predict.",
+    "example": "Share prices can be volatile, rising and falling within hours.",
+    "synonym": [
+      "unstable",
+      "unpredictable"
+    ],
+    "antonym": [
+      "stable",
+      "steady"
+    ],
+    "origin": "Latin volare, meaning to fly",
+    "quiz_options": [
+      "Calm and never changing.",
+      "Heavy and difficult to lift.",
+      "Planned carefully in advance."
+    ]
+  },
+  {
+    "id": "w118",
+    "word": "zealous",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "ZEL-us",
+    "meaning": "Showing great energy and enthusiasm for a cause.",
+    "example": "The zealous volunteers cleaned the whole riverbank in one weekend.",
+    "synonym": [
+      "enthusiastic",
+      "passionate"
+    ],
+    "antonym": [
+      "apathetic",
+      "indifferent"
+    ],
+    "origin": "Greek zelos, meaning eager rivalry or enthusiasm",
+    "quiz_options": [
+      "Lazy and uninterested in work.",
+      "Jealous of other people's success.",
+      "Quiet and shy around strangers."
+    ]
+  },
+  {
+    "id": "w119",
+    "word": "innate",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "ih-NAYT",
+    "meaning": "Existing from birth; natural rather than learned.",
+    "example": "Babies have an innate ability to recognize their mother's voice.",
+    "synonym": [
+      "inborn",
+      "natural"
+    ],
+    "antonym": [
+      "learned",
+      "acquired"
+    ],
+    "origin": "Latin innatus, meaning born in",
+    "quiz_options": [
+      "Learned slowly through practice.",
+      "Added later from outside.",
+      "Bought from another country."
+    ]
+  },
+  {
+    "id": "w120",
+    "word": "lethargic",
+    "difficulty": 7,
+    "part_of_speech": "adjective",
+    "pronunciation": "lih-THAR-jik",
+    "meaning": "Having very little energy and feeling slow or sleepy.",
+    "example": "After the big meal, everyone felt lethargic and sat quietly.",
+    "synonym": [
+      "sluggish",
+      "drowsy"
+    ],
+    "antonym": [
+      "energetic",
+      "lively"
+    ],
+    "origin": "Greek lethargos, meaning forgetful",
+    "quiz_options": [
+      "Full of energy and fast moving.",
+      "Very strict about rules.",
+      "Fond of reading books."
+    ]
+  },
+  {
+    "id": "w121",
+    "word": "achieve",
+    "difficulty": 3,
+    "part_of_speech": "verb",
+    "pronunciation": "uh-CHEEV",
+    "meaning": "To succeed in reaching a goal through effort.",
+    "example": "She worked hard to achieve her dream of becoming a doctor.",
+    "synonym": [
+      "accomplish",
+      "reach"
+    ],
+    "antonym": [
+      "fail"
+    ],
+    "origin": "Old French achever, meaning to bring to an end",
+    "quiz_options": [
+      "To give up before the end.",
+      "To lose something important.",
+      "To borrow something for a short time."
+    ]
+  },
+  {
+    "id": "w122",
+    "word": "advantage",
+    "difficulty": 3,
+    "part_of_speech": "noun",
+    "pronunciation": "ud-VAN-tij",
+    "meaning": "Something that puts you in a better position than others.",
+    "example": "Knowing English is a big advantage when applying for jobs.",
+    "synonym": [
+      "benefit",
+      "edge"
+    ],
+    "antonym": [
+      "disadvantage",
+      "drawback"
+    ],
+    "origin": "Old French avantage, meaning something ahead",
+    "quiz_options": [
+      "A problem that slows you down.",
+      "A rule that everyone must follow.",
+      "A gift given on a birthday."
+    ]
+  },
+  {
+    "id": "w123",
+    "word": "ancient",
+    "difficulty": 3,
+    "part_of_speech": "adjective",
+    "pronunciation": "AYN-shunt",
+    "meaning": "Very old, from a time long ago.",
+    "example": "Lumbini is an ancient place that many visitors come to see.",
+    "synonym": [
+      "old",
+      "antique"
+    ],
+    "antonym": [
+      "modern",
+      "new"
+    ],
+    "origin": "Latin ante, meaning before",
+    "quiz_options": [
+      "Newly built and very clean.",
+      "Related to a king or queen.",
+      "Strange and hard to explain."
+    ]
+  },
+  {
+    "id": "w124",
+    "word": "attitude",
+    "difficulty": 3,
+    "part_of_speech": "noun",
+    "pronunciation": "AT-ih-tood",
+    "meaning": "The way you think and feel about something, shown in behavior.",
+    "example": "A positive attitude helps you keep going when studying is hard.",
+    "synonym": [
+      "outlook",
+      "mindset"
+    ],
+    "antonym": [],
+    "origin": "Latin aptus, meaning fit or suitable",
+    "quiz_options": [
+      "The height of a mountain.",
+      "A loud and angry argument.",
+      "A gift given to a teacher."
+    ]
+  },
+  {
+    "id": "w125",
+    "word": "avoid",
+    "difficulty": 3,
+    "part_of_speech": "verb",
+    "pronunciation": "uh-VOID",
+    "meaning": "To stay away from something or prevent it from happening.",
+    "example": "Try to avoid the main road at rush hour.",
+    "synonym": [
+      "dodge",
+      "escape"
+    ],
+    "antonym": [
+      "face",
+      "seek"
+    ],
+    "origin": "Old French esvuidier, meaning to empty out",
+    "quiz_options": [
+      "To move toward something quickly.",
+      "To look for something carefully.",
+      "To repeat something many times."
+    ]
+  },
+  {
+    "id": "w126",
+    "word": "brilliant",
+    "difficulty": 3,
+    "part_of_speech": "adjective",
+    "pronunciation": "BRIL-yunt",
+    "meaning": "Very clever, or very bright and shining.",
+    "example": "She came up with a brilliant idea for the science fair.",
+    "synonym": [
+      "clever",
+      "bright"
+    ],
+    "antonym": [
+      "dull",
+      "stupid"
+    ],
+    "origin": "French brillant, meaning shining",
+    "quiz_options": [
+      "Slow and unable to learn.",
+      "Quiet and a little shy.",
+      "Old and no longer useful."
+    ]
+  },
+  {
+    "id": "w127",
+    "word": "challenge",
+    "difficulty": 3,
+    "part_of_speech": "noun",
+    "pronunciation": "CHAL-inj",
+    "meaning": "Something difficult that tests your ability and skill.",
+    "example": "Learning a new language is a big challenge, but it is worth it.",
+    "synonym": [
+      "test",
+      "trial"
+    ],
+    "antonym": [
+      "ease"
+    ],
+    "origin": "Old French chalenge, meaning a claim or dispute",
+    "quiz_options": [
+      "A reward for finishing work.",
+      "A short rest between lessons.",
+      "A simple and easy task."
+    ]
+  },
+  {
+    "id": "w128",
+    "word": "confident",
+    "difficulty": 3,
+    "part_of_speech": "adjective",
+    "pronunciation": "KON-fih-dunt",
+    "meaning": "Feeling sure about yourself or about something.",
+    "example": "He felt confident before the exam because he had revised well.",
+    "synonym": [
+      "sure",
+      "self-assured"
+    ],
+    "antonym": [
+      "unsure",
+      "nervous"
+    ],
+    "origin": "Latin confidere, meaning to trust fully",
+    "quiz_options": [
+      "Afraid of making mistakes.",
+      "Angry about a result.",
+      "Tired after a long day."
+    ]
+  },
+  {
+    "id": "w129",
+    "word": "curious",
+    "difficulty": 3,
+    "part_of_speech": "adjective",
+    "pronunciation": "KYOOR-ee-us",
+    "meaning": "Wanting to learn or know more about something.",
+    "example": "The curious child asked why the sky is blue.",
+    "synonym": [
+      "inquisitive",
+      "interested"
+    ],
+    "antonym": [
+      "uninterested",
+      "indifferent"
+    ],
+    "origin": "Latin curiosus, meaning careful or inquisitive",
+    "quiz_options": [
+      "Afraid of new places.",
+      "Very careful with money.",
+      "Quick to get angry."
+    ]
+  },
+  {
+    "id": "w130",
+    "word": "decline",
+    "difficulty": 3,
+    "part_of_speech": "verb",
+    "pronunciation": "dih-KLYNE",
+    "meaning": "To become smaller or weaker, or to politely say no.",
+    "example": "He declined the invitation because he had to study.",
+    "synonym": [
+      "refuse",
+      "decrease"
+    ],
+    "antonym": [
+      "accept",
+      "increase"
+    ],
+    "origin": "Latin declinare, meaning to bend away",
+    "quiz_options": [
+      "To accept something happily.",
+      "To climb up to a high place.",
+      "To write something in a notebook."
+    ]
+  },
+  {
+    "id": "w131",
+    "word": "determine",
+    "difficulty": 3,
+    "part_of_speech": "verb",
+    "pronunciation": "dih-TUR-min",
+    "meaning": "To find out a fact, or to decide firmly.",
+    "example": "The test will determine which class you join.",
+    "synonym": [
+      "decide",
+      "establish"
+    ],
+    "antonym": [
+      "hesitate"
+    ],
+    "origin": "Latin determinare, meaning to set limits",
+    "quiz_options": [
+      "To forget an important fact.",
+      "To make something smaller.",
+      "To ask a friend for help."
+    ]
+  },
+  {
+    "id": "w132",
+    "word": "discover",
+    "difficulty": 3,
+    "part_of_speech": "verb",
+    "pronunciation": "dis-KUV-ur",
+    "meaning": "To find or learn something for the first time.",
+    "example": "Scientists discovered a new species of frog in the forest.",
+    "synonym": [
+      "find",
+      "uncover"
+    ],
+    "antonym": [
+      "lose",
+      "hide"
+    ],
+    "origin": "Old French descovrir, meaning to uncover",
+    "quiz_options": [
+      "To cover something with a cloth.",
+      "To lose something valuable.",
+      "To sell something at a high price."
+    ]
+  },
+  {
+    "id": "w133",
+    "word": "effort",
+    "difficulty": 3,
+    "part_of_speech": "noun",
+    "pronunciation": "EF-urt",
+    "meaning": "The physical or mental energy used to do something.",
+    "example": "It takes effort to learn ten new words every week.",
+    "synonym": [
+      "energy",
+      "exertion"
+    ],
+    "antonym": [
+      "laziness"
+    ],
+    "origin": "Old French esfort, meaning strength",
+    "quiz_options": [
+      "A very long rest period.",
+      "A prize for winning a game.",
+      "A sudden piece of luck."
+    ]
+  },
+  {
+    "id": "w134",
+    "word": "encourage",
+    "difficulty": 3,
+    "part_of_speech": "verb",
+    "pronunciation": "en-KUR-ij",
+    "meaning": "To give someone confidence or hope to do something.",
+    "example": "My teacher encouraged me to join the debate club.",
+    "synonym": [
+      "support",
+      "motivate"
+    ],
+    "antonym": [
+      "discourage"
+    ],
+    "origin": "Old French encoragier, meaning to make strong-hearted",
+    "quiz_options": [
+      "To make someone feel afraid.",
+      "To tell someone to stop.",
+      "To laugh at someone's mistake."
+    ]
+  },
+  {
+    "id": "w135",
+    "word": "environment",
+    "difficulty": 3,
+    "part_of_speech": "noun",
+    "pronunciation": "en-VY-run-munt",
+    "meaning": "The natural world, or the surroundings where you live or work.",
+    "example": "Plastic bags can harm the environment if they are thrown away carelessly.",
+    "synonym": [
+      "surroundings",
+      "habitat"
+    ],
+    "antonym": [],
+    "origin": "French environ, meaning around",
+    "quiz_options": [
+      "A government office for taxes.",
+      "A machine that makes electricity.",
+      "A group of people working together."
+    ]
+  },
+  {
+    "id": "w136",
+    "word": "familiar",
+    "difficulty": 3,
+    "part_of_speech": "adjective",
+    "pronunciation": "fuh-MIL-yur",
+    "meaning": "Well known to you because you have seen or heard it before.",
+    "example": "His face looked familiar, but I could not remember his name.",
+    "synonym": [
+      "known",
+      "recognizable"
+    ],
+    "antonym": [
+      "unfamiliar",
+      "strange"
+    ],
+    "origin": "Latin familiaris, meaning of a household",
+    "quiz_options": [
+      "Completely new and unknown.",
+      "Related to a very large group.",
+      "Famous around the whole world."
+    ]
+  },
+  {
+    "id": "w137",
+    "word": "flexible",
+    "difficulty": 3,
+    "part_of_speech": "adjective",
+    "pronunciation": "FLEK-suh-bul",
+    "meaning": "Able to bend easily, or able to change to suit a situation.",
+    "example": "My flexible schedule lets me study in the evening.",
+    "synonym": [
+      "bendable",
+      "adaptable"
+    ],
+    "antonym": [
+      "rigid",
+      "stiff"
+    ],
+    "origin": "Latin flexibilis, meaning able to bend",
+    "quiz_options": [
+      "Fixed and impossible to change.",
+      "Heavy and hard to lift.",
+      "Cheap and easy to buy."
+    ]
+  },
+  {
+    "id": "w138",
+    "word": "generous",
+    "difficulty": 3,
+    "part_of_speech": "adjective",
+    "pronunciation": "JEN-ur-us",
+    "meaning": "Happy to give money, time or help to others.",
+    "example": "A generous neighbor shared fresh vegetables with the whole street.",
+    "synonym": [
+      "giving",
+      "kind"
+    ],
+    "antonym": [
+      "selfish",
+      "stingy"
+    ],
+    "origin": "Latin generosus, meaning of noble birth",
+    "quiz_options": [
+      "Unwilling to share anything.",
+      "Very proud of being rich.",
+      "Always in a hurry."
+    ]
+  },
+  {
+    "id": "w139",
+    "word": "improve",
+    "difficulty": 3,
+    "part_of_speech": "verb",
+    "pronunciation": "im-PROOV",
+    "meaning": "To become better or make something better.",
+    "example": "Reading every day will improve your vocabulary.",
+    "synonym": [
+      "enhance",
+      "upgrade"
+    ],
+    "antonym": [
+      "worsen",
+      "damage"
+    ],
+    "origin": "Anglo-French, originally meaning to turn to profit",
+    "quiz_options": [
+      "To make something worse.",
+      "To remove something completely.",
+      "To copy something exactly."
+    ]
+  },
+  {
+    "id": "w140",
+    "word": "influence",
+    "difficulty": 3,
+    "part_of_speech": "noun",
+    "pronunciation": "IN-floo-uns",
+    "meaning": "The power to affect how someone thinks or behaves.",
+    "example": "Good friends can have a strong influence on your study habits.",
+    "synonym": [
+      "effect",
+      "impact"
+    ],
+    "antonym": [],
+    "origin": "Latin influere, meaning to flow in",
+    "quiz_options": [
+      "A kind of sudden sickness.",
+      "A rule written in a book.",
+      "A feeling of being very tired."
+    ]
+  },
+  {
+    "id": "w141",
+    "word": "independent",
+    "difficulty": 3,
+    "part_of_speech": "adjective",
+    "pronunciation": "in-dih-PEN-dunt",
+    "meaning": "Not needing help or control from other people.",
+    "example": "She became independent after moving to Kathmandu for college.",
+    "synonym": [
+      "self-reliant",
+      "free"
+    ],
+    "antonym": [
+      "dependent",
+      "reliant"
+    ],
+    "origin": "From in-, meaning not, and Latin dependere, meaning to hang from",
+    "quiz_options": [
+      "Needing help for every task.",
+      "Always working in a large team.",
+      "Strictly following orders."
+    ]
+  },
+  {
+    "id": "w142",
+    "word": "journey",
+    "difficulty": 3,
+    "part_of_speech": "noun",
+    "pronunciation": "JUR-nee",
+    "meaning": "A trip from one place to another, usually a long one.",
+    "example": "The journey from Kathmandu to Pokhara takes about six hours by bus.",
+    "synonym": [
+      "trip",
+      "voyage"
+    ],
+    "antonym": [],
+    "origin": "Old French journee, meaning a day's travel",
+    "quiz_options": [
+      "A short rest in the afternoon.",
+      "A map showing the roads.",
+      "A place where travelers sleep."
+    ]
+  },
+  {
+    "id": "w143",
+    "word": "opportunity",
+    "difficulty": 3,
+    "part_of_speech": "noun",
+    "pronunciation": "op-ur-TOO-nih-tee",
+    "meaning": "A chance to do something good or useful.",
+    "example": "The scholarship was a great opportunity to study abroad.",
+    "synonym": [
+      "chance",
+      "opening"
+    ],
+    "antonym": [
+      "obstacle"
+    ],
+    "origin": "Latin opportunus, meaning favorable",
+    "quiz_options": [
+      "A problem that cannot be solved.",
+      "A rule that must be obeyed.",
+      "A short speech at an event."
+    ]
+  },
+  {
+    "id": "w144",
+    "word": "punctual",
+    "difficulty": 3,
+    "part_of_speech": "adjective",
+    "pronunciation": "PUNK-choo-ul",
+    "meaning": "Arriving or doing things at the correct time, not late.",
+    "example": "Be punctual for the interview and arrive ten minutes early.",
+    "synonym": [
+      "on time",
+      "prompt"
+    ],
+    "antonym": [
+      "late",
+      "slow"
+    ],
+    "origin": "Latin punctum, meaning a point",
+    "quiz_options": [
+      "Always late to every event.",
+      "Very careful with spelling.",
+      "Fond of sharp and pointed objects."
+    ]
+  },
+  {
+    "id": "w145",
+    "word": "struggle",
+    "difficulty": 3,
+    "part_of_speech": "verb",
+    "pronunciation": "STRUG-ul",
+    "meaning": "To try very hard to do something that is difficult.",
+    "example": "Many students struggle with math at first, but practice helps.",
+    "synonym": [
+      "strive",
+      "battle"
+    ],
+    "antonym": [
+      "succeed easily"
+    ],
+    "origin": "Middle English word of uncertain origin",
+    "quiz_options": [
+      "To win easily without effort.",
+      "To rest after hard work.",
+      "To agree with everyone."
+    ]
+  },
+  {
+    "id": "w146",
+    "word": "tradition",
+    "difficulty": 3,
+    "part_of_speech": "noun",
+    "pronunciation": "truh-DISH-un",
+    "meaning": "A custom or belief passed down through many generations.",
+    "example": "Flying kites during Dashain is a popular tradition in Nepal.",
+    "synonym": [
+      "custom",
+      "practice"
+    ],
+    "antonym": [
+      "innovation"
+    ],
+    "origin": "Latin traditio, meaning handing down",
+    "quiz_options": [
+      "A new invention that nobody knows.",
+      "A rule made by a school.",
+      "A story that is not true."
+    ]
+  },
+  {
+    "id": "w147",
+    "word": "valuable",
+    "difficulty": 3,
+    "part_of_speech": "adjective",
+    "pronunciation": "VAL-yoo-bul",
+    "meaning": "Worth a lot of money, or very useful and important.",
+    "example": "Your time is valuable, so plan your study hours well.",
+    "synonym": [
+      "precious",
+      "useful"
+    ],
+    "antonym": [
+      "worthless",
+      "useless"
+    ],
+    "origin": "From value, Latin valere, meaning to be worth",
+    "quiz_options": [
+      "Cheap and easily replaced.",
+      "Broken and no longer working.",
+      "Old and covered in dust."
+    ]
+  },
+  {
+    "id": "w148",
+    "word": "observe",
+    "difficulty": 3,
+    "part_of_speech": "verb",
+    "pronunciation": "ub-ZURV",
+    "meaning": "To watch something carefully, or to notice it.",
+    "example": "The students observed how the plant grew over two weeks.",
+    "synonym": [
+      "watch",
+      "notice"
+    ],
+    "antonym": [
+      "ignore",
+      "overlook"
+    ],
+    "origin": "Latin observare, meaning to watch",
+    "quiz_options": [
+      "To ignore something completely.",
+      "To build something from parts.",
+      "To buy something online."
+    ]
+  },
+  {
+    "id": "w149",
+    "word": "response",
+    "difficulty": 3,
+    "part_of_speech": "noun",
+    "pronunciation": "rih-SPONS",
+    "meaning": "An answer or reaction to something that was said or done.",
+    "example": "I am still waiting for a response to my email.",
+    "synonym": [
+      "answer",
+      "reply"
+    ],
+    "antonym": [
+      "question"
+    ],
+    "origin": "Latin respondere, meaning to answer",
+    "quiz_options": [
+      "A question asked in class.",
+      "A mistake in a calculation.",
+      "A plan for the next day."
+    ]
+  },
+  {
+    "id": "w150",
+    "word": "fortunate",
+    "difficulty": 3,
+    "part_of_speech": "adjective",
+    "pronunciation": "FOR-chuh-nit",
+    "meaning": "Having good luck or good things happening to you.",
+    "example": "We were fortunate that the rain stopped before the match began.",
+    "synonym": [
+      "lucky",
+      "blessed"
+    ],
+    "antonym": [
+      "unlucky",
+      "unfortunate"
+    ],
+    "origin": "Latin fortunatus, from fortuna, meaning luck",
+    "quiz_options": [
+      "Very rich and powerful.",
+      "Always sad and gloomy.",
+      "Careful about every decision."
+    ]
+  },
+  {
+    "id": "w151",
+    "word": "acrimony",
+    "difficulty": 8,
+    "part_of_speech": "noun",
+    "pronunciation": "AK-rih-moh-nee",
+    "meaning": "Bitter and angry feeling shown in words or behavior.",
+    "example": "The meeting ended in acrimony after both sides accused each other of lying.",
+    "synonym": [
+      "bitterness",
+      "hostility"
+    ],
+    "antonym": [
+      "goodwill",
+      "friendliness"
+    ],
+    "origin": "Latin acrimonia, meaning sharpness",
+    "quiz_options": [
+      "Great kindness shown to strangers.",
+      "A sweet taste in food.",
+      "A formal agreement between two groups."
+    ]
+  },
+  {
+    "id": "w152",
+    "word": "aberration",
+    "difficulty": 8,
+    "part_of_speech": "noun",
+    "pronunciation": "ab-uh-RAY-shun",
+    "meaning": "A strange departure from what is normal or expected.",
+    "example": "His rude behavior yesterday was an aberration; he is usually very polite.",
+    "synonym": [
+      "deviation",
+      "oddity"
+    ],
+    "antonym": [
+      "norm"
+    ],
+    "origin": "Latin aberrare, meaning to wander away",
+    "quiz_options": [
+      "A typical and expected result.",
+      "A long and tiring journey.",
+      "A feeling of great pride."
+    ]
+  },
+  {
+    "id": "w153",
+    "word": "altruism",
+    "difficulty": 8,
+    "part_of_speech": "noun",
+    "pronunciation": "AL-troo-iz-um",
+    "meaning": "Caring about other people's wellbeing without expecting anything in return.",
+    "example": "Out of pure altruism, the nurse worked extra hours during the flood.",
+    "synonym": [
+      "selflessness",
+      "generosity"
+    ],
+    "antonym": [
+      "selfishness",
+      "greed"
+    ],
+    "origin": "French altruisme, from Latin alter, meaning other",
+    "quiz_options": [
+      "Concern only for one's own benefit.",
+      "Great skill in playing a sport.",
+      "A strong belief in old traditions."
+    ]
+  },
+  {
+    "id": "w154",
+    "word": "ameliorate",
+    "difficulty": 8,
+    "part_of_speech": "verb",
+    "pronunciation": "uh-MEEL-yuh-rayt",
+    "meaning": "To make a bad situation better.",
+    "example": "New water pipes will ameliorate the shortage in the village.",
+    "synonym": [
+      "improve",
+      "better"
+    ],
+    "antonym": [
+      "worsen",
+      "aggravate"
+    ],
+    "origin": "French ameliorer, from Latin melior, meaning better",
+    "quiz_options": [
+      "To make a problem more serious.",
+      "To measure something very exactly.",
+      "To hide a mistake from others."
+    ]
+  },
+  {
+    "id": "w155",
+    "word": "capricious",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "kuh-PRISH-us",
+    "meaning": "Changing mood or behavior suddenly and without a clear reason.",
+    "example": "The capricious weather ruined our plans for a picnic.",
+    "synonym": [
+      "unpredictable",
+      "fickle"
+    ],
+    "antonym": [
+      "steady",
+      "consistent"
+    ],
+    "origin": "Italian capriccio, meaning a sudden whim",
+    "quiz_options": [
+      "Calm and always the same.",
+      "Careful about spending money.",
+      "Fond of telling long stories."
+    ]
+  },
+  {
+    "id": "w156",
+    "word": "circumspect",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "SUR-kum-spekt",
+    "meaning": "Careful to think about risks before acting.",
+    "example": "Be circumspect when sharing personal details online.",
+    "synonym": [
+      "cautious",
+      "wary"
+    ],
+    "antonym": [
+      "reckless",
+      "careless"
+    ],
+    "origin": "Latin circumspicere, meaning to look around",
+    "quiz_options": [
+      "Willing to take big risks quickly.",
+      "Shaped like a circle.",
+      "Open and honest with everyone."
+    ]
+  },
+  {
+    "id": "w157",
+    "word": "clandestine",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "klan-DES-tin",
+    "meaning": "Kept secret, often because it is not allowed.",
+    "example": "The students held a clandestine meeting to plan the surprise party.",
+    "synonym": [
+      "secret",
+      "covert"
+    ],
+    "antonym": [
+      "open",
+      "public"
+    ],
+    "origin": "Latin clandestinus, meaning secret",
+    "quiz_options": [
+      "Held openly in front of everyone.",
+      "Related to a church or temple.",
+      "Very loud and full of music."
+    ]
+  },
+  {
+    "id": "w158",
+    "word": "cogent",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "KOH-junt",
+    "meaning": "Clear, logical and convincing.",
+    "example": "She made a cogent argument for starting school an hour later.",
+    "synonym": [
+      "convincing",
+      "persuasive"
+    ],
+    "antonym": [
+      "weak",
+      "unconvincing"
+    ],
+    "origin": "Latin cogere, meaning to drive together",
+    "quiz_options": [
+      "Confusing and full of mistakes.",
+      "Related to money and trade.",
+      "Very short and unfinished."
+    ]
+  },
+  {
+    "id": "w159",
+    "word": "copious",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "KOH-pee-us",
+    "meaning": "Existing in large amounts; plentiful.",
+    "example": "He took copious notes during the long lecture.",
+    "synonym": [
+      "plentiful",
+      "abundant"
+    ],
+    "antonym": [
+      "scarce",
+      "scanty"
+    ],
+    "origin": "Latin copia, meaning abundance",
+    "quiz_options": [
+      "Copied exactly from another source.",
+      "Very few in number.",
+      "Written in a messy way."
+    ]
+  },
+  {
+    "id": "w160",
+    "word": "deleterious",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "del-uh-TEER-ee-us",
+    "meaning": "Causing harm or damage, often slowly.",
+    "example": "Lack of sleep has a deleterious effect on memory.",
+    "synonym": [
+      "harmful",
+      "damaging"
+    ],
+    "antonym": [
+      "beneficial",
+      "helpful"
+    ],
+    "origin": "Greek deleterios, meaning harmful",
+    "quiz_options": [
+      "Helpful and good for health.",
+      "Easy to remove or delete.",
+      "Related to the study of rivers."
+    ]
+  },
+  {
+    "id": "w161",
+    "word": "didactic",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "dy-DAK-tik",
+    "meaning": "Intended to teach a lesson, sometimes in a preachy way.",
+    "example": "The film was too didactic, and every scene ended with a moral lesson.",
+    "synonym": [
+      "instructive",
+      "preachy"
+    ],
+    "antonym": [
+      "entertaining"
+    ],
+    "origin": "Greek didaktikos, meaning good at teaching",
+    "quiz_options": [
+      "Meant only to make people laugh.",
+      "Related to a fear of the dark.",
+      "Very old and out of fashion."
+    ]
+  },
+  {
+    "id": "w162",
+    "word": "enigmatic",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "en-ig-MAT-ik",
+    "meaning": "Mysterious and difficult to understand.",
+    "example": "The painting is famous for the enigmatic smile of its subject.",
+    "synonym": [
+      "mysterious",
+      "puzzling"
+    ],
+    "antonym": [
+      "obvious",
+      "clear"
+    ],
+    "origin": "Greek ainigma, meaning riddle",
+    "quiz_options": [
+      "Plain and easy to understand.",
+      "Very loud and cheerful.",
+      "Related to engines and machines."
+    ]
+  },
+  {
+    "id": "w163",
+    "word": "equivocal",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "ih-KWIV-uh-kul",
+    "meaning": "Having more than one meaning, so it is deliberately unclear.",
+    "example": "The minister gave an equivocal answer and avoided the question.",
+    "synonym": [
+      "ambiguous",
+      "vague"
+    ],
+    "antonym": [
+      "clear",
+      "definite"
+    ],
+    "origin": "Latin aequus, meaning equal, and vox, meaning voice",
+    "quiz_options": [
+      "Completely honest and direct.",
+      "Fair and equal to everyone.",
+      "Spoken in a very loud voice."
+    ]
+  },
+  {
+    "id": "w164",
+    "word": "esoteric",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "es-uh-TER-ik",
+    "meaning": "Understood by only a small group with special knowledge.",
+    "example": "The lecture on rare ancient scripts was too esoteric for most students.",
+    "synonym": [
+      "obscure",
+      "specialized"
+    ],
+    "antonym": [
+      "common",
+      "well-known"
+    ],
+    "origin": "Greek esoterikos, meaning inner",
+    "quiz_options": [
+      "Known and loved by everyone.",
+      "Related to outer space.",
+      "Very cheap and easy to find."
+    ]
+  },
+  {
+    "id": "w165",
+    "word": "facetious",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "fuh-SEE-shus",
+    "meaning": "Joking about something serious at a bad time.",
+    "example": "His facetious comment during the serious meeting annoyed everyone.",
+    "synonym": [
+      "joking",
+      "flippant"
+    ],
+    "antonym": [
+      "serious",
+      "sincere"
+    ],
+    "origin": "Latin facetus, meaning witty",
+    "quiz_options": [
+      "Deeply serious and sincere.",
+      "Related to a person's face.",
+      "Quick to accept blame."
+    ]
+  },
+  {
+    "id": "w166",
+    "word": "fastidious",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "fas-TID-ee-us",
+    "meaning": "Very careful about details and hard to please.",
+    "example": "He is fastidious about keeping his notebooks neat and tidy.",
+    "synonym": [
+      "fussy",
+      "particular"
+    ],
+    "antonym": [
+      "careless",
+      "easygoing"
+    ],
+    "origin": "Latin fastidiosus, meaning squeamish or fussy",
+    "quiz_options": [
+      "Moving very fast without stopping.",
+      "Not caring about neatness.",
+      "Fond of eating too much."
+    ]
+  },
+  {
+    "id": "w167",
+    "word": "gratuitous",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "gruh-TOO-ih-tus",
+    "meaning": "Done without a good reason and often unnecessary.",
+    "example": "The movie had gratuitous violence that added nothing to the story.",
+    "synonym": [
+      "unnecessary",
+      "unjustified"
+    ],
+    "antonym": [
+      "necessary",
+      "justified"
+    ],
+    "origin": "Latin gratuitus, meaning freely given",
+    "quiz_options": [
+      "Showing deep thanks to someone.",
+      "Very important to the plot.",
+      "Given as a prize for winning."
+    ]
+  },
+  {
+    "id": "w168",
+    "word": "idiosyncrasy",
+    "difficulty": 8,
+    "part_of_speech": "noun",
+    "pronunciation": "id-ee-oh-SIN-kruh-see",
+    "meaning": "A strange habit or way of behaving that is special to one person.",
+    "example": "One of his idiosyncrasies is eating rice with a spoon and a pencil beside him.",
+    "synonym": [
+      "quirk",
+      "peculiarity"
+    ],
+    "antonym": [],
+    "origin": "Greek idios, meaning own, and synkrasis, meaning mixture",
+    "quiz_options": [
+      "A fear of being alone.",
+      "A common habit shared by everyone.",
+      "A serious problem with a machine."
+    ]
+  },
+  {
+    "id": "w169",
+    "word": "impeccable",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "im-PEK-uh-bul",
+    "meaning": "Perfect, with no faults or mistakes.",
+    "example": "Her impeccable English impressed the interviewers.",
+    "synonym": [
+      "flawless",
+      "perfect"
+    ],
+    "antonym": [
+      "flawed",
+      "faulty"
+    ],
+    "origin": "Latin impeccabilis, meaning unable to sin",
+    "quiz_options": [
+      "Full of small mistakes.",
+      "Very difficult to believe.",
+      "Related to birds and feathers."
+    ]
+  },
+  {
+    "id": "w170",
+    "word": "inadvertent",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "in-ud-VUR-tunt",
+    "meaning": "Not done on purpose; happening by accident.",
+    "example": "An inadvertent click deleted the whole file.",
+    "synonym": [
+      "accidental",
+      "unintentional"
+    ],
+    "antonym": [
+      "deliberate",
+      "intentional"
+    ],
+    "origin": "From in-, meaning not, and Latin advertere, meaning to turn toward",
+    "quiz_options": [
+      "Done carefully on purpose.",
+      "Related to advertising.",
+      "Planned a long time in advance."
+    ]
+  },
+  {
+    "id": "w171",
+    "word": "insidious",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "in-SID-ee-us",
+    "meaning": "Harmful in a slow, hidden way that is hard to notice.",
+    "example": "Slowly rising stress can be an insidious threat to health.",
+    "synonym": [
+      "sneaky",
+      "treacherous"
+    ],
+    "antonym": [
+      "obvious",
+      "harmless"
+    ],
+    "origin": "Latin insidiae, meaning an ambush",
+    "quiz_options": [
+      "Easy to see from far away.",
+      "Located on the inside of something.",
+      "Pleasant and good for you."
+    ]
+  },
+  {
+    "id": "w172",
+    "word": "juxtapose",
+    "difficulty": 8,
+    "part_of_speech": "verb",
+    "pronunciation": "JUK-stuh-poze",
+    "meaning": "To place two things side by side to show a contrast.",
+    "example": "The photographer juxtaposed a luxury hotel with a nearby slum.",
+    "synonym": [
+      "contrast",
+      "compare"
+    ],
+    "antonym": [
+      "separate"
+    ],
+    "origin": "French juxtaposer, from Latin juxta, meaning next to",
+    "quiz_options": [
+      "To hide one thing behind another.",
+      "To throw something away.",
+      "To combine two things into one."
+    ]
+  },
+  {
+    "id": "w173",
+    "word": "laconic",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "luh-KON-ik",
+    "meaning": "Using very few words when speaking or writing.",
+    "example": "His laconic reply to the long message was a single word: yes.",
+    "synonym": [
+      "brief",
+      "terse"
+    ],
+    "antonym": [
+      "wordy",
+      "talkative"
+    ],
+    "origin": "Greek Lakonikos, meaning from Sparta, whose people spoke briefly",
+    "quiz_options": [
+      "Using many words to say little.",
+      "Lacking money or resources.",
+      "Related to a lake or river."
+    ]
+  },
+  {
+    "id": "w174",
+    "word": "magnanimous",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "mag-NAN-ih-mus",
+    "meaning": "Generous and forgiving, especially toward a rival.",
+    "example": "The winner was magnanimous and praised the other team's effort.",
+    "synonym": [
+      "generous",
+      "forgiving"
+    ],
+    "antonym": [
+      "petty",
+      "spiteful"
+    ],
+    "origin": "Latin magnus, meaning great, and animus, meaning mind",
+    "quiz_options": [
+      "Small-minded and unwilling to forgive.",
+      "Very large in physical size.",
+      "Strong like a magnet."
+    ]
+  },
+  {
+    "id": "w175",
+    "word": "mundane",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "mun-DAYN",
+    "meaning": "Ordinary and boring, lacking excitement.",
+    "example": "She wrote a story about the mundane details of daily life in a village.",
+    "synonym": [
+      "ordinary",
+      "dull"
+    ],
+    "antonym": [
+      "exciting",
+      "extraordinary"
+    ],
+    "origin": "Latin mundanus, meaning of the world",
+    "quiz_options": [
+      "Exciting and full of surprises.",
+      "Related to the moon.",
+      "Very rich and fancy."
+    ]
+  },
+  {
+    "id": "w176",
+    "word": "obfuscate",
+    "difficulty": 8,
+    "part_of_speech": "verb",
+    "pronunciation": "OB-fus-kayt",
+    "meaning": "To make something unclear or confusing on purpose.",
+    "example": "The company used complicated language to obfuscate the real costs.",
+    "synonym": [
+      "confuse",
+      "obscure"
+    ],
+    "antonym": [
+      "clarify",
+      "explain"
+    ],
+    "origin": "Latin obfuscare, meaning to darken",
+    "quiz_options": [
+      "To explain something very clearly.",
+      "To remove something from a list.",
+      "To show something to a crowd."
+    ]
+  },
+  {
+    "id": "w177",
+    "word": "pernicious",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "pur-NISH-us",
+    "meaning": "Causing serious harm, often in a gradual way.",
+    "example": "Fake news has a pernicious effect on public trust.",
+    "synonym": [
+      "harmful",
+      "destructive"
+    ],
+    "antonym": [
+      "harmless",
+      "beneficial"
+    ],
+    "origin": "Latin perniciosus, meaning destructive",
+    "quiz_options": [
+      "Helpful and good for society.",
+      "Very fussy about small details.",
+      "Related to a person's feet."
+    ]
+  },
+  {
+    "id": "w178",
+    "word": "perfunctory",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "pur-FUNK-tuh-ree",
+    "meaning": "Done quickly without real care or interest.",
+    "example": "He gave the report a perfunctory glance and handed it back.",
+    "synonym": [
+      "careless",
+      "cursory"
+    ],
+    "antonym": [
+      "thorough",
+      "careful"
+    ],
+    "origin": "Latin perfunctorius, meaning done carelessly",
+    "quiz_options": [
+      "Done slowly with great care.",
+      "Related to music and singing.",
+      "Worth a lot of money."
+    ]
+  },
+  {
+    "id": "w179",
+    "word": "tenuous",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "TEN-yoo-us",
+    "meaning": "Very weak or thin, and easy to doubt or break.",
+    "example": "The link between the two events was tenuous at best.",
+    "synonym": [
+      "weak",
+      "flimsy"
+    ],
+    "antonym": [
+      "strong",
+      "solid"
+    ],
+    "origin": "Latin tenuis, meaning thin",
+    "quiz_options": [
+      "Strong and impossible to break.",
+      "Lasting for exactly ten years.",
+      "Related to tennis."
+    ]
+  },
+  {
+    "id": "w180",
+    "word": "ubiquitous",
+    "difficulty": 8,
+    "part_of_speech": "adjective",
+    "pronunciation": "yoo-BIK-wih-tus",
+    "meaning": "Seeming to be present everywhere at the same time.",
+    "example": "Mobile phones are ubiquitous in Kathmandu today.",
+    "synonym": [
+      "omnipresent",
+      "widespread"
+    ],
+    "antonym": [
+      "rare",
+      "scarce"
+    ],
+    "origin": "Latin ubique, meaning everywhere",
+    "quiz_options": [
+      "Found in only one place.",
+      "Very large and heavy.",
+      "Related to a type of insect."
+    ]
+  },
+  {
+    "id": "w181",
+    "word": "borrow",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "BOR-oh",
+    "meaning": "To take something for a short time and give it back later.",
+    "example": "Can I borrow your pen for the exam?",
+    "synonym": [
+      "take",
+      "use"
+    ],
+    "antonym": [
+      "lend",
+      "return"
+    ],
+    "origin": "Old English borgian, meaning to borrow on a promise to repay",
+    "quiz_options": [
+      "To give something to another person forever.",
+      "To buy something at a low price.",
+      "To lose something by mistake."
+    ]
+  },
+  {
+    "id": "w182",
+    "word": "brave",
+    "difficulty": 2,
+    "part_of_speech": "adjective",
+    "pronunciation": "BRAYV",
+    "meaning": "Ready to face danger or pain without showing fear.",
+    "example": "The brave boy ran back into the house to save his dog.",
+    "synonym": [
+      "courageous",
+      "fearless"
+    ],
+    "antonym": [
+      "cowardly",
+      "timid"
+    ],
+    "origin": "French brave, from Italian, meaning bold",
+    "quiz_options": [
+      "Afraid of every small thing.",
+      "Very clever at solving problems.",
+      "Quiet and a little shy."
+    ]
+  },
+  {
+    "id": "w183",
+    "word": "century",
+    "difficulty": 2,
+    "part_of_speech": "noun",
+    "pronunciation": "SEN-chuh-ree",
+    "meaning": "A period of one hundred years.",
+    "example": "The temple was built more than a century ago.",
+    "synonym": [
+      "hundred years"
+    ],
+    "antonym": [],
+    "origin": "Latin centuria, meaning a group of one hundred",
+    "quiz_options": [
+      "A period of ten years.",
+      "A period of one thousand years.",
+      "A single year of the calendar."
+    ]
+  },
+  {
+    "id": "w184",
+    "word": "climate",
+    "difficulty": 2,
+    "part_of_speech": "noun",
+    "pronunciation": "KLY-mit",
+    "meaning": "The usual weather of a place over many years.",
+    "example": "The climate in Kathmandu is mild, with cool winters.",
+    "synonym": [
+      "weather pattern"
+    ],
+    "antonym": [],
+    "origin": "Greek klima, meaning slope or region",
+    "quiz_options": [
+      "The weather on a single day.",
+      "A tool for measuring heat.",
+      "A season of heavy rain only."
+    ]
+  },
+  {
+    "id": "w185",
+    "word": "collect",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "kuh-LEKT",
+    "meaning": "To bring things together from different places.",
+    "example": "She likes to collect old coins from different countries.",
+    "synonym": [
+      "gather",
+      "assemble"
+    ],
+    "antonym": [
+      "scatter",
+      "spread"
+    ],
+    "origin": "Latin colligere, meaning to gather together",
+    "quiz_options": [
+      "To throw things away.",
+      "To break something into pieces.",
+      "To hide things from others."
+    ]
+  },
+  {
+    "id": "w186",
+    "word": "compare",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "kum-PAIR",
+    "meaning": "To look at things to see how they are alike or different.",
+    "example": "Compare the two phones before you decide which to buy.",
+    "synonym": [
+      "contrast",
+      "match"
+    ],
+    "antonym": [],
+    "origin": "Latin comparare, meaning to match together",
+    "quiz_options": [
+      "To choose something without thinking.",
+      "To repair something that is broken.",
+      "To describe something in detail."
+    ]
+  },
+  {
+    "id": "w187",
+    "word": "connect",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "kuh-NEKT",
+    "meaning": "To join two or more things together.",
+    "example": "Connect the laptop to the Wi-Fi before the class starts.",
+    "synonym": [
+      "join",
+      "link"
+    ],
+    "antonym": [
+      "separate",
+      "disconnect"
+    ],
+    "origin": "Latin connectere, meaning to bind together",
+    "quiz_options": [
+      "To break something apart.",
+      "To switch something off.",
+      "To hide something from view."
+    ]
+  },
+  {
+    "id": "w188",
+    "word": "crowd",
+    "difficulty": 2,
+    "part_of_speech": "noun",
+    "pronunciation": "KROWD",
+    "meaning": "A large number of people gathered in one place.",
+    "example": "A huge crowd waited outside the stadium.",
+    "synonym": [
+      "mob",
+      "throng"
+    ],
+    "antonym": [],
+    "origin": "Old English crudan, meaning to press or push",
+    "quiz_options": [
+      "A single person standing alone.",
+      "A small group of close friends.",
+      "A place where tickets are sold."
+    ]
+  },
+  {
+    "id": "w189",
+    "word": "describe",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "dih-SKRYBE",
+    "meaning": "To say what someone or something is like.",
+    "example": "Can you describe the man you saw at the shop?",
+    "synonym": [
+      "explain",
+      "portray"
+    ],
+    "antonym": [],
+    "origin": "Latin describere, meaning to write down",
+    "quiz_options": [
+      "To forget what you have seen.",
+      "To change something completely.",
+      "To copy something from a book."
+    ]
+  },
+  {
+    "id": "w190",
+    "word": "destroy",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "dih-STROY",
+    "meaning": "To damage something so badly that it cannot be used.",
+    "example": "The flood destroyed many houses near the river.",
+    "synonym": [
+      "ruin",
+      "wreck"
+    ],
+    "antonym": [
+      "build",
+      "create"
+    ],
+    "origin": "Latin destruere, meaning to tear down",
+    "quiz_options": [
+      "To build something new.",
+      "To repair something carefully.",
+      "To collect things for later."
+    ]
+  },
+  {
+    "id": "w191",
+    "word": "discuss",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "dis-KUS",
+    "meaning": "To talk about something with other people.",
+    "example": "We will discuss the project plan after lunch.",
+    "synonym": [
+      "talk about",
+      "debate"
+    ],
+    "antonym": [],
+    "origin": "Latin discutere, meaning to break up or examine",
+    "quiz_options": [
+      "To argue with someone angrily.",
+      "To keep something a secret.",
+      "To write something in a notebook."
+    ]
+  },
+  {
+    "id": "w192",
+    "word": "entire",
+    "difficulty": 2,
+    "part_of_speech": "adjective",
+    "pronunciation": "en-TYR",
+    "meaning": "Whole, with no part left out.",
+    "example": "She read the entire book in one night.",
+    "synonym": [
+      "whole",
+      "complete"
+    ],
+    "antonym": [
+      "partial",
+      "incomplete"
+    ],
+    "origin": "Latin integer, meaning whole",
+    "quiz_options": [
+      "Only a small part of something.",
+      "Very old and worn out.",
+      "Used by two people together."
+    ]
+  },
+  {
+    "id": "w193",
+    "word": "escape",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "ih-SKAYP",
+    "meaning": "To get away from a place or a danger.",
+    "example": "The birds escaped when someone left the cage open.",
+    "synonym": [
+      "flee",
+      "get away"
+    ],
+    "antonym": [
+      "stay",
+      "remain"
+    ],
+    "origin": "Old French escaper, meaning to get away",
+    "quiz_options": [
+      "To walk slowly through a place.",
+      "To be caught by someone.",
+      "To build a safe shelter."
+    ]
+  },
+  {
+    "id": "w194",
+    "word": "explain",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "ik-SPLAYN",
+    "meaning": "To make something clear so that others can understand it.",
+    "example": "Please explain how this math problem works.",
+    "synonym": [
+      "clarify",
+      "describe"
+    ],
+    "antonym": [
+      "confuse"
+    ],
+    "origin": "Latin explanare, meaning to make clear",
+    "quiz_options": [
+      "To make something more confusing.",
+      "To ask a question about a topic.",
+      "To test someone's knowledge."
+    ]
+  },
+  {
+    "id": "w195",
+    "word": "fashion",
+    "difficulty": 2,
+    "part_of_speech": "noun",
+    "pronunciation": "FASH-un",
+    "meaning": "The popular style of clothes at a particular time.",
+    "example": "Long jackets are in fashion this winter.",
+    "synonym": [
+      "style",
+      "trend"
+    ],
+    "antonym": [],
+    "origin": "Latin factio, meaning a making or doing",
+    "quiz_options": [
+      "A tool used for sewing cloth.",
+      "A shop that sells only shoes.",
+      "A rule about school uniforms."
+    ]
+  },
+  {
+    "id": "w196",
+    "word": "guide",
+    "difficulty": 2,
+    "part_of_speech": "noun",
+    "pronunciation": "GYDE",
+    "meaning": "A person or book that shows you the way or gives help.",
+    "example": "Our guide led us safely along the mountain trail.",
+    "synonym": [
+      "leader",
+      "instructor"
+    ],
+    "antonym": [],
+    "origin": "Old French guider, meaning to lead",
+    "quiz_options": [
+      "A person who follows behind others.",
+      "A map that is out of date.",
+      "A heavy bag used for hiking."
+    ]
+  },
+  {
+    "id": "w197",
+    "word": "honest",
+    "difficulty": 2,
+    "part_of_speech": "adjective",
+    "pronunciation": "ON-ist",
+    "meaning": "Telling the truth and not cheating or stealing.",
+    "example": "The honest shopkeeper returned the extra money to the customer.",
+    "synonym": [
+      "truthful",
+      "sincere"
+    ],
+    "antonym": [
+      "dishonest",
+      "lying"
+    ],
+    "origin": "Latin honestus, meaning honorable",
+    "quiz_options": [
+      "Always telling lies.",
+      "Very rich and successful.",
+      "Careful about spending money."
+    ]
+  },
+  {
+    "id": "w198",
+    "word": "imagine",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "ih-MAJ-in",
+    "meaning": "To form a picture or idea in your mind.",
+    "example": "Imagine you are walking on the moon.",
+    "synonym": [
+      "picture",
+      "envision"
+    ],
+    "antonym": [],
+    "origin": "Latin imaginari, meaning to picture to oneself",
+    "quiz_options": [
+      "To see something with your eyes.",
+      "To forget something you learned.",
+      "To draw a map on paper."
+    ]
+  },
+  {
+    "id": "w199",
+    "word": "invent",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "in-VENT",
+    "meaning": "To create something completely new for the first time.",
+    "example": "Who invented the telephone?",
+    "synonym": [
+      "create",
+      "devise"
+    ],
+    "antonym": [
+      "copy"
+    ],
+    "origin": "Latin invenire, meaning to come upon or find",
+    "quiz_options": [
+      "To copy someone else's idea.",
+      "To break a machine on purpose.",
+      "To sell something to a customer."
+    ]
+  },
+  {
+    "id": "w200",
+    "word": "lonely",
+    "difficulty": 2,
+    "part_of_speech": "adjective",
+    "pronunciation": "LOHN-lee",
+    "meaning": "Sad because you have no friends or company.",
+    "example": "He felt lonely in the new city until he joined a club.",
+    "synonym": [
+      "alone",
+      "isolated"
+    ],
+    "antonym": [
+      "popular",
+      "surrounded"
+    ],
+    "origin": "From lone, a short form of alone",
+    "quiz_options": [
+      "Happy because many people are near.",
+      "Tired after a long journey.",
+      "Angry about something unfair."
+    ]
+  },
+  {
+    "id": "w201",
+    "word": "manage",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "MAN-ij",
+    "meaning": "To control or take care of something, or to succeed in doing it.",
+    "example": "She manages her time well, so she never misses a deadline.",
+    "synonym": [
+      "handle",
+      "control"
+    ],
+    "antonym": [
+      "fail",
+      "neglect"
+    ],
+    "origin": "Italian maneggiare, meaning to handle, from Latin manus, meaning hand",
+    "quiz_options": [
+      "To lose control of something.",
+      "To ignore a problem completely.",
+      "To give up without trying."
+    ]
+  },
+  {
+    "id": "w202",
+    "word": "mention",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "MEN-shun",
+    "meaning": "To say something briefly, without much detail.",
+    "example": "He mentioned that the class would start late.",
+    "synonym": [
+      "state",
+      "refer to"
+    ],
+    "antonym": [
+      "omit"
+    ],
+    "origin": "Latin mentio, meaning a calling to mind",
+    "quiz_options": [
+      "To explain something in great detail.",
+      "To keep something secret.",
+      "To shout something very loudly."
+    ]
+  },
+  {
+    "id": "w203",
+    "word": "neighbor",
+    "difficulty": 2,
+    "part_of_speech": "noun",
+    "pronunciation": "NAY-bur",
+    "meaning": "A person who lives near you.",
+    "example": "Our neighbor often helps us carry heavy bags.",
+    "synonym": [
+      "local",
+      "resident"
+    ],
+    "antonym": [
+      "stranger"
+    ],
+    "origin": "Old English neahgebur, meaning near dweller",
+    "quiz_options": [
+      "A person who lives in another country.",
+      "A teacher who works at your school.",
+      "A member of your own family."
+    ]
+  },
+  {
+    "id": "w204",
+    "word": "polite",
+    "difficulty": 2,
+    "part_of_speech": "adjective",
+    "pronunciation": "puh-LYTE",
+    "meaning": "Having good manners and showing respect to others.",
+    "example": "It is polite to say thank you when someone helps you.",
+    "synonym": [
+      "courteous",
+      "respectful"
+    ],
+    "antonym": [
+      "rude",
+      "impolite"
+    ],
+    "origin": "Latin politus, meaning polished",
+    "quiz_options": [
+      "Rude and careless with words.",
+      "Related to the police.",
+      "Very rich and fond of luxury."
+    ]
+  },
+  {
+    "id": "w205",
+    "word": "prefer",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "prih-FUR",
+    "meaning": "To like one thing more than another.",
+    "example": "I prefer tea to coffee in the morning.",
+    "synonym": [
+      "favor",
+      "choose"
+    ],
+    "antonym": [
+      "dislike"
+    ],
+    "origin": "Latin praeferre, meaning to carry before",
+    "quiz_options": [
+      "To dislike both options equally.",
+      "To prepare something in advance.",
+      "To ask for something politely."
+    ]
+  },
+  {
+    "id": "w206",
+    "word": "protect",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "pruh-TEKT",
+    "meaning": "To keep someone or something safe from harm.",
+    "example": "A helmet protects your head if you fall.",
+    "synonym": [
+      "guard",
+      "defend"
+    ],
+    "antonym": [
+      "harm",
+      "attack"
+    ],
+    "origin": "Latin protegere, meaning to cover in front",
+    "quiz_options": [
+      "To put someone in danger.",
+      "To search for something lost.",
+      "To hide something from others."
+    ]
+  },
+  {
+    "id": "w207",
+    "word": "reduce",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "rih-DOOS",
+    "meaning": "To make something smaller in size, amount or price.",
+    "example": "We should reduce the amount of plastic we use.",
+    "synonym": [
+      "lessen",
+      "cut"
+    ],
+    "antonym": [
+      "increase",
+      "raise"
+    ],
+    "origin": "Latin reducere, meaning to lead back",
+    "quiz_options": [
+      "To make something much bigger.",
+      "To repeat something many times.",
+      "To move something to a new place."
+    ]
+  },
+  {
+    "id": "w208",
+    "word": "replace",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "rih-PLAYS",
+    "meaning": "To put something new in the place of something old.",
+    "example": "He replaced the broken lamp with a new one.",
+    "synonym": [
+      "substitute",
+      "swap"
+    ],
+    "antonym": [
+      "keep"
+    ],
+    "origin": "From re-, meaning again, and place",
+    "quiz_options": [
+      "To keep something exactly as it is.",
+      "To break something on purpose.",
+      "To borrow something for a day."
+    ]
+  },
+  {
+    "id": "w209",
+    "word": "succeed",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "suk-SEED",
+    "meaning": "To achieve what you wanted to do.",
+    "example": "If you practice every day, you will succeed.",
+    "synonym": [
+      "win",
+      "prosper"
+    ],
+    "antonym": [
+      "fail",
+      "lose"
+    ],
+    "origin": "Latin succedere, meaning to come after",
+    "quiz_options": [
+      "To fail at an important task.",
+      "To give up before the end.",
+      "To wait for someone to arrive."
+    ]
+  },
+  {
+    "id": "w210",
+    "word": "support",
+    "difficulty": 2,
+    "part_of_speech": "verb",
+    "pronunciation": "suh-PORT",
+    "meaning": "To help someone or to hold something up.",
+    "example": "Her parents support her dream of becoming an engineer.",
+    "synonym": [
+      "help",
+      "back"
+    ],
+    "antonym": [
+      "oppose",
+      "abandon"
+    ],
+    "origin": "Latin supportare, meaning to carry",
+    "quiz_options": [
+      "To work against someone's plan.",
+      "To take something away from someone.",
+      "To ignore someone completely."
+    ]
+  },
+  {
+    "id": "w211",
+    "word": "abstruse",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "ab-STROOS",
+    "meaning": "Difficult to understand because it is very deep or complex.",
+    "example": "The professor's abstruse lecture on quantum physics lost most of the class.",
+    "synonym": [
+      "obscure",
+      "complex"
+    ],
+    "antonym": [
+      "clear",
+      "simple"
+    ],
+    "origin": "Latin abstrusus, meaning hidden away",
+    "quiz_options": [
+      "Rude and offensive to others.",
+      "Simple and easy for children.",
+      "Silly and meant to be funny."
+    ]
+  },
+  {
+    "id": "w212",
+    "word": "acquiesce",
+    "difficulty": 9,
+    "part_of_speech": "verb",
+    "pronunciation": "ak-wee-ES",
+    "meaning": "To agree to something quietly, without arguing, even if unwilling.",
+    "example": "After a long debate, he acquiesced to his parents' wishes.",
+    "synonym": [
+      "comply",
+      "submit"
+    ],
+    "antonym": [
+      "resist",
+      "protest"
+    ],
+    "origin": "Latin acquiescere, meaning to rest or find rest in",
+    "quiz_options": [
+      "To refuse strongly and loudly.",
+      "To ask for more money.",
+      "To take something that belongs to others."
+    ]
+  },
+  {
+    "id": "w213",
+    "word": "assiduous",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "uh-SID-yoo-us",
+    "meaning": "Working with steady and careful effort over a long time.",
+    "example": "Her assiduous revision over many months paid off in the final exam.",
+    "synonym": [
+      "diligent",
+      "persistent"
+    ],
+    "antonym": [
+      "lazy",
+      "negligent"
+    ],
+    "origin": "Latin assiduus, meaning constantly attending",
+    "quiz_options": [
+      "Lazy and easily distracted.",
+      "Naturally talented without effort.",
+      "Known for telling jokes."
+    ]
+  },
+  {
+    "id": "w214",
+    "word": "antithesis",
+    "difficulty": 9,
+    "part_of_speech": "noun",
+    "pronunciation": "an-TITH-uh-sis",
+    "meaning": "The exact opposite of something.",
+    "example": "Silence is the antithesis of a noisy market.",
+    "synonym": [
+      "opposite",
+      "reverse"
+    ],
+    "antonym": [
+      "equivalent"
+    ],
+    "origin": "Greek antithesis, meaning opposition",
+    "quiz_options": [
+      "A close and exact copy.",
+      "The main idea of an essay.",
+      "A short summary at the end."
+    ]
+  },
+  {
+    "id": "w215",
+    "word": "bellicose",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "BEL-ih-kohs",
+    "meaning": "Eager to start fights or wars; aggressive.",
+    "example": "The bellicose leader threatened the neighboring country again.",
+    "synonym": [
+      "aggressive",
+      "warlike"
+    ],
+    "antonym": [
+      "peaceful",
+      "gentle"
+    ],
+    "origin": "Latin bellicosus, from bellum, meaning war",
+    "quiz_options": [
+      "Peaceful and eager to avoid conflict.",
+      "Shaped like a bell.",
+      "Related to a doctor's treatment."
+    ]
+  },
+  {
+    "id": "w216",
+    "word": "cacophony",
+    "difficulty": 9,
+    "part_of_speech": "noun",
+    "pronunciation": "kuh-KOF-uh-nee",
+    "meaning": "A harsh mixture of loud, unpleasant sounds.",
+    "example": "A cacophony of horns filled the street during the traffic jam.",
+    "synonym": [
+      "din",
+      "racket"
+    ],
+    "antonym": [
+      "harmony",
+      "silence"
+    ],
+    "origin": "Greek kakos, meaning bad, and phone, meaning sound",
+    "quiz_options": [
+      "A sweet and gentle melody.",
+      "A pause between two songs.",
+      "A kind of old musical instrument."
+    ]
+  },
+  {
+    "id": "w217",
+    "word": "castigate",
+    "difficulty": 9,
+    "part_of_speech": "verb",
+    "pronunciation": "KAS-tih-gayt",
+    "meaning": "To criticize or punish someone very severely.",
+    "example": "The coach castigated the team for their careless play.",
+    "synonym": [
+      "scold",
+      "reprimand"
+    ],
+    "antonym": [
+      "praise",
+      "commend"
+    ],
+    "origin": "Latin castigare, meaning to correct or punish",
+    "quiz_options": [
+      "To praise someone warmly.",
+      "To build a strong wall around a city.",
+      "To forgive someone completely."
+    ]
+  },
+  {
+    "id": "w218",
+    "word": "contrite",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "kun-TRYTE",
+    "meaning": "Feeling guilty and truly sorry for something you did.",
+    "example": "The contrite boy apologized to his teacher with tears in his eyes.",
+    "synonym": [
+      "remorseful",
+      "apologetic"
+    ],
+    "antonym": [
+      "unrepentant",
+      "shameless"
+    ],
+    "origin": "Latin contritus, meaning crushed or worn down",
+    "quiz_options": [
+      "Proud and refusing to apologize.",
+      "Very happy about a result.",
+      "Careful about following rules."
+    ]
+  },
+  {
+    "id": "w219",
+    "word": "convoluted",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "KON-vuh-loo-tid",
+    "meaning": "Extremely complicated and difficult to follow.",
+    "example": "The film had such a convoluted plot that nobody could explain it.",
+    "synonym": [
+      "complicated",
+      "tangled"
+    ],
+    "antonym": [
+      "simple",
+      "straightforward"
+    ],
+    "origin": "Latin convolvere, meaning to roll together",
+    "quiz_options": [
+      "Short and very easy to follow.",
+      "Fully rolled up and stored.",
+      "Related to a religious group."
+    ]
+  },
+  {
+    "id": "w220",
+    "word": "denigrate",
+    "difficulty": 9,
+    "part_of_speech": "verb",
+    "pronunciation": "DEN-ih-grayt",
+    "meaning": "To say unfairly that someone or something is not good.",
+    "example": "It is unkind to denigrate a classmate's hard work.",
+    "synonym": [
+      "belittle",
+      "disparage"
+    ],
+    "antonym": [
+      "praise",
+      "compliment"
+    ],
+    "origin": "Latin denigrare, meaning to blacken",
+    "quiz_options": [
+      "To praise someone highly.",
+      "To give someone a gift.",
+      "To make something look cleaner."
+    ]
+  },
+  {
+    "id": "w221",
+    "word": "dichotomy",
+    "difficulty": 9,
+    "part_of_speech": "noun",
+    "pronunciation": "dy-KOT-uh-mee",
+    "meaning": "A clear division between two opposite or very different things.",
+    "example": "There is a dichotomy between the city's rich areas and its poor ones.",
+    "synonym": [
+      "division",
+      "split"
+    ],
+    "antonym": [
+      "unity"
+    ],
+    "origin": "Greek dikhotomia, meaning a cutting in two",
+    "quiz_options": [
+      "A close connection between two things.",
+      "A fear of doctors.",
+      "A list of rules for a game."
+    ]
+  },
+  {
+    "id": "w222",
+    "word": "diffident",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "DIF-ih-dunt",
+    "meaning": "Shy and lacking confidence in yourself.",
+    "example": "The diffident student rarely raised his hand, though he knew the answers.",
+    "synonym": [
+      "shy",
+      "timid"
+    ],
+    "antonym": [
+      "confident",
+      "bold"
+    ],
+    "origin": "Latin diffidere, meaning to distrust",
+    "quiz_options": [
+      "Very confident and outspoken.",
+      "Different from all the others.",
+      "Unable to see clearly."
+    ]
+  },
+  {
+    "id": "w223",
+    "word": "equanimity",
+    "difficulty": 9,
+    "part_of_speech": "noun",
+    "pronunciation": "ee-kwuh-NIM-ih-tee",
+    "meaning": "Calmness and good temper, especially in a difficult situation.",
+    "example": "She faced the bad news with equanimity and did not panic.",
+    "synonym": [
+      "composure",
+      "calmness"
+    ],
+    "antonym": [
+      "agitation",
+      "panic"
+    ],
+    "origin": "Latin aequus, meaning equal, and animus, meaning mind",
+    "quiz_options": [
+      "Great anger in a hard moment.",
+      "Fairness in sharing things equally.",
+      "Strong dislike of change."
+    ]
+  },
+  {
+    "id": "w224",
+    "word": "erudite",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "ER-yoo-dyte",
+    "meaning": "Having or showing great knowledge gained from careful study.",
+    "example": "The erudite professor could discuss history, science and literature.",
+    "synonym": [
+      "learned",
+      "scholarly"
+    ],
+    "antonym": [
+      "ignorant",
+      "uneducated"
+    ],
+    "origin": "Latin eruditus, meaning instructed or taught",
+    "quiz_options": [
+      "Lacking education or knowledge.",
+      "Easily angered by small things.",
+      "Skilled only at sports."
+    ]
+  },
+  {
+    "id": "w225",
+    "word": "fallacious",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "fuh-LAY-shus",
+    "meaning": "Based on a mistaken idea or false reasoning.",
+    "example": "The claim that bigger phones always have better cameras is fallacious.",
+    "synonym": [
+      "mistaken",
+      "misleading"
+    ],
+    "antonym": [
+      "sound",
+      "valid"
+    ],
+    "origin": "Latin fallacia, meaning deceit",
+    "quiz_options": [
+      "Proven true by many experiments.",
+      "Likely to fall down easily.",
+      "Related to a strong tradition."
+    ]
+  },
+  {
+    "id": "w226",
+    "word": "garrulous",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "GAR-uh-lus",
+    "meaning": "Talking too much, especially about unimportant things.",
+    "example": "The garrulous driver talked about his village for the whole trip.",
+    "synonym": [
+      "talkative",
+      "chatty"
+    ],
+    "antonym": [
+      "quiet",
+      "reserved"
+    ],
+    "origin": "Latin garrulus, meaning chattering",
+    "quiz_options": [
+      "Silent and rarely speaking.",
+      "Fond of eating spicy food.",
+      "Very strong and powerful."
+    ]
+  },
+  {
+    "id": "w227",
+    "word": "ineffable",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "in-EF-uh-bul",
+    "meaning": "Too great or beautiful to be described in words.",
+    "example": "Watching the sunrise over Everest filled her with ineffable joy.",
+    "synonym": [
+      "indescribable",
+      "inexpressible"
+    ],
+    "antonym": [
+      "ordinary",
+      "describable"
+    ],
+    "origin": "Latin ineffabilis, meaning unspeakable",
+    "quiz_options": [
+      "Very easy to describe in words.",
+      "Not effective at doing its job.",
+      "Extremely dull and boring."
+    ]
+  },
+  {
+    "id": "w228",
+    "word": "inexorable",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "in-EK-sur-uh-bul",
+    "meaning": "Impossible to stop or change once it has begun.",
+    "example": "The inexorable rise of the river forced families to leave their homes.",
+    "synonym": [
+      "unstoppable",
+      "relentless"
+    ],
+    "antonym": [
+      "flexible",
+      "yielding"
+    ],
+    "origin": "Latin inexorabilis, meaning not to be moved by pleading",
+    "quiz_options": [
+      "Easy to stop at any time.",
+      "Related to a very old law.",
+      "Quick to forgive and forget."
+    ]
+  },
+  {
+    "id": "w229",
+    "word": "insipid",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "in-SIP-id",
+    "meaning": "Lacking flavor or interest; dull.",
+    "example": "The soup was insipid, so he added salt and spices.",
+    "synonym": [
+      "bland",
+      "dull"
+    ],
+    "antonym": [
+      "flavorful",
+      "exciting"
+    ],
+    "origin": "Latin insipidus, meaning without taste",
+    "quiz_options": [
+      "Full of strong and bold flavor.",
+      "Related to the inside of a building.",
+      "Dangerous and harmful to eat."
+    ]
+  },
+  {
+    "id": "w230",
+    "word": "intransigent",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "in-TRAN-sih-junt",
+    "meaning": "Refusing to change your opinion or to compromise.",
+    "example": "Both sides were intransigent, so the talks failed.",
+    "synonym": [
+      "stubborn",
+      "uncompromising"
+    ],
+    "antonym": [
+      "flexible",
+      "open-minded"
+    ],
+    "origin": "Spanish intransigente, from Latin in-, meaning not, and transigere, meaning to come to terms",
+    "quiz_options": [
+      "Willing to change plans quickly.",
+      "Moving from one place to another.",
+      "Unable to be seen through."
+    ]
+  },
+  {
+    "id": "w231",
+    "word": "loquacious",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "loh-KWAY-shus",
+    "meaning": "Fond of talking a great deal.",
+    "example": "My loquacious aunt kept us entertained with stories all evening.",
+    "synonym": [
+      "talkative",
+      "chatty"
+    ],
+    "antonym": [
+      "silent",
+      "taciturn"
+    ],
+    "origin": "Latin loquax, from loqui, meaning to speak",
+    "quiz_options": [
+      "Rarely saying a word.",
+      "Unable to hear well.",
+      "Careful about telling secrets."
+    ]
+  },
+  {
+    "id": "w232",
+    "word": "mellifluous",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "muh-LIF-loo-us",
+    "meaning": "Sweet and smooth to hear, usually describing a voice or music.",
+    "example": "The singer's mellifluous voice calmed the whole audience.",
+    "synonym": [
+      "melodious",
+      "smooth"
+    ],
+    "antonym": [
+      "harsh",
+      "grating"
+    ],
+    "origin": "Latin mel, meaning honey, and fluere, meaning to flow",
+    "quiz_options": [
+      "Harsh and unpleasant to hear.",
+      "Sticky like honey.",
+      "Very loud and sudden."
+    ]
+  },
+  {
+    "id": "w233",
+    "word": "mendacious",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "men-DAY-shus",
+    "meaning": "Not telling the truth; lying.",
+    "example": "The mendacious witness was caught lying under oath.",
+    "synonym": [
+      "lying",
+      "dishonest"
+    ],
+    "antonym": [
+      "truthful",
+      "honest"
+    ],
+    "origin": "Latin mendax, meaning lying",
+    "quiz_options": [
+      "Always speaking the plain truth.",
+      "Good at fixing broken things.",
+      "Willing to beg for help."
+    ]
+  },
+  {
+    "id": "w234",
+    "word": "obsequious",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "ub-SEE-kwee-us",
+    "meaning": "Too eager to please or obey someone important.",
+    "example": "The obsequious assistant laughed at every joke the boss made.",
+    "synonym": [
+      "servile",
+      "fawning"
+    ],
+    "antonym": [
+      "assertive",
+      "independent"
+    ],
+    "origin": "Latin obsequiosus, meaning compliant",
+    "quiz_options": [
+      "Proud and unwilling to obey anyone.",
+      "Hard to notice or see.",
+      "Related to a doctor's work."
+    ]
+  },
+  {
+    "id": "w235",
+    "word": "perspicacious",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "pur-spih-KAY-shus",
+    "meaning": "Quick to notice and understand things clearly.",
+    "example": "The perspicacious detective saw the clue that everyone else missed.",
+    "synonym": [
+      "perceptive",
+      "shrewd"
+    ],
+    "antonym": [
+      "slow",
+      "oblivious"
+    ],
+    "origin": "Latin perspicax, meaning sharp-sighted",
+    "quiz_options": [
+      "Slow to notice important things.",
+      "Covered in sweat after exercise.",
+      "Persuasive in a loud way."
+    ]
+  },
+  {
+    "id": "w236",
+    "word": "placate",
+    "difficulty": 9,
+    "part_of_speech": "verb",
+    "pronunciation": "PLAY-kayt",
+    "meaning": "To calm someone who is angry by giving them something.",
+    "example": "The shopkeeper offered a refund to placate the angry customer.",
+    "synonym": [
+      "pacify",
+      "soothe"
+    ],
+    "antonym": [
+      "provoke",
+      "anger"
+    ],
+    "origin": "Latin placare, meaning to calm",
+    "quiz_options": [
+      "To make someone more angry.",
+      "To put something in its proper place.",
+      "To argue loudly with a stranger."
+    ]
+  },
+  {
+    "id": "w237",
+    "word": "quixotic",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "kwik-SOT-ik",
+    "meaning": "Very idealistic and not practical about real life.",
+    "example": "His quixotic plan to end all traffic jams in a month was unrealistic.",
+    "synonym": [
+      "idealistic",
+      "impractical"
+    ],
+    "antonym": [
+      "practical",
+      "realistic"
+    ],
+    "origin": "From Don Quixote, the hero of a novel by Cervantes",
+    "quiz_options": [
+      "Practical and focused on money.",
+      "Quick and efficient in work.",
+      "Related to a quiz or test."
+    ]
+  },
+  {
+    "id": "w238",
+    "word": "recalcitrant",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "rih-KAL-sih-trunt",
+    "meaning": "Stubbornly refusing to obey rules or follow orders.",
+    "example": "The recalcitrant student ignored every warning from the teacher.",
+    "synonym": [
+      "stubborn",
+      "defiant"
+    ],
+    "antonym": [
+      "obedient",
+      "cooperative"
+    ],
+    "origin": "Latin recalcitrare, meaning to kick back",
+    "quiz_options": [
+      "Willing to follow every rule.",
+      "Good at counting numbers.",
+      "Easily frightened by noise."
+    ]
+  },
+  {
+    "id": "w239",
+    "word": "sanguine",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "SANG-gwin",
+    "meaning": "Cheerful and hopeful, especially in a difficult situation.",
+    "example": "She stayed sanguine about the results despite the long wait.",
+    "synonym": [
+      "optimistic",
+      "hopeful"
+    ],
+    "antonym": [
+      "pessimistic",
+      "gloomy"
+    ],
+    "origin": "Latin sanguineus, from sanguis, meaning blood",
+    "quiz_options": [
+      "Gloomy and expecting the worst.",
+      "Cruel and fond of violence.",
+      "Weak and easily tired."
+    ]
+  },
+  {
+    "id": "w240",
+    "word": "taciturn",
+    "difficulty": 9,
+    "part_of_speech": "adjective",
+    "pronunciation": "TAS-ih-turn",
+    "meaning": "Saying very little and keeping quiet by habit.",
+    "example": "The taciturn farmer answered every question with one or two words.",
+    "synonym": [
+      "quiet",
+      "reserved"
+    ],
+    "antonym": [
+      "talkative",
+      "chatty"
+    ],
+    "origin": "Latin taciturnus, from tacere, meaning to be silent",
+    "quiz_options": [
+      "Very talkative and friendly.",
+      "Related to a sense of taste.",
+      "Rude and badly behaved."
+    ]
+  },
+  {
+    "id": "w241",
+    "word": "answer",
+    "difficulty": 1,
+    "part_of_speech": "verb",
+    "pronunciation": "AN-sur",
+    "meaning": "To say or write something back when someone asks a question.",
+    "example": "Please answer the question in a full sentence.",
+    "synonym": [
+      "reply",
+      "respond"
+    ],
+    "antonym": [
+      "ask"
+    ],
+    "origin": "Old English andswaru, meaning a reply",
+    "quiz_options": [
+      "To ask a question in class.",
+      "To forget what someone said.",
+      "To write something on the board."
+    ]
+  },
+  {
+    "id": "w242",
+    "word": "begin",
+    "difficulty": 1,
+    "part_of_speech": "verb",
+    "pronunciation": "bih-GIN",
+    "meaning": "To start doing something.",
+    "example": "The class will begin at ten o'clock.",
+    "synonym": [
+      "start",
+      "commence"
+    ],
+    "antonym": [
+      "end",
+      "finish"
+    ],
+    "origin": "Old English beginnan, meaning to start",
+    "quiz_options": [
+      "To finish something completely.",
+      "To stop for a short rest.",
+      "To repeat something again."
+    ]
+  },
+  {
+    "id": "w243",
+    "word": "cheap",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "CHEEP",
+    "meaning": "Not costing much money.",
+    "example": "These notebooks are cheap, so I bought five.",
+    "synonym": [
+      "inexpensive",
+      "low-priced"
+    ],
+    "antonym": [
+      "expensive",
+      "costly"
+    ],
+    "origin": "Old English ceap, meaning trade or a bargain",
+    "quiz_options": [
+      "Costing a lot of money.",
+      "Made from strong material.",
+      "Very old and broken."
+    ]
+  },
+  {
+    "id": "w244",
+    "word": "choose",
+    "difficulty": 1,
+    "part_of_speech": "verb",
+    "pronunciation": "CHOOZ",
+    "meaning": "To pick one thing from two or more options.",
+    "example": "You can choose tea or coffee.",
+    "synonym": [
+      "pick",
+      "select"
+    ],
+    "antonym": [
+      "reject"
+    ],
+    "origin": "Old English ceosan, meaning to choose",
+    "quiz_options": [
+      "To refuse every option.",
+      "To lose something important.",
+      "To mix two things together."
+    ]
+  },
+  {
+    "id": "w245",
+    "word": "clever",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "KLEV-ur",
+    "meaning": "Quick at learning and understanding things.",
+    "example": "She is a clever girl who solves puzzles easily.",
+    "synonym": [
+      "smart",
+      "intelligent"
+    ],
+    "antonym": [
+      "foolish",
+      "slow"
+    ],
+    "origin": "Middle English word of uncertain origin",
+    "quiz_options": [
+      "Slow at understanding things.",
+      "Very kind to other people.",
+      "Always tired and sleepy."
+    ]
+  },
+  {
+    "id": "w246",
+    "word": "daily",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "DAY-lee",
+    "meaning": "Happening every day.",
+    "example": "A daily walk keeps you healthy.",
+    "synonym": [
+      "everyday",
+      "regular"
+    ],
+    "antonym": [
+      "rare"
+    ],
+    "origin": "From day, plus the ending -ly",
+    "quiz_options": [
+      "Happening once a year.",
+      "Happening only at night.",
+      "Happening very rarely."
+    ]
+  },
+  {
+    "id": "w247",
+    "word": "early",
+    "difficulty": 1,
+    "part_of_speech": "adverb",
+    "pronunciation": "UR-lee",
+    "meaning": "Before the usual or expected time.",
+    "example": "We reached the bus park early and got good seats.",
+    "synonym": [
+      "ahead of time",
+      "soon"
+    ],
+    "antonym": [
+      "late"
+    ],
+    "origin": "Old English ærlice, from ær, meaning before",
+    "quiz_options": [
+      "After the expected time.",
+      "At exactly the same time.",
+      "In a very slow way."
+    ]
+  },
+  {
+    "id": "w248",
+    "word": "empty",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "EMP-tee",
+    "meaning": "Having nothing inside.",
+    "example": "The glass is empty, so please fill it with water.",
+    "synonym": [
+      "vacant",
+      "bare"
+    ],
+    "antonym": [
+      "full",
+      "filled"
+    ],
+    "origin": "Old English æmtig, meaning free or vacant",
+    "quiz_options": [
+      "Completely full of things.",
+      "Broken into small pieces.",
+      "Very heavy to carry."
+    ]
+  },
+  {
+    "id": "w249",
+    "word": "fresh",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "FRESH",
+    "meaning": "Newly made or picked, and not old or spoiled.",
+    "example": "We bought fresh vegetables from the market.",
+    "synonym": [
+      "new",
+      "crisp"
+    ],
+    "antonym": [
+      "stale",
+      "rotten"
+    ],
+    "origin": "Old English fersc, meaning not salty",
+    "quiz_options": [
+      "Old and no longer good to eat.",
+      "Very hot to touch.",
+      "Cooked for a long time."
+    ]
+  },
+  {
+    "id": "w250",
+    "word": "gentle",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "JEN-tul",
+    "meaning": "Soft and kind, not rough or strong.",
+    "example": "Be gentle with the baby.",
+    "synonym": [
+      "soft",
+      "mild"
+    ],
+    "antonym": [
+      "rough",
+      "harsh"
+    ],
+    "origin": "Latin gentilis, meaning of noble birth",
+    "quiz_options": [
+      "Rough and likely to hurt.",
+      "Very loud and angry.",
+      "Fast and always in a hurry."
+    ]
+  },
+  {
+    "id": "w251",
+    "word": "hungry",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "HUNG-gree",
+    "meaning": "Wanting or needing food.",
+    "example": "I was hungry after the long walk, so I ate two plates of rice.",
+    "synonym": [
+      "starving",
+      "famished"
+    ],
+    "antonym": [
+      "full"
+    ],
+    "origin": "From hunger, from Old English hungor",
+    "quiz_options": [
+      "Feeling full after a big meal.",
+      "Wanting to drink water.",
+      "Feeling sleepy and tired."
+    ]
+  },
+  {
+    "id": "w252",
+    "word": "kind",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "KYND",
+    "meaning": "Friendly, helpful and caring toward others.",
+    "example": "A kind stranger showed us the way to the temple.",
+    "synonym": [
+      "caring",
+      "friendly"
+    ],
+    "antonym": [
+      "cruel",
+      "unkind"
+    ],
+    "origin": "Old English gecynde, meaning natural",
+    "quiz_options": [
+      "Unfriendly and often angry.",
+      "Very rich and famous.",
+      "Quiet and a little shy."
+    ]
+  },
+  {
+    "id": "w253",
+    "word": "lazy",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "LAY-zee",
+    "meaning": "Not wanting to work or use energy.",
+    "example": "He felt lazy on Sunday and stayed in bed until noon.",
+    "synonym": [
+      "idle",
+      "sluggish"
+    ],
+    "antonym": [
+      "hardworking",
+      "active"
+    ],
+    "origin": "Origin uncertain; first used in the 1500s",
+    "quiz_options": [
+      "Always working very hard.",
+      "Very good at sports.",
+      "Afraid of small animals."
+    ]
+  },
+  {
+    "id": "w254",
+    "word": "market",
+    "difficulty": 1,
+    "part_of_speech": "noun",
+    "pronunciation": "MAR-kit",
+    "meaning": "A place where people buy and sell things.",
+    "example": "We buy fruit from the market every Saturday.",
+    "synonym": [
+      "bazaar",
+      "marketplace"
+    ],
+    "antonym": [],
+    "origin": "Latin mercatus, meaning trade",
+    "quiz_options": [
+      "A place where people study.",
+      "A place where people sleep.",
+      "A place where trains stop."
+    ]
+  },
+  {
+    "id": "w255",
+    "word": "narrow",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "NAIR-oh",
+    "meaning": "Small in width, not wide.",
+    "example": "The old lane is too narrow for a car.",
+    "synonym": [
+      "thin",
+      "tight"
+    ],
+    "antonym": [
+      "wide",
+      "broad"
+    ],
+    "origin": "Old English nearu, meaning narrow",
+    "quiz_options": [
+      "Very wide and open.",
+      "Very tall and strong.",
+      "Very old and dirty."
+    ]
+  },
+  {
+    "id": "w256",
+    "word": "notice",
+    "difficulty": 1,
+    "part_of_speech": "verb",
+    "pronunciation": "NOH-tis",
+    "meaning": "To see or become aware of something.",
+    "example": "Did you notice the new poster on the wall?",
+    "synonym": [
+      "spot",
+      "see"
+    ],
+    "antonym": [
+      "ignore",
+      "miss"
+    ],
+    "origin": "Latin notitia, meaning knowledge",
+    "quiz_options": [
+      "To ignore something on purpose.",
+      "To throw something away.",
+      "To write something in a book."
+    ]
+  },
+  {
+    "id": "w257",
+    "word": "pleasant",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "PLEZ-unt",
+    "meaning": "Nice and enjoyable.",
+    "example": "We had a pleasant evening in the garden.",
+    "synonym": [
+      "nice",
+      "enjoyable"
+    ],
+    "antonym": [
+      "unpleasant",
+      "horrible"
+    ],
+    "origin": "Old French plaisant, meaning pleasing",
+    "quiz_options": [
+      "Unpleasant and annoying.",
+      "Very expensive and fancy.",
+      "Dangerous and risky."
+    ]
+  },
+  {
+    "id": "w258",
+    "word": "quiet",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "KWY-it",
+    "meaning": "Making little or no noise.",
+    "example": "Please be quiet in the library.",
+    "synonym": [
+      "silent",
+      "calm"
+    ],
+    "antonym": [
+      "noisy",
+      "loud"
+    ],
+    "origin": "Latin quietus, meaning calm or at rest",
+    "quiz_options": [
+      "Very loud and noisy.",
+      "Very bright and shiny.",
+      "Very busy and crowded."
+    ]
+  },
+  {
+    "id": "w259",
+    "word": "repeat",
+    "difficulty": 1,
+    "part_of_speech": "verb",
+    "pronunciation": "rih-PEET",
+    "meaning": "To say or do something again.",
+    "example": "Can you repeat the question, please?",
+    "synonym": [
+      "redo",
+      "say again"
+    ],
+    "antonym": [],
+    "origin": "Latin repetere, meaning to seek again",
+    "quiz_options": [
+      "To say something only once.",
+      "To stop doing something.",
+      "To forget something quickly."
+    ]
+  },
+  {
+    "id": "w260",
+    "word": "simple",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "SIM-pul",
+    "meaning": "Easy to understand or do.",
+    "example": "The instructions were simple, so everyone finished quickly.",
+    "synonym": [
+      "easy",
+      "plain"
+    ],
+    "antonym": [
+      "difficult",
+      "complex"
+    ],
+    "origin": "Latin simplex, meaning plain or single",
+    "quiz_options": [
+      "Very hard to understand.",
+      "Very expensive to buy.",
+      "Full of strange details."
+    ]
+  },
+  {
+    "id": "w261",
+    "word": "smile",
+    "difficulty": 1,
+    "part_of_speech": "noun",
+    "pronunciation": "SMYL",
+    "meaning": "A happy look on the face, with the corners of the mouth turned up.",
+    "example": "She greeted us with a warm smile.",
+    "synonym": [
+      "grin",
+      "beam"
+    ],
+    "antonym": [
+      "frown"
+    ],
+    "origin": "Middle English smilen, of uncertain earlier origin",
+    "quiz_options": [
+      "An angry look on the face.",
+      "A loud laugh in public.",
+      "A sad cry at night."
+    ]
+  },
+  {
+    "id": "w262",
+    "word": "strange",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "STRAYNJ",
+    "meaning": "Unusual or unexpected, and a little hard to understand.",
+    "example": "It was strange to see the street so empty.",
+    "synonym": [
+      "odd",
+      "unusual"
+    ],
+    "antonym": [
+      "normal",
+      "familiar"
+    ],
+    "origin": "Latin extraneus, meaning foreign",
+    "quiz_options": [
+      "Normal and expected.",
+      "Beautiful and colorful.",
+      "Cheap and easy to find."
+    ]
+  },
+  {
+    "id": "w263",
+    "word": "tidy",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "TY-dee",
+    "meaning": "Neat, clean and well arranged.",
+    "example": "Her desk is always tidy, with every book in its place.",
+    "synonym": [
+      "neat",
+      "orderly"
+    ],
+    "antonym": [
+      "messy",
+      "untidy"
+    ],
+    "origin": "From Middle English tide, meaning time or season",
+    "quiz_options": [
+      "Messy and full of clutter.",
+      "Very old and dusty.",
+      "Wet from the rain."
+    ]
+  },
+  {
+    "id": "w264",
+    "word": "travel",
+    "difficulty": 1,
+    "part_of_speech": "verb",
+    "pronunciation": "TRAV-ul",
+    "meaning": "To go from one place to another, usually a long way.",
+    "example": "I want to travel to Pokhara during the holidays.",
+    "synonym": [
+      "journey",
+      "tour"
+    ],
+    "antonym": [
+      "stay"
+    ],
+    "origin": "Old French travail, meaning hard work",
+    "quiz_options": [
+      "To stay at home all day.",
+      "To build a house for a family.",
+      "To search for lost keys."
+    ]
+  },
+  {
+    "id": "w265",
+    "word": "useful",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "YOOS-ful",
+    "meaning": "Helpful for doing or getting something.",
+    "example": "A dictionary is a useful tool for learning English.",
+    "synonym": [
+      "helpful",
+      "handy"
+    ],
+    "antonym": [
+      "useless",
+      "pointless"
+    ],
+    "origin": "From use, plus the ending -ful",
+    "quiz_options": [
+      "Not helpful in any way.",
+      "Very old and rare.",
+      "Difficult to carry."
+    ]
+  },
+  {
+    "id": "w266",
+    "word": "weak",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "WEEK",
+    "meaning": "Not strong in body, strength or power.",
+    "example": "He felt weak after being sick for a week.",
+    "synonym": [
+      "frail",
+      "feeble"
+    ],
+    "antonym": [
+      "strong",
+      "powerful"
+    ],
+    "origin": "Old Norse veikr, meaning weak",
+    "quiz_options": [
+      "Very strong and powerful.",
+      "Very clever and quick.",
+      "Very rich and generous."
+    ]
+  },
+  {
+    "id": "w267",
+    "word": "wonder",
+    "difficulty": 1,
+    "part_of_speech": "verb",
+    "pronunciation": "WUN-dur",
+    "meaning": "To want to know something and think about it.",
+    "example": "I wonder what the weather will be like tomorrow.",
+    "synonym": [
+      "ask oneself",
+      "ponder"
+    ],
+    "antonym": [],
+    "origin": "Old English wundor, meaning a marvel",
+    "quiz_options": [
+      "To know the answer for sure.",
+      "To ignore a question completely.",
+      "To walk around without a plan."
+    ]
+  },
+  {
+    "id": "w268",
+    "word": "worry",
+    "difficulty": 1,
+    "part_of_speech": "verb",
+    "pronunciation": "WUR-ee",
+    "meaning": "To feel anxious about problems that might happen.",
+    "example": "Don't worry; you have prepared well for the test.",
+    "synonym": [
+      "fret",
+      "stress"
+    ],
+    "antonym": [
+      "relax"
+    ],
+    "origin": "Old English wyrgan, meaning to strangle",
+    "quiz_options": [
+      "To feel calm and relaxed.",
+      "To feel proud of something.",
+      "To feel very sleepy."
+    ]
+  },
+  {
+    "id": "w269",
+    "word": "busy",
+    "difficulty": 1,
+    "part_of_speech": "adjective",
+    "pronunciation": "BIZ-ee",
+    "meaning": "Having a lot to do, or full of activity.",
+    "example": "The shop is busy on Saturday mornings.",
+    "synonym": [
+      "occupied",
+      "active"
+    ],
+    "antonym": [
+      "free",
+      "idle"
+    ],
+    "origin": "Old English bisig, meaning occupied",
+    "quiz_options": [
+      "Having nothing to do.",
+      "Very quiet and empty.",
+      "Slow and sleepy."
+    ]
+  },
+  {
+    "id": "w270",
+    "word": "carefully",
+    "difficulty": 1,
+    "part_of_speech": "adverb",
+    "pronunciation": "KAIR-ful-ee",
+    "meaning": "In a way that avoids mistakes or danger.",
+    "example": "Read the question carefully before you answer.",
+    "synonym": [
+      "cautiously",
+      "attentively"
+    ],
+    "antonym": [
+      "carelessly"
+    ],
+    "origin": "From careful, from Old English caru, meaning concern",
+    "quiz_options": [
+      "In a quick and careless way.",
+      "In a loud and angry way.",
+      "In a very sleepy way."
+    ]
+  },
+  {
+    "id": "w271",
+    "word": "abnegation",
+    "difficulty": 10,
+    "part_of_speech": "noun",
+    "pronunciation": "ab-nuh-GAY-shun",
+    "meaning": "The act of giving up or refusing something, such as a pleasure.",
+    "example": "The monk's abnegation of all comfort impressed the villagers.",
+    "synonym": [
+      "self-denial",
+      "renunciation"
+    ],
+    "antonym": [
+      "indulgence"
+    ],
+    "origin": "Latin abnegare, meaning to refuse",
+    "quiz_options": [
+      "Eager acceptance of every pleasure.",
+      "A formal complaint to a court.",
+      "A sudden feeling of great anger."
+    ]
+  },
+  {
+    "id": "w272",
+    "word": "apotheosis",
+    "difficulty": 10,
+    "part_of_speech": "noun",
+    "pronunciation": "uh-poth-ee-OH-sis",
+    "meaning": "The highest or best example of something.",
+    "example": "The final was the apotheosis of her long football career.",
+    "synonym": [
+      "pinnacle",
+      "culmination"
+    ],
+    "antonym": [
+      "nadir"
+    ],
+    "origin": "Greek apotheosis, meaning making into a god",
+    "quiz_options": [
+      "The lowest point of a career.",
+      "A sudden loss of memory.",
+      "A first small step in learning."
+    ]
+  },
+  {
+    "id": "w273",
+    "word": "iconoclast",
+    "difficulty": 10,
+    "part_of_speech": "noun",
+    "pronunciation": "eye-KON-uh-klast",
+    "meaning": "A person who attacks beliefs or traditions that most people accept.",
+    "example": "The young iconoclast questioned every rule his school had followed for decades.",
+    "synonym": [
+      "rebel",
+      "dissenter"
+    ],
+    "antonym": [
+      "conformist",
+      "traditionalist"
+    ],
+    "origin": "Greek eikonoklastes, meaning image breaker",
+    "quiz_options": [
+      "A person who collects religious paintings.",
+      "A person who follows every tradition.",
+      "A person who designs computer symbols."
+    ]
+  },
+  {
+    "id": "w274",
+    "word": "inchoate",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "in-KOH-it",
+    "meaning": "Just begun and not yet fully formed.",
+    "example": "His idea for a novel was still inchoate, with no plot yet.",
+    "synonym": [
+      "undeveloped",
+      "rudimentary"
+    ],
+    "antonym": [
+      "developed",
+      "complete"
+    ],
+    "origin": "Latin inchoare, meaning to begin",
+    "quiz_options": [
+      "Fully finished and polished.",
+      "Related to a choir or singing.",
+      "Confusing and full of mistakes."
+    ]
+  },
+  {
+    "id": "w275",
+    "word": "ineluctable",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "in-ih-LUK-tuh-bul",
+    "meaning": "Impossible to avoid or escape.",
+    "example": "The ineluctable arrival of exam day made everyone nervous.",
+    "synonym": [
+      "unavoidable",
+      "inescapable"
+    ],
+    "antonym": [
+      "avoidable"
+    ],
+    "origin": "Latin ineluctabilis, meaning not to be struggled out of",
+    "quiz_options": [
+      "Easy to avoid with a little effort.",
+      "Impossible to read clearly.",
+      "Likely to be chosen by lot."
+    ]
+  },
+  {
+    "id": "w276",
+    "word": "lugubrious",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "loo-GOO-bree-us",
+    "meaning": "Looking or sounding very sad and gloomy, often in an exaggerated way.",
+    "example": "He wore a lugubrious expression all through the cheerful party.",
+    "synonym": [
+      "mournful",
+      "gloomy"
+    ],
+    "antonym": [
+      "cheerful",
+      "joyful"
+    ],
+    "origin": "Latin lugubris, meaning mournful",
+    "quiz_options": [
+      "Cheerful and full of laughter.",
+      "Smooth and slippery like oil.",
+      "Slow and heavy to carry."
+    ]
+  },
+  {
+    "id": "w277",
+    "word": "obstreperous",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "ub-STREP-ur-us",
+    "meaning": "Noisy and difficult to control, often in a rude way.",
+    "example": "The obstreperous crowd shouted over the speaker.",
+    "synonym": [
+      "unruly",
+      "rowdy"
+    ],
+    "antonym": [
+      "calm",
+      "docile"
+    ],
+    "origin": "Latin obstrepere, meaning to make a noise against",
+    "quiz_options": [
+      "Calm and easy to control.",
+      "Standing in the way of traffic.",
+      "Related to the study of babies."
+    ]
+  },
+  {
+    "id": "w278",
+    "word": "parsimonious",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "par-suh-MOH-nee-us",
+    "meaning": "Extremely unwilling to spend money; very stingy.",
+    "example": "The parsimonious landlord refused to fix even a broken window.",
+    "synonym": [
+      "stingy",
+      "miserly"
+    ],
+    "antonym": [
+      "generous",
+      "lavish"
+    ],
+    "origin": "Latin parsimonia, meaning thrift",
+    "quiz_options": [
+      "Very generous with money.",
+      "Related to a type of herb.",
+      "Fond of long and fancy speeches."
+    ]
+  },
+  {
+    "id": "w279",
+    "word": "pellucid",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "puh-LOO-sid",
+    "meaning": "Very clear, either easy to see through or easy to understand.",
+    "example": "The pellucid water of the mountain lake showed every stone below.",
+    "synonym": [
+      "clear",
+      "transparent"
+    ],
+    "antonym": [
+      "murky",
+      "obscure"
+    ],
+    "origin": "Latin pellucidus, meaning transparent",
+    "quiz_options": [
+      "Dark, muddy and unclear.",
+      "Very cold and covered in ice.",
+      "Related to the study of rocks."
+    ]
+  },
+  {
+    "id": "w280",
+    "word": "penurious",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "pih-NYOOR-ee-us",
+    "meaning": "Extremely poor, or extremely unwilling to spend money.",
+    "example": "The penurious old man lived on a few coins a day.",
+    "synonym": [
+      "destitute",
+      "stingy"
+    ],
+    "antonym": [
+      "wealthy",
+      "generous"
+    ],
+    "origin": "Latin penuria, meaning want or scarcity",
+    "quiz_options": [
+      "Very rich and fond of luxury.",
+      "Proud and unwilling to apologize.",
+      "Famous for writing with a pen."
+    ]
+  },
+  {
+    "id": "w281",
+    "word": "perfidious",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "pur-FID-ee-us",
+    "meaning": "Deliberately betraying trust; disloyal.",
+    "example": "The perfidious friend told the secret to everyone.",
+    "synonym": [
+      "treacherous",
+      "disloyal"
+    ],
+    "antonym": [
+      "loyal",
+      "faithful"
+    ],
+    "origin": "Latin perfidia, meaning faithlessness",
+    "quiz_options": [
+      "Always loyal and trustworthy.",
+      "Very fond of making jokes.",
+      "Careful about keeping accounts."
+    ]
+  },
+  {
+    "id": "w282",
+    "word": "probity",
+    "difficulty": 10,
+    "part_of_speech": "noun",
+    "pronunciation": "PROH-bih-tee",
+    "meaning": "Complete honesty and strong moral principles.",
+    "example": "The minister was admired for his probity throughout his long career.",
+    "synonym": [
+      "integrity",
+      "honor"
+    ],
+    "antonym": [
+      "dishonesty"
+    ],
+    "origin": "Latin probitas, meaning honesty",
+    "quiz_options": [
+      "Skill in testing new machines.",
+      "A strong wish for fame.",
+      "A habit of asking too many questions."
+    ]
+  },
+  {
+    "id": "w283",
+    "word": "propitiate",
+    "difficulty": 10,
+    "part_of_speech": "verb",
+    "pronunciation": "proh-PISH-ee-ayt",
+    "meaning": "To calm an angry person or god by doing something to please them.",
+    "example": "Villagers offered flowers to propitiate the angry river goddess.",
+    "synonym": [
+      "appease",
+      "pacify"
+    ],
+    "antonym": [
+      "provoke",
+      "anger"
+    ],
+    "origin": "Latin propitiare, meaning to appease",
+    "quiz_options": [
+      "To make someone more angry.",
+      "To suggest a new idea.",
+      "To protect something from harm."
+    ]
+  },
+  {
+    "id": "w284",
+    "word": "pulchritude",
+    "difficulty": 10,
+    "part_of_speech": "noun",
+    "pronunciation": "PUL-krih-tood",
+    "meaning": "Physical beauty.",
+    "example": "The poet praised the pulchritude of the valley at sunrise.",
+    "synonym": [
+      "beauty",
+      "loveliness"
+    ],
+    "antonym": [
+      "ugliness"
+    ],
+    "origin": "Latin pulchritudo, meaning beauty",
+    "quiz_options": [
+      "Great ugliness and disorder.",
+      "A feeling of strong pride.",
+      "A heavy and dull sound."
+    ]
+  },
+  {
+    "id": "w285",
+    "word": "pusillanimous",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "pyoo-suh-LAN-ih-mus",
+    "meaning": "Lacking courage and easily frightened.",
+    "example": "The pusillanimous guard ran away at the first sign of trouble.",
+    "synonym": [
+      "cowardly",
+      "timid"
+    ],
+    "antonym": [
+      "brave",
+      "courageous"
+    ],
+    "origin": "Latin pusillus, meaning very small, and animus, meaning mind",
+    "quiz_options": [
+      "Brave and ready to face danger.",
+      "Very generous and kind.",
+      "Related to cats and small animals."
+    ]
+  },
+  {
+    "id": "w286",
+    "word": "quotidian",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "kwoh-TID-ee-un",
+    "meaning": "Happening every day; ordinary and everyday.",
+    "example": "She wrote poems about the quotidian life of a village woman.",
+    "synonym": [
+      "daily",
+      "ordinary"
+    ],
+    "antonym": [
+      "unusual",
+      "extraordinary"
+    ],
+    "origin": "Latin quotidianus, meaning daily",
+    "quiz_options": [
+      "Rare and very unusual.",
+      "Happening once in a lifetime.",
+      "Related to numbers and counting."
+    ]
+  },
+  {
+    "id": "w287",
+    "word": "rapacious",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "ruh-PAY-shus",
+    "meaning": "Extremely greedy and eager to take money or things.",
+    "example": "The rapacious landlord kept raising the rent every month.",
+    "synonym": [
+      "greedy",
+      "predatory"
+    ],
+    "antonym": [
+      "generous"
+    ],
+    "origin": "Latin rapax, meaning grasping",
+    "quiz_options": [
+      "Generous and willing to share.",
+      "Moving very fast and quietly.",
+      "Related to music with a strong beat."
+    ]
+  },
+  {
+    "id": "w288",
+    "word": "recondite",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "REK-un-dyte",
+    "meaning": "Known by few people and hard to understand.",
+    "example": "The scholar wrote a recondite paper on a little-known ancient script.",
+    "synonym": [
+      "obscure",
+      "arcane"
+    ],
+    "antonym": [
+      "familiar",
+      "well-known"
+    ],
+    "origin": "Latin reconditus, meaning hidden away",
+    "quiz_options": [
+      "Known and loved by everyone.",
+      "Rebuilt after a fire.",
+      "Repaired and made like new."
+    ]
+  },
+  {
+    "id": "w289",
+    "word": "sagacious",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "suh-GAY-shus",
+    "meaning": "Having good judgment and wisdom gained from experience.",
+    "example": "The sagacious old teacher always gave the best advice.",
+    "synonym": [
+      "wise",
+      "shrewd"
+    ],
+    "antonym": [
+      "foolish",
+      "unwise"
+    ],
+    "origin": "Latin sagax, meaning keen or wise",
+    "quiz_options": [
+      "Foolish and lacking good judgment.",
+      "Very slow in movement.",
+      "Fond of telling old stories."
+    ]
+  },
+  {
+    "id": "w290",
+    "word": "salubrious",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "suh-LOO-bree-us",
+    "meaning": "Good for health; healthy and pleasant.",
+    "example": "They moved to a salubrious mountain town with clean air.",
+    "synonym": [
+      "healthy",
+      "wholesome"
+    ],
+    "antonym": [
+      "unhealthy",
+      "harmful"
+    ],
+    "origin": "Latin salubris, meaning healthy",
+    "quiz_options": [
+      "Harmful and bad for health.",
+      "Salty and sharp in taste.",
+      "Very noisy and crowded."
+    ]
+  },
+  {
+    "id": "w291",
+    "word": "sanctimonious",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "sank-tih-MOH-nee-us",
+    "meaning": "Pretending to be morally better than other people.",
+    "example": "His sanctimonious lectures about honesty annoyed his friends.",
+    "synonym": [
+      "self-righteous",
+      "preachy"
+    ],
+    "antonym": [
+      "humble"
+    ],
+    "origin": "Latin sanctimonia, meaning holiness",
+    "quiz_options": [
+      "Truly humble and modest.",
+      "Related to a holy building.",
+      "Cheerful and fond of jokes."
+    ]
+  },
+  {
+    "id": "w292",
+    "word": "sententious",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "sen-TEN-shus",
+    "meaning": "Fond of giving moral advice in a boring, serious way.",
+    "example": "His sententious speech about hard work made the students yawn.",
+    "synonym": [
+      "preachy",
+      "moralizing"
+    ],
+    "antonym": [
+      "playful"
+    ],
+    "origin": "Latin sententiosus, from sententia, meaning opinion",
+    "quiz_options": [
+      "Short, funny and light-hearted.",
+      "Related to a prison sentence.",
+      "Full of strong emotions and tears."
+    ]
+  },
+  {
+    "id": "w293",
+    "word": "sesquipedalian",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "ses-kwih-puh-DAYL-yun",
+    "meaning": "Using very long words, or being a very long word.",
+    "example": "His sesquipedalian style made even simple ideas hard to follow.",
+    "synonym": [
+      "long-winded",
+      "wordy"
+    ],
+    "antonym": [
+      "concise",
+      "brief"
+    ],
+    "origin": "Latin sesquipedalis, meaning a foot and a half long",
+    "quiz_options": [
+      "Using very short and simple words.",
+      "Walking on two feet.",
+      "Related to a type of sport."
+    ]
+  },
+  {
+    "id": "w294",
+    "word": "specious",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "SPEE-shus",
+    "meaning": "Seeming true or good at first, but actually wrong.",
+    "example": "The advertisement made a specious claim about instant weight loss.",
+    "synonym": [
+      "misleading",
+      "deceptive"
+    ],
+    "antonym": [
+      "genuine",
+      "sound"
+    ],
+    "origin": "Latin speciosus, meaning good-looking",
+    "quiz_options": [
+      "Proven true by careful tests.",
+      "Special and made for one person.",
+      "Related to a particular type of animal."
+    ]
+  },
+  {
+    "id": "w295",
+    "word": "supercilious",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "soo-pur-SIL-ee-us",
+    "meaning": "Acting as if you are better than other people.",
+    "example": "The supercilious waiter looked down on customers in simple clothes.",
+    "synonym": [
+      "arrogant",
+      "haughty"
+    ],
+    "antonym": [
+      "humble",
+      "modest"
+    ],
+    "origin": "Latin supercilium, meaning eyebrow",
+    "quiz_options": [
+      "Humble and polite to everyone.",
+      "Better than all the others in a contest.",
+      "Related to a very high place."
+    ]
+  },
+  {
+    "id": "w296",
+    "word": "sycophant",
+    "difficulty": 10,
+    "part_of_speech": "noun",
+    "pronunciation": "SIK-uh-fant",
+    "meaning": "A person who flatters powerful people to gain an advantage.",
+    "example": "The manager was surrounded by sycophants who agreed with every idea.",
+    "synonym": [
+      "flatterer",
+      "toady"
+    ],
+    "antonym": [
+      "critic"
+    ],
+    "origin": "Greek sykophantes, meaning informer or slanderer",
+    "quiz_options": [
+      "A person who honestly criticizes the boss.",
+      "A person who plays a musical instrument.",
+      "A person who studies plants."
+    ]
+  },
+  {
+    "id": "w297",
+    "word": "tendentious",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "ten-DEN-shus",
+    "meaning": "Strongly supporting one side in an unfair, biased way.",
+    "example": "The tendentious report ignored every fact that opposed the author's view.",
+    "synonym": [
+      "biased",
+      "partisan"
+    ],
+    "antonym": [
+      "neutral",
+      "impartial"
+    ],
+    "origin": "From Latin tendere, meaning to stretch or aim",
+    "quiz_options": [
+      "Fair and balanced to all sides.",
+      "Soft, gentle and easily hurt.",
+      "Related to the number ten."
+    ]
+  },
+  {
+    "id": "w298",
+    "word": "truculent",
+    "difficulty": 10,
+    "part_of_speech": "adjective",
+    "pronunciation": "TRUK-yuh-lunt",
+    "meaning": "Eager to argue or fight; aggressive and rude.",
+    "example": "The truculent customer shouted at the staff over a small mistake.",
+    "synonym": [
+      "aggressive",
+      "hostile"
+    ],
+    "antonym": [
+      "peaceful",
+      "gentle"
+    ],
+    "origin": "Latin truculentus, from trux, meaning fierce",
+    "quiz_options": [
+      "Calm, peaceful and gentle.",
+      "Related to trucks and driving.",
+      "Easily tricked by others."
+    ]
+  },
+  {
+    "id": "w299",
+    "word": "vicissitude",
+    "difficulty": 10,
+    "part_of_speech": "noun",
+    "pronunciation": "vih-SIS-ih-tood",
+    "meaning": "A change in life or luck, often an unwelcome one.",
+    "example": "Through all the vicissitudes of life, she kept her calm.",
+    "synonym": [
+      "change",
+      "variation"
+    ],
+    "antonym": [
+      "stability"
+    ],
+    "origin": "Latin vicissitudo, meaning change",
+    "quiz_options": [
+      "A long period of peace.",
+      "A feeling of strong dislike.",
+      "A kind of vitamin found in food."
+    ]
+  },
+  {
+    "id": "w300",
+    "word": "vituperate",
+    "difficulty": 10,
+    "part_of_speech": "verb",
+    "pronunciation": "vy-TOO-puh-rayt",
+    "meaning": "To criticize someone with harsh, angry language.",
+    "example": "The coach began to vituperate the players after the humiliating loss.",
+    "synonym": [
+      "berate",
+      "rebuke"
+    ],
+    "antonym": [
+      "praise",
+      "compliment"
+    ],
+    "origin": "Latin vituperare, meaning to find fault with",
+    "quiz_options": [
+      "To praise someone warmly in public.",
+      "To invite someone to a feast.",
+      "To cure someone of a sickness."
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+
+{
+  "day": 4,
+  "title": "Nishu — The Nishu Times",
+  "summary": "A static English vocabulary learning web app with a vintage newspaper aesthetic. Features a daily word tailored to the user's vocabulary level, an adaptive 20-question placement test, progress tracking, pronunciation support, and a Gen Z slang supplement with 100 interactive terms. Includes English learning levels from 1 to 10 and gradual retesting.",
+  "type": "web-static",
+  "tier": "deep",
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript (ES modules)",
+    "SVG",
+    "Web Speech API",
+    "localStorage",
+    "Service Workers",
+    "Node.js / Python verification"
+  ],
+  "tags": [
+    "education",
+    "vocabulary",
+    "english-learning",
+    "adaptive-learning",
+    "daily-word",
+    "gen-z-slang",
+    "newspaper-design",
+    "i18n"
+  ],
+  "ai_tools": [
+    "Claude (planning and build)",
+    "GPT image model (visual assets)"
+  ],
+  "live_url": "https://nishdotu.vercel.app/",
+  "demo": null,
+  "learned": "Building an adaptive vocabulary experience taught me how binary-search-style estimation can personalize learning without requiring a backend. Keeping the app framework-free with localStorage and service workers made it lightweight and usable offline, while a strong visual identity helped turn a simple vocabulary tool into an engaging newspaper-style experience.",
+  "date": "2026-12-14",
+  "status": "shipped"
+}

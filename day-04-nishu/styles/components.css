@@ -1,0 +1,167 @@
+/* components.css: the reusable pieces (buttons, labels, answer strips, bars, tiles, top bar). */
+
+/* ---------- buttons: red, hard outline, hard offset shadow ---------- */
+.btn {
+  display: inline-block;
+  font-family: var(--font-head);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  font-size: 1.3rem;
+  line-height: 1.1;
+  text-decoration: none;
+  text-align: center;
+  padding: .7em 1.3em;
+  background: var(--red);
+  color: #fff;
+  border: var(--line) solid var(--ink);
+  box-shadow: var(--shadow);
+  transition: transform .08s, box-shadow .08s;
+}
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--ink); }
+.btn:active { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); }
+.btn:disabled { background: var(--paper-deep); color: #5a5246; cursor: not-allowed; box-shadow: 3px 3px 0 var(--ink); transform: none; }
+.btn--big { font-size: 1.7rem; padding: .6em 1.2em; }
+.btn--small { font-size: 1rem; padding: .45em .9em; box-shadow: 3px 3px 0 var(--ink); background: var(--paper); color: var(--ink); }
+.btn--tilt { transform: rotate(-1.5deg); }
+.btn--tilt:hover { transform: rotate(-1.5deg) translate(-2px, -2px); }
+
+.textlink {
+  background: none; border: 0; padding: 0;
+  font-family: var(--font-type);
+  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px;
+  color: var(--ink);
+}
+
+/* ---------- slightly tilted label boxes ---------- */
+.label {
+  display: inline-block;
+  background: var(--ink); color: var(--paper);
+  font-family: var(--font-head); text-transform: uppercase; letter-spacing: .06em;
+  font-size: 1.05rem; line-height: 1;
+  padding: .45em .8em;
+}
+.label--tilt { transform: rotate(-2deg); }
+
+.chip {
+  display: inline-block;
+  font-family: var(--font-type); font-size: .95rem; text-transform: uppercase;
+  padding: .25em .7em;
+  background: var(--paper); border: 2px solid var(--ink);
+}
+.chip--tilt { transform: rotate(2deg); background: var(--red); color: #fff; white-space: nowrap; }
+.chip--btn { cursor: pointer; }
+.chip--btn[aria-pressed='true'] { background: var(--ink); color: var(--paper); }
+
+.fineprint { font-family: var(--font-type); font-size: .9rem; line-height: 1.4; }
+.fineprint.is-error { color: var(--red); font-weight: 700; }
+
+/* ---------- progress bar (flat) ---------- */
+.bar { height: 16px; border: var(--line) solid var(--ink); background: var(--paper); }
+.bar__fill { height: 100%; background: var(--red); }
+
+/* ---------- top bar ---------- */
+.topbar {
+  display: flex; align-items: center; gap: 1rem;
+  padding: .5rem var(--gutter);
+  border-bottom: var(--line) solid var(--ink);
+  background: var(--paper);
+}
+.topbar__logo { display: block; width: 3.4rem; flex: none; }
+.nav { display: flex; gap: .25rem 1.1rem; flex-wrap: wrap; margin-right: auto; }
+.nav__link {
+  font-family: var(--font-head); text-transform: uppercase; letter-spacing: .05em;
+  text-decoration: none; font-size: 1.05rem; padding: .2rem 0;
+  border-bottom: 3px solid transparent;
+}
+.nav__link[aria-current='page'] { border-bottom-color: var(--red); }
+.nav__link:hover { border-bottom-color: var(--ink); }
+body[data-route='home'] .topbar__logo { display: none; }  /* the masthead already has the big wordmark */
+body[data-route='genz'] .topbar { background: var(--salmon); }
+
+/* ---------- quiz answers (stacked like classifieds) ---------- */
+.answers { display: grid; gap: .8rem; }
+.answer {
+  display: flex; align-items: baseline; gap: 1rem; width: 100%;
+  text-align: left;
+  background: var(--paper);
+  border: var(--line) solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  padding: .85rem 1.1rem;
+  line-height: 1.4;
+  transition: transform .08s, box-shadow .08s;
+}
+.answer__letter { font-family: var(--font-head); font-size: 1.5rem; color: var(--red); flex: none; width: 1.2ch; }
+.answer__text { flex: 1; }
+.answer__mark { font-family: var(--font-head); font-size: 1.5rem; flex: none; }
+.answer:not(:disabled):hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); background: var(--paper-deep); }
+.answer:disabled { cursor: default; }
+.answer.is-correct { background: var(--ink); color: var(--paper); }
+.answer.is-correct .answer__letter { color: var(--paper); }
+.answer.is-wrong { background: var(--red); color: #fff; }
+.answer.is-wrong .answer__letter { color: #fff; }
+.answer.is-wrong .answer__text { text-decoration: line-through; }
+
+/* ---------- Gen Z tiles: tilted, loud, one per row, tap to flip ---------- */
+.tiles { display: grid; gap: 1.4rem; padding: .5rem 0 3rem; }
+.tile {
+  display: grid; width: 100%;
+  background: none; border: 0; padding: 0; text-align: left;
+  perspective: 900px;
+  transform: rotate(var(--tilt, -1deg));
+  transition: transform .15s;
+}
+.tile:hover { transform: rotate(var(--tilt, -1deg)) translate(-2px, -2px); }
+.tile__face {
+  grid-area: 1 / 1;
+  display: flex; flex-direction: column; gap: .5rem; justify-content: center;
+  border: var(--line) solid var(--ink);
+  box-shadow: var(--shadow);
+  padding: 1rem 1.2rem;
+  backface-visibility: hidden;
+  transition: transform .45s;
+}
+.tile__front { background: var(--paper); }
+.tile__back { background: var(--ink); color: var(--paper); transform: rotateY(180deg); }
+.tile.is-flipped .tile__front { transform: rotateY(180deg); }
+.tile.is-flipped .tile__back { transform: rotateY(0); }
+.tile__headline { font-family: var(--font-head); text-transform: uppercase; font-size: clamp(1.7rem, 5vw, 2.7rem); line-height: 1.02; }
+.tile__hint { font-family: var(--font-type); font-size: .85rem; color: var(--red); text-transform: uppercase; }
+.tile__term { font-family: var(--font-head); text-transform: uppercase; font-size: 1.5rem; color: var(--salmon); }
+.tile__meaning { font-size: 1.05rem; }
+.tile__example { font-style: italic; font-size: 1rem; border-left: 4px solid var(--red); padding-left: .8rem; }
+.tile__vibe { font-family: var(--font-type); font-size: .95rem; }
+/* each row differs a little: tilt and width (asymmetric but calm) */
+.tiles__item:nth-child(4n+1) .tile { --tilt: -1.2deg; }
+.tiles__item:nth-child(4n+2) .tile { --tilt: .8deg; }
+.tiles__item:nth-child(4n+3) .tile { --tilt: -.5deg; }
+.tiles__item:nth-child(4n)   .tile { --tilt: 1.3deg; }
+.tiles__item:nth-child(4n+1) { width: 100%; }
+.tiles__item:nth-child(4n+2) { width: 92%; margin-left: auto; }
+.tiles__item:nth-child(4n+3) { width: 96%; }
+.tiles__item:nth-child(4n)   { width: 88%; margin-left: auto; }
+.tiles__item:nth-child(4n+1) .tile__front { background: var(--paper); }
+.tiles__item:nth-child(4n+3) .tile__front { background: var(--red); color: #fff; }
+.tiles__item:nth-child(4n+3) .tile__hint { color: var(--paper); }
+
+/* ---------- halftone dots (CSS only) ---------- */
+.halftone {
+  background-image: radial-gradient(circle, rgba(21, 18, 15, .55) 1.4px, transparent 1.9px);
+  background-size: 8px 8px;
+}
+
+.loading, .fatal { padding: 3rem var(--gutter); font-family: var(--font-type); }
+.fatal h1 { font-size: 3rem; color: var(--red); margin-bottom: 1rem; }
+
+@media (max-width: 520px) {
+  .btn--big { font-size: 1.45rem; }
+  .tiles__item:nth-child(n) { width: 100%; margin-left: 0; }
+  .tiles__item:nth-child(even) { width: 94%; margin-left: auto; }
+}
+
+@media (max-width: 520px) {
+  .topbar { gap: .6rem; }
+  .topbar__logo { width: 2.7rem; }
+  .nav { flex-wrap: nowrap; gap: .6rem; }
+  .nav__link { font-size: .95rem; }
+  .chip--tilt { font-size: .8rem; padding: .2em .5em; }
+}
