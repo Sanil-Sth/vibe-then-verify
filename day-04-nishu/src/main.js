@@ -257,9 +257,11 @@ function viewHome() {
 
   const article = h('article', { class: 'front' },
     h('header', { class: 'masthead' },
+      // "THE [NISHU wordmark image] TIMES": the image replaces the word Nishu, so it appears only once
       h('h1', { class: 'masthead__logo' },
+        h('span', { class: 'masthead__times' }, 'The'),
         h('img', { src: 'assets/nishu-wordmark.png', alt: 'Nishu' }),
-        h('span', { class: 'masthead__times' }, 'The Nishu Times')),
+        h('span', { class: 'masthead__times' }, 'Times')),
       h('p', { class: 'dateline' },
         h('span', {}, `Vol 01 · No. ${issue}`), h('span', {}, longDate), h('span', {}, `Prepared for ${st.name || 'you'}`))),
     h('p', { class: 'badge' }, `LVL ${fmt(st.rating)} · ${plural(st.streak || 1, 'day')} streak`),

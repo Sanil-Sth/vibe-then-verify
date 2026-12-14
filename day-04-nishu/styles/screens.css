@@ -212,6 +212,7 @@
 .history li { display: flex; justify-content: space-between; font-family: var(--font-type); border-top: var(--rule) solid var(--ink); padding: .25rem 0; }
 
 @media (max-width: 520px) {
-  .masthead__logo { flex-direction: column; gap: .2rem; }
-  .masthead__logo img { width: 84px; }
+  .masthead__logo { gap: .6rem; }
+  .masthead__logo img { width: clamp(54px, 17vw, 70px); }
+  .masthead__times { font-size: clamp(1.9rem, 9vw, 2.6rem); }
 }
