@@ -1,7 +1,7 @@
 {
   "day": 3,
   "title": "Bagchal",
-  "summary": "A browser version of the Nepali board game Bagchal (tigers and goats) with two computer opponents, pass and play, undo and hints, and English and Nepali.",
+  "summary": "A browser version of the Nepali board game Bagchal (tigers and goats) with two computer opponents, pass and play.",
   "type": "web-static",
   "tier": "deep",
   "stack": [

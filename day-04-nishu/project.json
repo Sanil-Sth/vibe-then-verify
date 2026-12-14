@@ -2,7 +2,7 @@
 {
   "day": 4,
   "title": "Nishu — The Nishu Times",
-  "summary": "A static English vocabulary learning web app with a vintage newspaper aesthetic. Features a daily word tailored to the user's vocabulary level, an adaptive 20-question placement test, progress tracking, pronunciation support, and a Gen Z slang supplement with 100 interactive terms. Includes English learning levels from 1 to 10 and gradual retesting.",
+  "summary": "A static English vocabulary learning web app with a vintage newspaper aesthetic tailored to the user's vocab and Gen Z slang supplement .",
   "type": "web-static",
   "tier": "deep",
   "stack": [

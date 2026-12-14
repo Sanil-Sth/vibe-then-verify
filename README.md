@@ -16,8 +16,8 @@ Building with AI is easy. Understanding what you build is harder. This is an att
 |---|---|---|---|---|
 | 1 | [Mingotype](day-01-mingotype) | A calm, flamingo-themed typing test with time, words, quote and zen modes, a results chart, personal bests and history. | [Live](https://mingotype.vercel.app) | ✅ |
 | 2 | [tern](day-02-tern) | A career quiz for CS and IT students in Nepal that ranks IT careers and explains each match. | [Live](https://terncareer.vercel.app/) | ✅ |
-| 3 | [Bagchal](day-03-bagchal) | A browser version of the Nepali board game Bagchal (tigers and goats) with two computer opponents, pass and play, undo and hints, and English and Nepali. | [Live](https://bagchalgame.vercel.app/) | ✅ |
-| 4 | [Nishu — The Nishu Times](day-04-nishu) | A static English vocabulary learning web app with a vintage newspaper aesthetic. Features a daily word tailored to the user's vocabulary level, an adaptive 20-question placement test, progress tracking, pronunciation support, and a Gen Z slang supplement with 100 interactive terms. Includes English learning levels from 1 to 10 and gradual retesting. | [Live](https://nishdotu.vercel.app/) | ✅ |
+| 3 | [Bagchal](day-03-bagchal) | A browser version of the Nepali board game Bagchal (tigers and goats) with two computer opponents, pass and play. | [Live](https://bagchalgame.vercel.app/) | ✅ |
+| 4 | [Nishu — The Nishu Times](day-04-nishu) | A static English vocabulary learning web app with a vintage newspaper aesthetic tailored to the user's vocab and Gen Z slang supplement . | [Live](https://nishdotu.vercel.app/) | ✅ |
 <!-- PROGRESS:END -->
 
 ## How it works
