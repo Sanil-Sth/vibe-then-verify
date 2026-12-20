@@ -1,0 +1,10 @@
+{
+  "day": 5,
+  "title": "dheba.maru",
+  "description": "Offline NPR money tracker with click-wheel tag picker",
+  "stack": ["HTML", "CSS", "Vanilla JS", "localStorage", "Service Worker"],
+  "tags": ["finance", "offline", "mobile-first", "nepal"],
+  "live_url": "dhebamaru.vercel.app",
+  "ai_tools": ["Claude"],
+  "status": "shipped"
+}

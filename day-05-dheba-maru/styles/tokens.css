@@ -1,0 +1,78 @@
+/* tokens.css - colours, fonts, sizes. Dark is the default; light is set with data-theme="light". */
+
+:root {
+  color-scheme: dark;
+  --bg: #121212;
+  --surface: #1b1b1d;
+  --key: #262629;
+  --key-down: #1d1d20;
+  --line: #2e2e32;
+  --text: #ece9e2;
+  --muted: #8c8c92;
+
+  --exp: #e0a23a;       /* expense amber */
+  --inc: #5fa8a0;       /* income teal */
+  --ok: #5b9a73;
+  --warn: #d9a441;
+  --bad: #c9594f;
+  /* text-safe versions (at least 4.5:1 on the background) */
+  --inc-t: #5fa8a0;
+  --ok-t: #5b9a73;
+  --warn-t: #d9a441;
+  --bad-t: #d9685d;
+
+  --panel: #e9e5da;     /* the pale "screen" that shows the amount */
+  --panel-text: #1a1a1a;
+  --panel-muted: #5c5a52;
+
+  --enter: #3d7a56;
+  --enter-text: #f4f4ee;
+
+  --tint-e: rgba(224, 162, 58, 0.07);
+  --tint-e-hi: rgba(224, 162, 58, 0.2);
+  --tint-i: rgba(95, 168, 160, 0.07);
+  --tint-i-hi: rgba(95, 168, 160, 0.2);
+
+  /* chart colours: muted, distinct, same in meaning on both themes */
+  --c0: #e0a23a; --c1: #5fa8a0; --c2: #8aa27a; --c3: #c07a5a; --c4: #7d8fb0; --c5: #b9a77a; --c6: #6f6f76;
+
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* radii (4px grid) */
+  --r-key: 12px;
+  --r-card: 16px;
+  --r-chip: 999px;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f2f0eb;
+  --surface: #faf9f6;
+  --key: #e6e3dc;
+  --key-down: #d9d5cc;
+  --line: #d9d5cc;
+  --text: #1a1a1a;
+  --muted: #6b6b70;
+
+  --exp: #b9791a;
+  --inc: #3f8a82;
+  --ok: #3f7a58;
+  --warn: #b9791a;
+  --bad: #b0443b;
+  --inc-t: #2f716a;
+  --ok-t: #357050;
+  --warn-t: #946000;
+  --bad-t: #a63a31;
+
+  --panel: #dcd8cc;
+  --enter: #3f7a58;
+  --enter-text: #ffffff;
+
+  --tint-e: rgba(185, 121, 26, 0.08);
+  --tint-e-hi: rgba(185, 121, 26, 0.22);
+  --tint-i: rgba(63, 138, 130, 0.08);
+  --tint-i-hi: rgba(63, 138, 130, 0.22);
+
+  --c0: #b9791a; --c1: #3f8a82; --c2: #5f7f52; --c3: #a85d3d; --c4: #566a8f; --c5: #8d7b4e; --c6: #8c8c92;
+}

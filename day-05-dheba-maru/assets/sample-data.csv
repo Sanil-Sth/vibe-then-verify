@@ -1,0 +1,27 @@
+﻿id,date,time,type,amount,tag,remark,method
+sample-001,2026-11-16,09:00,income,25000,salary,,bank
+sample-002,2026-11-16,13:10,expense,120,food,"Momo, extra sauce",esewa
+sample-003,2026-11-17,08:30,expense,60,transport,,cash
+sample-004,2026-11-18,18:05,expense,450,groceries,Weekly vegetables,cash
+sample-005,2026-11-19,07:50,expense,1200,petrol,Full tank,esewa
+sample-006,2026-11-20,12:40,expense,90,food,,cash
+sample-007,2026-11-22,10:00,expense,299,data,"Monthly ""unlimited"" pack",esewa
+sample-008,2026-11-23,19:30,expense,800,fun,Movie and snacks,esewa
+sample-009,2026-11-25,11:00,income,3000,allowance,,cash
+sample-010,2026-11-26,13:25,expense,150,food,Lunch with friends,esewa
+sample-011,2026-11-28,15:00,expense,2400,bike,Chain and service,bank
+sample-012,2026-11-30,16:15,expense,700,study,Notebook and pens,cash
+sample-013,2026-12-01,08:05,expense,95,food,,cash
+sample-014,2026-12-02,17:20,expense,350,health,'=Pharmacy,esewa
+sample-015,2026-12-04,14:45,expense,1800,shopping,Winter jacket,bank
+sample-016,2026-12-05,20:00,income,500,gift,Birthday gift,cash
+sample-017,2026-12-07,09:10,expense,75,transport,,cash
+sample-018,2026-12-08,13:00,expense,130,food,"Two lines
+in one remark",esewa
+sample-019,2026-12-10,07:40,expense,1000,petrol,,esewa
+sample-020,2026-12-12,18:30,expense,220,groceries,,cash
+sample-021,2026-12-13,16:00,expense,60,Tea,Custom tag demo,cash
+sample-022,2026-12-15,09:00,income,25000,salary,,bank
+sample-023,2026-12-17,12:55,expense,110,food,,esewa
+sample-024,2026-12-18,21:10,expense,500,fun,,esewa
+sample-025,2026-12-19,08:20,expense,85,transport,,cash
