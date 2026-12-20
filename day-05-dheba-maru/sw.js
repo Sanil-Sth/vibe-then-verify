@@ -1,7 +1,7 @@
 // sw.js - service worker: saves the app shell so dheba.maru works offline.
 // To ship an update, change the CACHE name (v1 -> v2). The old cache is deleted on activate.
 
-const CACHE = 'dheba-maru-v1';
+const CACHE = 'dheba-maru-v2';
 
 // Every file of the app except assets/sample-data.csv (that one is only for testing imports).
 const FILES = [
