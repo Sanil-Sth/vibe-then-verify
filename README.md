@@ -18,7 +18,7 @@ Building with AI is easy. Understanding what you build is harder. This is an att
 | 2 | [tern](day-02-tern) | A career quiz for CS and IT students in Nepal that ranks IT careers and explains each match. | [Live](https://terncareer.vercel.app/) | ✅ |
 | 3 | [Bagchal](day-03-bagchal) | A browser version of the Nepali board game Bagchal (tigers and goats) with two computer opponents, pass and play. | [Live](https://bagchalgame.vercel.app/) | ✅ |
 | 4 | [Nishu — The Nishu Times](day-04-nishu) | A static English vocabulary learning web app with a vintage newspaper aesthetic tailored to the user's vocab and Gen Z slang supplement . | [Live](https://nishdotu.vercel.app/) | ✅ |
-| 5 | [dheba.maru](day-05-dheba-maru) | An easy to log money tracker with click-wheel tag picker | [Live](https://dhebamaru.vercel.app/) | ✅ |
+| 5 | [dheba.maru](day-05-dheba-maru) | An easy to log money tracker with click wheel tag picker, amount and means of payment. | [Live](https://dhebamaru.vercel.app/) | ✅ |
 <!-- PROGRESS:END -->
 
 ## How it works
