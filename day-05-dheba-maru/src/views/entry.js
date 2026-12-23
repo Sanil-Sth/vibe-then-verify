@@ -3,7 +3,7 @@
 
 import { h, svgEl, icon, makeKey, typeDigit, eraseDigit, toast, openSheet, reducedMotion } from '../ui.js';
 import { formatNumber, shortDate, localDate, newId, METHODS, METHOD_LABELS, tagList, tagLabel } from '../money.js';
-import { createWheel, arcWindow } from '../wheel.js';
+import { createWheel, mod } from '../wheel.js';
 import { fx, haptic } from '../feedback.js';
 
 const ENTER_LOCK_MS = 300; // ignore a second tap on Enter for a moment
@@ -21,17 +21,18 @@ function sector(a0, a1) {
   return `M${x0} ${y0}A${ARC.outer} ${ARC.outer} 0 0 1 ${x1} ${y1}L${x2} ${y2}A${ARC.inner} ${ARC.inner} 0 0 0 ${x3} ${y3}Z`;
 }
 
+const ARC_POOL = 6; // labels kept on the ring: enough to cover the visible window plus the ones fading in and out
+const clamp01 = (x) => Math.max(0, Math.min(1, x));
+
 function buildArc() {
   const svg = svgEl('svg', { viewBox: '0 0 320 128', class: 'arc-svg', 'aria-hidden': 'true' });
-  const labels = [];
   for (let k = 0; k < 4; k++) {
     const a0 = 180 + k * 45; // 180 = left, 270 = top, 360 = right
     svg.append(svgEl('path', { d: sector(a0, a0 + 45), class: 'arc-slot' + (k === 1 ? ' hi' : '') }));
-    const mid = ((a0 + 22.5) * Math.PI) / 180;
-    const t = svgEl('text', {
-      x: ARC.cx + ARC.labelR * Math.cos(mid), y: ARC.cy + ARC.labelR * Math.sin(mid),
-      'text-anchor': 'middle', 'dominant-baseline': 'middle', class: 'arc-label' + (k === 1 ? ' hi' : ''),
-    });
+  }
+  const labels = [];
+  for (let i = 0; i < ARC_POOL; i++) {
+    const t = svgEl('text', { 'text-anchor': 'middle', 'dominant-baseline': 'middle', class: 'arc-label', opacity: 0 });
     svg.append(t);
     labels.push(t);
   }
@@ -42,6 +43,9 @@ export function renderEntry(root, app) {
   const draft = app.draft;
   let enterLocked = false;
   let wheelActive = false;
+  let arcPos = 0; // where the arc is turned to, in tag steps (a decimal while moving)
+  let arcStart = 0; // tag index when the finger went down
+  let arcRaf = 0;
 
   const list = () => tagList(draft.get().type, app.settings);
   const safeIndex = () => Math.min(draft.get().tagIndex, list().length - 1);
@@ -123,27 +127,67 @@ export function renderEntry(root, app) {
   const wheel = createWheel(dial, ringSvg, {
     count: () => list().length,
     index: () => safeIndex(),
-    onStart() { wheelActive = true; updateArc(0); renderZone(); },
-    onChange(index, dir) {
+    onStart() {
+      cancelAnimationFrame(arcRaf);
+      wheelActive = true;
+      arcStart = safeIndex();
+      arcPos = arcStart;
+      drawArc(arcPos);
+      renderZone();
+    },
+    onMove(offset) {
+      arcPos = arcStart + offset; // the labels follow the finger exactly
+      drawArc(arcPos);
+    },
+    onChange(index) {
       draft.set({ tagIndex: index });
       fx('wheel', 'tick');
-      updateArc(dir);
     },
-    onEnd() { wheelActive = false; renderZone(); },
+    onEnd(steps) {
+      glideArc(arcStart + steps); // ease the labels onto the chosen tag
+      wheelActive = false;
+      renderZone();
+    },
   });
   wheel.reset(safeIndex());
 
-  // Put the 4 visible labels in the arc; slide them one place in the turning direction.
-  function updateArc(dir) {
-    const labels = arcWindow(list(), safeIndex());
-    labels.forEach((t, k) => {
-      arc.labels[k].textContent = t.label;
-      if (dir) {
-        arc.labels[k].classList.remove('slide-l', 'slide-r');
-        void arc.labels[k].getBoundingClientRect(); // restart the CSS animation
-        arc.labels[k].classList.add(dir > 0 ? 'slide-r' : 'slide-l');
-      }
+  // Draw the labels on a circle. Tag number k sits (k - pos) slots away from the highlight,
+  // and each slot is 45 degrees of the half-ring. Because pos is a decimal while the finger
+  // moves, the labels travel along the curve instead of jumping.
+  function drawArc(pos) {
+    const l = list();
+    const base = Math.floor(pos);
+    arc.labels.forEach((el, i) => {
+      const k = base - 2 + i; // tag number on the (unwrapped) ring
+      const d = k - pos; // slots away from the highlight (d = 0)
+      const angle = 247.5 + d * 45; // 247.5 = middle of the highlighted slot
+      const rad = (angle * Math.PI) / 180;
+      const x = ARC.cx + ARC.labelR * Math.cos(rad);
+      const y = ARC.cy + ARC.labelR * Math.sin(rad);
+      const tilt = (angle - 270) * 0.8; // text leans along the curve (a little less than full, so it stays readable)
+      const strength = clamp01(1 - Math.abs(d)); // 1 on the highlight, 0 one slot away
+      const visible = clamp01((2 - Math.abs(d - 0.5)) / 0.5); // fades at both ends of the half-ring
+      const label = l[mod(k, l.length)].label;
+      if (el.textContent !== label) el.textContent = label;
+      el.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${tilt.toFixed(1)}) scale(${(1 + 0.15 * strength).toFixed(3)})`);
+      el.setAttribute('opacity', visible.toFixed(2));
+      el.classList.toggle('hi', strength > 0.5);
     });
+  }
+
+  // Animate the arc from where it is to a whole step (ease-out, about 140ms).
+  function glideArc(target) {
+    cancelAnimationFrame(arcRaf);
+    const from = arcPos;
+    const t0 = performance.now();
+    const ms = reducedMotion() ? 0 : 140;
+    function frame(now) {
+      const t = ms ? Math.min(1, (now - t0) / ms) : 1;
+      arcPos = from + (target - from) * (1 - Math.pow(1 - t, 3));
+      drawArc(arcPos);
+      if (t < 1) arcRaf = requestAnimationFrame(frame);
+    }
+    arcRaf = requestAnimationFrame(frame);
   }
 
   // ---------- render helpers (each touches only its own nodes) ----------
@@ -382,6 +426,7 @@ export function renderEntry(root, app) {
 
   return () => {
     unsubscribe();
+    cancelAnimationFrame(arcRaf);
     delete document.body.dataset.wheel;
   };
 }

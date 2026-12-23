@@ -41,7 +41,10 @@ export function arcWindow(list, index) {
 
 // ring:  the element that visibly rotates
 // dial:  the element that receives touches (focusable, role=spinbutton)
-// hooks: { count(), index(), onStart(), onChange(index, direction), onEnd() }
+// hooks: { count(), index(), onStart(), onMove(offset), onChange(index, direction), onEnd(steps) }
+//   onMove  fires on every finger move with the turn so far in tag steps (a decimal, e.g. 0.4)
+//   onChange fires only when the selected tag really changes
+//   onEnd   fires on release with the whole number of steps the tag moved
 export function createWheel(dial, ring, hooks) {
   let rotation = 0; // degrees; keeps growing so wrapping around never spins backwards
   let down = null; // state of the current touch, or null
@@ -51,6 +54,7 @@ export function createWheel(dial, ring, hooks) {
     ring.style.transform = 'rotate(' + rotation + 'deg)';
   }
 
+  // One whole step (tap or arrow key). The ring turns with its normal short transition.
   function move(by) {
     const n = hooks.count();
     if (n < 1) return;
@@ -68,6 +72,7 @@ export function createWheel(dial, ring, hooks) {
     const cy = box.top + box.height / 2;
     clearTimeout(unlockTimer);
     document.body.dataset.wheel = 'on'; // keypad ignores input while this is set
+    ring.classList.add('dragging'); // while the finger is down the ring follows it with no delay
     down = {
       id: ev.pointerId, cx, cy,
       prev: Math.atan2(ev.clientY - cy, ev.clientX - cx),
@@ -87,12 +92,17 @@ export function createWheel(dial, ring, hooks) {
     down.acc += normalizeDelta(angle - down.prev);
     down.prev = angle;
     down.moved = Math.max(down.moved, Math.hypot(ev.clientX - down.x0, ev.clientY - down.y0));
+
+    // Smooth part: the ring and the arc follow the finger continuously.
+    rotation = down.startRotation + (down.acc * 180) / Math.PI;
+    applyRotation();
+    hooks.onMove(down.acc / STEP_RAD);
+
+    // Discrete part: the tag only changes when a notch is passed.
     const steps = stepsFromAcc(down.acc);
     if (steps !== down.lastSteps) {
       const dir = steps > down.lastSteps ? 1 : -1;
       down.lastSteps = steps;
-      rotation = down.startRotation + steps * STEP;
-      applyRotation();
       hooks.onChange(indexFromAcc(down.startIndex, down.acc, hooks.count()), dir);
     }
   });
@@ -100,9 +110,18 @@ export function createWheel(dial, ring, hooks) {
   function finish(ev, cancelled) {
     if (!down || ev.pointerId !== down.id) return;
     const wasTap = !cancelled && down.moved < TAP_MOVE_PX && performance.now() - down.t0 < TAP_MS;
+    const startRotation = down.startRotation;
+    let steps = down.lastSteps;
     down = null;
-    if (wasTap) move(1); // a tap advances one tag
-    hooks.onEnd();
+    ring.classList.remove('dragging');
+    if (wasTap) {
+      steps = 1; // a tap advances one tag
+      move(1);
+    } else {
+      rotation = startRotation + steps * STEP; // ease the ring onto the nearest notch
+      applyRotation();
+    }
+    hooks.onEnd(steps);
     unlockTimer = setTimeout(() => { delete document.body.dataset.wheel; }, UNLOCK_MS);
   }
   dial.addEventListener('pointerup', (ev) => finish(ev, false));
