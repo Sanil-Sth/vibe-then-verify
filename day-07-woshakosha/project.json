@@ -1,0 +1,10 @@
+{
+  "day": 7,
+  "title": "Wosha Kosha",
+  "summary": "A 2D digital wardrobe to mix and match layered outfits, with shuffle, saved looks and a clash warning.",
+  "stack": ["HTML", "CSS", "Vanilla JS", "localStorage"],
+  "tags": ["wardrobe", "fashion", "pixel-art", "nepal"],
+  "live_url": "https://woshakosha.vercel.app/",
+  "ai_tools": ["Claude", "GPT"],
+  "status": "shipped"
+}
