@@ -1,0 +1,10 @@
+{
+  "day": 9,
+  "title": "Online Notepad",
+  "summary": "A browser-based plain-text editor with tabs, autosave, find and replace, version history and dark mode.",
+  "stack": ["HTML", "CSS", "Vanilla JS", "localStorage"],
+  "tags": ["notepad", "text-editor", "productivity"],
+  "live_url": "https://notepadclonesanil.vercel.app/",
+  "ai_tools": ["Claude"],
+  "status": "shipped"
+}
