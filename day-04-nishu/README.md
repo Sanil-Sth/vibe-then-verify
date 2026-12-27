@@ -4,6 +4,7 @@ A static English vocabulary web app with a vintage newspaper look. One word a da
 This site was built on the request of my friend "Nischal Karki" hence, the name "NISHU".
 
 Day 4 of "Vibe, Then Verify".
+> See [UNDERSTOOD.md](UNDERSTOOD.md) for what I learned from this one.
 
 ## Screenshots
 
