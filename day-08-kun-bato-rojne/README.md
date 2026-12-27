@@ -4,7 +4,12 @@ Which path to choose? An interactive map of science study paths after SEE in Nep
 
 **Live:** https://kunbato.vercel.app
 
-![Screenshot of Kun Bato Rojne](assets/ss1.png)![Screenshot of Kun Bato Rojne](assets/ss2.png)
+<p align="center">
+  <img src="assets/ss1.png" width="45%" alt="Screenshot of Kun Bato Rojne" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/ss2.png" width="45%" alt="Screenshot of Kun Bato Rojne" />
+</p>
+
 
 ## Features
 
