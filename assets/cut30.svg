@@ -4,5 +4,5 @@
     @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
   </style>
   <text x="0.5" y="11.8">30</text>
-  <line x1="0" y1="6" x2="19" y2="6" stroke="#f85149" stroke-width="3"/>
+  <path d="M1 1 L18 11 M18 1 L1 11" stroke="#f85149" stroke-width="2" stroke-linecap="round"/>
 </svg>
