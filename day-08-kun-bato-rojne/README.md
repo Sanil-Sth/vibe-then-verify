@@ -1,6 +1,7 @@
 # Kun Bato Rojne
 
 Which path to choose? An interactive map of science study paths after SEE in Nepal, for Class 10 students. Day 8 of Vibe, Then Verify.
+> See [UNDERSTOOD.md](UNDERSTOOD.md) for what I learned from this one.
 
 **Live:** https://kunbato.vercel.app
 
