@@ -1,0 +1,69 @@
+:root { --cream:#fdf9ef; --ink:#19332a; --amber:#fdbf33; --leaf:#54a67e; --red:#a83a24; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--cream); color:var(--ink); font:16px/1.45 system-ui,sans-serif; }
+header, main, .share { max-width:640px; margin:0 auto; padding:0 14px; }
+header img { display:block; width:100%; height:auto; max-width:560px; margin:auto; }
+h2, button, select, nav { font-family:"Chakra Petch",system-ui,sans-serif; }
+h2 { font-size:1.1rem; margin:16px 0 8px; }
+button, select { font-size:1rem; color:var(--ink); background:#fff; border:3px solid var(--ink); padding:9px 12px; cursor:pointer; box-shadow:4px 4px 0 var(--ink); }
+button:active { transform:translate(3px,3px); box-shadow:1px 1px 0 var(--ink); }
+:focus-visible { outline:3px solid var(--leaf); outline-offset:4px; }
+nav { display:flex; gap:12px; justify-content:center; }
+[aria-pressed=true], .lit { background:var(--amber); }
+.key { display:flex; flex-wrap:wrap; gap:14px; justify-content:center; font-size:.85rem; }
+.key span { border-bottom:4px solid; }
+.key .unverified { border-bottom-style:dashed; }
+.key .conflict { border-color:var(--red); border-bottom-style:dotted; }
+.row { display:flex; gap:10px; margin-bottom:10px; }
+.block { flex:1; text-align:left; font-weight:700; }
+.block small { display:block; font-weight:500; }
+.block.unverified { border-style:dashed; }
+.block.conflict { border-color:var(--red); border-style:dotted; }
+.trail { margin:-4px 0 6px 20px; padding:8px 0 8px 12px; border-left:6px solid var(--ink); font-size:.8rem; }
+.trail.unverified { border-left-style:dashed; }
+.trail.conflict { border-color:var(--red); border-left-style:dotted; }
+.options > .trail { margin-bottom:0; }
+.route { border-top:3px solid var(--leaf); padding-top:14px; margin-top:18px; }
+.share { margin-top:22px; }
+footer { background:var(--ink); color:var(--cream); text-align:center; padding:20px 14px; margin-top:32px; }
+footer img { width:100%; max-width:340px; }
+dialog { width:100%; max-width:100%; max-height:80vh; margin:auto 0 0; border:4px solid var(--ink); background:var(--cream); color:var(--ink); overflow-wrap:anywhere; }
+dialog::backdrop { background:rgb(25 51 42 / .5); }
+dt { font-weight:700; margin-top:10px; } dd { margin:0; }
+a { color:inherit; }
+@media (min-width:800px) { dialog { width:380px; height:100%; max-height:100%; margin:0 0 0 auto; } }
+.fork { border:3px solid var(--ink); padding:0 10px 4px; margin-bottom:6px; }
+.fork h3 { font:700 .95rem "Chakra Petch",system-ui,sans-serif; margin:8px 0; }
+.tiles { display:grid; grid-template-columns:1fr 1fr; gap:6px 12px; }
+.tiles .row { flex-direction:column; gap:6px; }
+.tiles .block { font-size:.9rem; }
+.more { font-size:.8rem; padding:4px 10px; align-self:flex-start; }
+.trail { min-height:34px; }
+
+body { display:flex; flex-direction:column; min-height:100vh; min-height:100dvh; }
+header, main, .share { width:100%; }
+footer { margin-top:auto; }
+.share { margin-bottom:32px; }
+header img { max-width:420px; }
+details { text-align:center; margin-top:14px; }
+summary { cursor:pointer; padding:10px; }
+button, select { border-width:2px; box-shadow:2px 2px 0 var(--ink); min-height:44px; }
+.fork { border-width:2px; }
+.fork h4 { margin:12px 0 6px; font-size:.85rem; }
+.tiles { grid-template-columns:1fr; }
+.block { font-weight:500; }
+.block.lit { font-weight:700; border-width:4px; }
+@media (min-width:560px) { .tiles { grid-template-columns:1fr 1fr; } }
+
+.tiles .row { flex-direction:row; align-items:center; }
+.more { flex:none; width:44px; height:44px; padding:0; border-radius:50%; align-self:center; font:italic 700 1.2rem Georgia,serif; }
+form { display:flex; flex-direction:column; gap:10px; }
+label { display:flex; flex-direction:column; font-weight:700; }
+input, textarea { font:inherit; padding:8px; border:2px solid var(--ink); background:#fff; color:var(--ink); }
+/* Small corner "i": 18px to look at, 44px to tap. */
+.row { position:relative; }
+.row:has(.more) .block { padding-right:40px; }
+.row .more { position:absolute; top:0; right:0; width:44px; height:44px; display:grid; place-items:center; background:none; border:0; box-shadow:none; color:#3f6e58; }
+.more span { width:18px; height:18px; border:1.5px solid currentColor; border-radius:50%; font:italic 700 12px/15px Georgia,serif; text-align:center; }
+.row .block.lit + .more { color:var(--ink); }
+.row .more:active { transform:none; }

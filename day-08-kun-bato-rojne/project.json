@@ -1,0 +1,10 @@
+{
+  "day": 8,
+  "title": "Kun Bato Rojne",
+  "summary": "An interactive map of science study paths after SEE in Nepal, for Class 10 students.",
+  "stack": ["HTML", "CSS", "Vanilla JS"],
+  "tags": ["education", "career", "mobile-first", "nepal"],
+  "live_url": "https://kunbato.vercel.app/",
+  "ai_tools": ["Claude"],
+  "shipped": true
+}

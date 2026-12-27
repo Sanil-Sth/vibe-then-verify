@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kun Bato Rojne: science paths after SEE</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <picture>
+    <source media="(max-width: 339px)" srcset="assets/logo-light.png">
+    <img src="assets/banner-light.png" alt="Kun Bato Rojne: which path to choose?">
+  </picture>
+  <nav><button id="explore">Explore</button><button id="goal">Goal</button></nav>
+  <details>
+    <summary>How to read this map</summary>
+    <p class="key"><span class="listed">No label: marked confirmed when checked</span><span class="unverified">Needs checking</span><span class="conflict">Sources differ</span></p>
+    <p>No label is not a guarantee. Open Details for sources and dates, and confirm admission rules with the institution before applying.</p>
+  </details>
+</header>
+<main id="map" aria-live="polite"></main>
+<p class="share"><button id="copy">Copy path link</button></p>
+<footer><img src="assets/banner-dark.png" alt="Kun Bato Rojne"><p>A student project. Not liable. Check with the institution before you decide.</p></footer>
+<dialog id="info"></dialog>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
