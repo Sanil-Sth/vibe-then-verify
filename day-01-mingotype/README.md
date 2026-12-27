@@ -3,6 +3,7 @@
 A calm, minimalist typing test with a flamingo twist: pale pink on deep warm gray, nothing distracting, built for touch-typing practice.
 
 Day 1 of **Vibe, Then Verify**: projects built with AI, every one fully explained and verified.
+> See [UNDERSTOOD.md](UNDERSTOOD.md) for what I learned from this one.
 
 Live: <https://mingotype.vercel.app>
 
