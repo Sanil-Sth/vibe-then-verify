@@ -1,6 +1,6 @@
 # Vibe, Then Verify
 
-**<img src="assets/cut30.svg" alt="~~30~~"> 10 projects vibecoded with AI. A human learns to understand, verify, and explain them.** vibecoded with AI. A human learns to understand, verify, and explain them.**
+**<img src="assets/cut30.svg" alt="30 (crossed out)"> 10 projects vibecoded with AI. A human learns to understand, verify, and explain them.**
 
 Building with AI is easy. Understanding what you build is harder. This is an attempt to do both.
 
