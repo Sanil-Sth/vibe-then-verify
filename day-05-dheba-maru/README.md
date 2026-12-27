@@ -1,6 +1,7 @@
 # dheba.maru
 
 An offline money tracker for income and expenses in NPR. Fast to log, rich to review. You type an amount, turn a click-wheel to pick a tag, and press Enter. One screen, one thumb, no scrolling.
+> See [UNDERSTOOD.md](UNDERSTOOD.md) for what I learned from this one.
 
 The name is Newari wordplay, roughly "I have no money".
 
