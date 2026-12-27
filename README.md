@@ -1,12 +1,6 @@
 # Vibe, Then Verify
 
-**<svg xmlns="http://www.w3.org/2000/svg" width="300" height="50" viewBox="0 0 300 50">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#888">
-    <text x="4" y="38">30</text>
-    <text x="60" y="38" fill="#2ea043">10 projects</text>
-  </g>
-  <line x1="0" y1="32" x2="50" y2="18" stroke="#f85149" stroke-width="7" stroke-linecap="round"/>
-</svg> projects vibecoded with AI. A human learns to understand, verify, and explain them.**
+**![30 crossed out, now 10 projects](assets/cut30.svg) vibecoded with AI. A human learns to understand, verify, and explain them.**
 
 Building with AI is easy. Understanding what you build is harder. This is an attempt to do both.
 
