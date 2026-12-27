@@ -1,6 +1,7 @@
 # tern
 
 A career quiz for CS and IT students in Nepal: answer short questions, get a ranked list of IT careers with the reasons each one matched.
+> See [UNDERSTOOD.md](UNDERSTOOD.md) for what I learned from this one.
 
 ![Welcome Screen](screenshot1.png)
 
