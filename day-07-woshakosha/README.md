@@ -3,6 +3,7 @@
 Day 7 of [Vibe, Then Verify](https://github.com/Sanil-Sth/vibe-then-verify).
 
 A 2D digital wardrobe with a pixel-art dress-up style. Try outfits on a model of yourself without opening your real wardrobe.
+> See [UNDERSTOOD.md](UNDERSTOOD.md) for what I learned from this one.
 
 **Live:** https://woshakosha.vercel.app/
 
