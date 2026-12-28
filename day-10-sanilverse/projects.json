@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Hatahmi",
+    "desc": "3D hack and slash game",
+    "url": "https://hatahmi.vercel.app",
+    "repo": "https://github.com/Sanil-Sth/vibe-then-verify/tree/main/day-06-hatahmi",
+    "shots": [
+      "assets/hatahmi/1.webp"
+    ],
+    "video": "assets/hatahmi/clip.mp4"
+  },
+  {
+    "name": "Nishu",
+    "desc": "English vocabulary, newspaper style",
+    "url": "https://nishdotu.vercel.app/",
+    "repo": "https://github.com/Sanil-Sth/vibe-then-verify/tree/main/day-04-nishu",
+    "shots": [
+      "assets/nishu/1.webp",
+      "assets/nishu/2.webp"
+    ]
+  },
+  {
+    "name": "Wosha Kosha",
+    "desc": "2D digital wardrobe",
+    "url": "https://woshakosha.vercel.app/",
+    "repo": "https://github.com/Sanil-Sth/vibe-then-verify/tree/main/day-07-woshakosha",
+    "shots": [
+      "assets/woshakosha/1.webp",
+      "assets/woshakosha/2.webp"
+    ]
+  },
+  {
+    "name": "Sorting Visualizer",
+    "desc": "Watch sorting algorithms step by step",
+    "url": "https://sorting-visualizer-sanil.vercel.app",
+    "shots": [
+      "assets/sorting-visualizer/1.webp"
+    ],
+    "video": "assets/sorting-visualizer/clip.mp4"
+  },
+  {
+    "name": "Volley",
+    "desc": "Impromptu speech coach",
+    "url": "https://volley-impromptu-speech-coach.vercel.app",
+    "shots": [
+      "assets/volley/1.webp"
+    ],
+    "video": "assets/volley/clip.mp4"
+  },
+  {
+    "name": "Bagchal",
+    "desc": "Nepali tigers and goats board game",
+    "url": "https://bagchalgame.vercel.app/",
+    "repo": "https://github.com/Sanil-Sth/vibe-then-verify/tree/main/day-03-bagchal",
+    "shots": [
+      "assets/bagchal/1.webp"
+    ]
+  },
+  {
+    "name": "dheba.maru",
+    "desc": "Offline money tracker",
+    "url": "https://dhebamaru.vercel.app/",
+    "repo": "https://github.com/Sanil-Sth/vibe-then-verify/tree/main/day-05-dheba-maru",
+    "shots": [
+      "assets/dheba-maru/1.webp"
+    ]
+  },
+  {
+    "name": "Kun Bato Rojne",
+    "desc": "Science study paths after SEE",
+    "url": "https://kunbato.vercel.app/",
+    "repo": "https://github.com/Sanil-Sth/vibe-then-verify/tree/main/day-08-kun-bato-rojne",
+    "shots": [
+      "assets/kun-bato-rojne/1.webp"
+    ]
+  },
+  {
+    "name": "tern",
+    "desc": "IT career quiz for students in Nepal",
+    "url": "https://terncareer.vercel.app/",
+    "repo": "https://github.com/Sanil-Sth/vibe-then-verify/tree/main/day-02-tern",
+    "shots": [
+      "assets/tern/1.webp",
+      "assets/tern/2.webp"
+    ]
+  },
+  {
+    "name": "Online Notepad",
+    "desc": "Plain text editor in the browser",
+    "url": "https://notepadclonesanil.vercel.app/",
+    "repo": "https://github.com/Sanil-Sth/vibe-then-verify/tree/main/day-09-online-notepad",
+    "shots": [
+      "assets/online-notepad/1.webp"
+    ]
+  },
+  {
+    "name": "mingotype",
+    "desc": "Typing test with a flamingo theme",
+    "url": "https://mingotype.vercel.app",
+    "repo": "https://github.com/Sanil-Sth/vibe-then-verify/tree/main/day-01-mingotype",
+    "shots": [
+      "assets/mingotype/1.webp",
+      "assets/mingotype/2.webp"
+    ]
+  }
+]

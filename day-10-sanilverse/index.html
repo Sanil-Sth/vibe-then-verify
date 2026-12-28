@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="sanilverse: a gallery of Sanil's projects.">
+  <title>sanilverse</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1 id="title" aria-label="sanilverse"></h1>
+  <a class="gh" href="https://github.com/Sanil-Sth" target="_blank" rel="noopener" aria-label="GitHub">
+    <img src="assets/github-logo.webp" alt="">
+  </a>
+
+  <!-- Empty first screen: the cards float over it -->
+  <div class="hero"></div>
+  <div class="hint" id="hint">scroll for more</div>
+
+  <!-- Grid slots the cards land in -->
+  <main class="grid" id="grid"></main>
+
+  <dialog id="view" aria-labelledby="vname">
+    <div id="media"></div>
+    <div class="info">
+      <div><h2 id="vname"></h2><p id="vdesc"></p></div>
+      <a id="vrepo" target="_blank" rel="noopener">Code</a>
+      <a class="go" id="vgo" target="_blank" rel="noopener">Visit project ↗</a>
+      <button id="vclose" autofocus>Close</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "day": 10,
+  "title": "sanilverse",
+  "summary": "A gallery of my projects: cards orbit on the first screen and settle into a grid on scroll.",
+  "stack": ["HTML", "CSS", "Vanilla JS"],
+  "tags": ["portfolio", "gallery", "animation"],
+  "live_url": "https://sanilverse.vercel.app/",
+  "ai_tools": ["Claude"],
+  "shipped": true
+}
