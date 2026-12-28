@@ -7,7 +7,8 @@
 
 A gallery of my projects. Cards orbit slowly on the first screen, settle into a grid as you scroll, and grow into a larger view when clicked.
 
-<!-- Demo video: edit this file on github.com, drag your MP4 onto this line, and delete this comment. -->
+https://github.com/user-attachments/assets/4e5d0d7d-6095-45ef-94e0-cd66891787f5
+
 
 ## Run it
 
