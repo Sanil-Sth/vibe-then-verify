@@ -4,6 +4,10 @@ import { reducedMotion } from './main.js';
 
 const PHONE_WIDTH = 700;
 
+// A phone screen only has room for six floating cards: [x, y] for each.
+// The rest appear in the grid as you scroll.
+const PHONE_SPOTS = [[0.27, 0.21], [0.73, 0.31], [0.27, 0.44], [0.73, 0.54], [0.27, 0.67], [0.73, 0.77]];
+
 export function startMotion(cards, dialog) {
   const grid = document.getElementById('grid');
   const hint = document.getElementById('hint');
@@ -37,10 +41,10 @@ export function startMotion(cards, dialog) {
     const angle = layout.phase + layout.direction * card.time * Math.PI * 2 / (layout.seconds * 1000);
     const orbitScale = reducedMotion ? 0 : (isPhone ? 0.4 : 1);
 
-    // Phones use two columns instead of the desktop collage.
+    // Phones use their own spots instead of the desktop collage.
+    const spot = isPhone ? PHONE_SPOTS[index] : null;
     const cardWidth = width * (isPhone ? 0.42 : layout.size);
-    const homeX = isPhone ? (index % 2 ? 0.73 : 0.27) : layout.x;
-    const homeY = isPhone ? 0.15 + Math.floor(index / 2) * 0.13 + (index % 2) * 0.04 : layout.y;
+    const [homeX, homeY] = spot || [layout.x, layout.y];
 
     const parallaxX = isPhone ? 0 : smooth.x * layout.depth * 8;
     const parallaxY = smooth.y * layout.depth * 6;
@@ -73,15 +77,20 @@ export function startMotion(cards, dialog) {
     cards.forEach((card, index) => {
       const from = floatingPosition(card, index, elapsed);
       const to = card.slot;
-      const x = from.x + (to.left - from.x) * progress;
-      const y = from.y + (to.top - from.y) * progress;
-      const scale = (from.width / to.width) * (1 - progress) + progress;
+      // On a phone, cards without a spot wait in the grid and fade in.
+      const waiting = width < PHONE_WIDTH && index >= PHONE_SPOTS.length;
+      const moved = waiting ? 1 : progress;
+      const x = from.x + (to.left - from.x) * moved;
+      const y = from.y + (to.top - from.y) * moved;
+      const scale = (from.width / to.width) * (1 - moved) + moved;
 
       const style = card.link.style;
       style.transform = `translate3d(${x}px, ${y}px, 0) scale(${scale})`;
+      style.opacity = waiting ? progress : 1;
+      style.visibility = waiting && progress === 0 ? 'hidden' : 'visible';
       style.zIndex = card.held ? 20 : from.depth;
       style.setProperty('--inv', 1 / scale); // keeps the name tag a readable size
-      card.veil.style.opacity = card.held ? 0 : (3 - from.depth) * 0.14 * (1 - progress);
+      card.veil.style.opacity = card.held || width < PHONE_WIDTH ? 0 : (3 - from.depth) * 0.14 * (1 - progress);
     });
 
     requestAnimationFrame(drawFrame);
