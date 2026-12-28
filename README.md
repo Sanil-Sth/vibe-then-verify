@@ -25,7 +25,7 @@ Building with AI is easy. Understanding what you build is harder. This is an att
 | 10 | [sanilverse](day-10-sanilverse) | A gallery of my projects: cards orbit on the first screen and settle into a grid on scroll. | [Live](https://sanilverse.vercel.app/) | ✅ |
 <!-- PROGRESS:END -->
 
-**I stopped at 10. Here's why: [Takeaways](TAKEAWAYS.md)**
+**I stopped at 10. Here's why: [Takeaways](takeaway.md)**
 
 ## How it works
 
