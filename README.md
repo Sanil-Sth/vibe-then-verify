@@ -25,6 +25,8 @@ Building with AI is easy. Understanding what you build is harder. This is an att
 | 10 | [sanilverse](day-10-sanilverse) | A gallery of my projects: cards orbit on the first screen and settle into a grid on scroll. | [Live](https://sanilverse.vercel.app/) | ✅ |
 <!-- PROGRESS:END -->
 
+**I stopped at 10. Here's why: [Takeaways](TAKEAWAYS.md)**
+
 ## How it works
 
 Every project has its own folder with a `README.md` (docs and prompts) and an `UNDERSTOOD.md` (what I understood, written ~~without the AI~~ by human , sometimes with a bit of AI help for paraphrasing). It counts as shipped when it works, the README is done, and `UNDERSTOOD.md` is written.
