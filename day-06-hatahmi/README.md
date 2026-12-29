@@ -5,6 +5,7 @@ A small browser action game. You play a hooded assassin fighting the king's knig
 **Live demo:** https://hatahmi.vercel.app
 
 <img src="demo.webp" alt="Hatahmi Gameplay Demo" width="100%">
+
 ## About the project
 
 Enter a name, explore five islands, fight knights, collect permanent buffs and face the Crimson Executioner in the arena on the north island. When you fall, a new run begins and your buffs stay with you.
