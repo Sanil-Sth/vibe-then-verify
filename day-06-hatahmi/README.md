@@ -3,6 +3,7 @@
 A small browser action game. You play a hooded assassin fighting the king's knights across floating islands inspired by Kathmandu Durbar Square.
 
 **Live demo:** https://hatahmi.vercel.app
+
 <img src="demo.webp" alt="Hatahmi Gameplay Demo" width="100%">
 ## About the project
 
