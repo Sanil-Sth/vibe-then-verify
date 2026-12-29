@@ -1,0 +1,10 @@
+{
+  "day": 6,
+  "title": "Hatahmi – The Assassin's Island",
+  "summary": "A small 3D action game on floating islands inspired by Kathmandu Durbar Square",
+  "stack": ["HTML", "CSS", "Vanilla JS", "Three.js", "localStorage"],
+  "tags": ["game", "action", "3d", "nepal"],
+  "live_url": "https://hatahmi.vercel.app",
+  "ai_tools": ["Claude"],
+  "status": "shipped"
+}
