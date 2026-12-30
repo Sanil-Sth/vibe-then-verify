@@ -65,5 +65,6 @@ function hasLineOfSight(ax, az, bx, bz) {
   }
   return true;
 }
+// soft round glow and rune circle textures, drawn once
 
 export { occluders, colliders, addCollider, floorAt, addSolid, edgeAt, hasLineOfSight };

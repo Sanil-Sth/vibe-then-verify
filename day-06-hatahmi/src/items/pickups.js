@@ -1,5 +1,6 @@
 // Permanent buff crystals placed around the islands.
 
+import { STUPA_OFFSET_X, STUPA_OFFSET_Z } from '../config.js';
 import { state, health, playerPosition } from '../state.js';
 import { scene } from '../engine/scene.js';
 import { save } from '../save.js';
@@ -18,12 +19,12 @@ function createPickups() {
     [-30, 6, 0],
     [112, 18, 0],
     [138, 20, 1],
-    [0, 104, 0],
+    [STUPA_OFFSET_X, 104 + STUPA_OFFSET_Z, 0],
     [-140, 20, 1],
     [-110, 12, 0],
-    [30, -108, 1],
-    [0, 136, 1],
-    [52, -125, 0],
+    [0, 137, 1],
+    [STUPA_OFFSET_X, 136 + STUPA_OFFSET_Z, 1],
+    [22, 120, 0],
   ].map(([x, z, t], i) => {
     const c = t ? 0x4ac8ff : 0xff4060,
       m = new THREE.Mesh(

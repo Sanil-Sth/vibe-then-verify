@@ -1,9 +1,17 @@
 // Knights: model, state machine (idle, chase, wind, strike, recover, hurt)
 // and a reusable pool for spawned ones.
 
+import {
+  STUPA_OFFSET_X,
+  STUPA_OFFSET_Z,
+  KNIGHT_STATS,
+  CONFIG,
+  BOSS_STATS,
+  ARENA,
+  GAME_CONFIG,
+} from '../config.js';
 import { addJoint, addPart, cylinderGeo, boxGeo, sphereGeo, limb } from '../engine/shapes.js';
 import { scene } from '../engine/scene.js';
-import { KNIGHT_STATS, CONFIG, ARENA, GAME_CONFIG } from '../config.js';
 import { seededRandom } from '../utils/random.js';
 import { colliders, floorAt, hasLineOfSight } from '../world/collision.js';
 import { playerPosition, health, state } from '../state.js';
@@ -49,9 +57,9 @@ function placeKnights() {
       [-112, 12],
     ],
     [
-      [7, 103],
-      [-7, 103],
-      [0, 107],
+      [7 + STUPA_OFFSET_X, 103 + STUPA_OFFSET_Z],
+      [-7 + STUPA_OFFSET_X, 103 + STUPA_OFFSET_Z],
+      [STUPA_OFFSET_X, 107 + STUPA_OFFSET_Z],
     ],
     [
       [58, 18.5],
@@ -64,14 +72,14 @@ function placeKnights() {
       [-80, 19],
     ],
     [
-      [-1.5, 60],
-      [1.5, 70],
-      [0, 80],
+      [28.5, -60],
+      [31.5, -70],
+      [30, -80],
     ],
     [
-      [30, -48],
-      [28.5, -56],
-      [31.5, -62],
+      [0, 48],
+      [-1.5, 56],
+      [1.5, 62],
     ],
   ].forEach((pk, pi) =>
     pk.forEach(([x, z]) => knights.push(createKnight(x, z, pi, knights.length))),
@@ -217,6 +225,39 @@ function moveKnight(knight, mx, mz, dt) {
   knight.vx *= f;
   knight.vz *= f;
 }
+// pick the heading closest to the target direction that is not blocked by an obstacle or a drop
+function isPathClear(knight, a) {
+  for (const r of [0.8, 1.7]) {
+    const x = knight.x + Math.sin(a) * r,
+      z = knight.z + Math.cos(a) * r;
+    if (floorAt(x, z, knight.y) < -1e8) return false;
+    for (const b of colliders)
+      if (
+        b.y > knight.y + CONFIG.step + 0.001 &&
+        Math.abs(x - b.x) < b.w / 2 + 0.45 &&
+        Math.abs(z - b.z) < b.d / 2 + 0.45
+      )
+        return false;
+  }
+  return true;
+}
+
+// Chooses a heading around walls and drops: tries wider angles on one side first,
+// and remembers that side so the knight does not jitter left and right.
+function steer(knight, want) {
+  if (isPathClear(knight, want)) {
+    knight.veer = 0;
+    return want;
+  }
+  if (!knight.veer) knight.veer = knight.i % 2 ? 1 : -1;
+  for (const s of [knight.veer, -knight.veer])
+    for (let o = 0.5; o < 2.7; o += 0.45)
+      if (isPathClear(knight, want + s * o)) {
+        knight.veer = s;
+        return want + s * o;
+      }
+  return want;
+}
 
 // Runs every knight's state machine for one frame.
 // "att" counts knights already attacking: only two may attack at once,
@@ -257,6 +298,22 @@ function updateKnights(dt) {
     knight.t += dt;
     knight.hurtT = Math.max(0, knight.hurtT - dt);
     knight.cd -= dt;
+    if (knight.st === 'absorb' || knight.st === 'dissolve') {
+      knight.tel.material.opacity = 0;
+      const gone = knight.st === 'dissolve' ? Math.min(1, knight.t / BOSS_STATS.absorb.stream) : 0,
+        p = 0.35 + 0.25 * Math.sin(knight.t * 14) + gone;
+      for (const m of knight.mats)
+        m.emissive.setRGB(p + (knight.hurtT > 0 ? 0.6 : 0), p * 0.08, p * 0.14);
+      model.scale.set(1.1 * (1 - gone * 0.85), 1.1 * (1 - gone * 0.5), 1.1 * (1 - gone * 0.85));
+      model.position.set(knight.x, knight.y + gone * 0.8, knight.z);
+      knight.armR[0].rotation.x = knight.armL[0].rotation.x = -0.5;
+      knight.torso.rotation.x = -0.3;
+      knight.bar.visible = knight.st === 'absorb';
+      knight.bar.position.set(knight.x, knight.y + 2.7, knight.z);
+      knight.fl.scale.x = Math.max(0.001, knight.hp / knight.max);
+      if (gone >= 1) deactivate(knight);
+      continue;
+    }
     const dx = playerPosition.x - knight.x,
       dz = playerPosition.z - knight.z,
       d = Math.hypot(dx, dz),
@@ -270,7 +327,7 @@ function updateKnights(dt) {
       hasLineOfSight(knight.x, knight.z, playerPosition.x, playerPosition.z)
     )
       wake(knight.pack);
-    if (knight.alert && (!live || d > 40)) {
+    if (knight.alert && (!live || (d > 40 && knight.src !== 'boss'))) {
       knight.alert = false;
       knight.st = 'idle';
     }
@@ -279,8 +336,10 @@ function updateKnights(dt) {
     if (knight.st === 'idle') {
       knight.yaw += Math.sin(state.elapsedTime * 0.4 + knight.i) * 0.3 * dt;
     } else if (knight.st === 'chase') {
-      knight.yaw += angleDiff(want, knight.yaw) * (1 - Math.exp(-8 * dt));
-      const go = att < 2 && knight.cd <= 0;
+      const see = hasLineOfSight(knight.x, knight.z, playerPosition.x, playerPosition.z),
+        head = d > 3 || !see ? steer(knight, want) : want;
+      knight.yaw += angleDiff(head, knight.yaw) * (1 - Math.exp(-8 * dt));
+      const go = att < 2 && knight.cd <= 0 && see;
       if (go) {
         if (d > 2.2) {
           mx = Math.sin(knight.yaw) * KNIGHT_STATS.speed;
@@ -290,7 +349,7 @@ function updateKnights(dt) {
           knight.t = 0;
           att++;
         }
-      } else if (d > 3.4) {
+      } else if (d > 3.4 || !see) {
         mx = Math.sin(knight.yaw) * KNIGHT_STATS.speed;
         mz = Math.cos(knight.yaw) * KNIGHT_STATS.speed;
       } else {
@@ -402,7 +461,7 @@ function updateKnights(dt) {
 
 function hitKnights(fx, fz) {
   for (const k of knights) {
-    if (k.hp <= 0 || k.st === 'spawn') continue;
+    if (k.hp <= 0 || k.st === 'spawn' || k.st === 'dissolve') continue;
     const dx = k.x - playerPosition.x,
       dz = k.z - playerPosition.z,
       l = Math.hypot(dx, dz);
@@ -420,7 +479,7 @@ function hitKnights(fx, fz) {
         k.st = 'dead';
         k.tel.material.opacity = 0;
         dropPotion(k);
-      } else if (k.st !== 'strike') {
+      } else if (k.st !== 'strike' && k.st !== 'absorb') {
         k.st = 'hurt';
         k.t = 0;
         k.tel.material.opacity = 0;

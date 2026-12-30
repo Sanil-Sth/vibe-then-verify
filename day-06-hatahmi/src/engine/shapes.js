@@ -53,4 +53,4 @@ function limb(p, x, y, c1, c2, len, r) {
   return [a, b];
 }
 
-export { lambert, outlineMaterial, boxGeo, cylinderGeo, sphereGeo, addJoint, addPart, limb };
+export { lambert, boxGeo, cylinderGeo, sphereGeo, addJoint, addPart, limb };

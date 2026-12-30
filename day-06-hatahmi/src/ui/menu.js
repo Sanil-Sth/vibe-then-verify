@@ -6,6 +6,7 @@ import { respawn } from '../core/respawn.js';
 import { DEFAULT_BINDINGS } from '../config.js';
 import { saveKeys, normalizeKey, keys, keyLabel } from '../input/bindings.js';
 import { applyBuffs } from '../player/health.js';
+import { dropStick } from '../input/pointer.js';
 
 const intro = document.getElementById('intro');
 
@@ -125,6 +126,7 @@ function begin() {
 }
 
 function menu(v) {
+  dropStick();
   intro.style.display = 'flex';
   state.isPaused = true;
   for (const k in keys) keys[k] = 0;

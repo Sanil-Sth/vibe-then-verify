@@ -1,7 +1,8 @@
 // Running, jumping, dashing, gravity and collision with walls.
 
-import { state, playerVelocity, playerPosition } from '../state.js';
+import { state, health, playerVelocity, playerPosition } from '../state.js';
 import { isHeld } from '../input/bindings.js';
+import { stick } from '../input/pointer.js';
 import { CONFIG } from '../config.js';
 import { slash } from './combat.js';
 import { ghost, dust } from '../engine/effects.js';
@@ -16,6 +17,10 @@ function updatePlayerMovement(dt) {
   state.dashCooldown -= dt;
   let x = (isHeld('right') ? 1 : 0) - (isHeld('left') ? 1 : 0),
     z = (isHeld('down') ? 1 : 0) - (isHeld('up') ? 1 : 0);
+  if (health.dead <= 0 && (stick.x || stick.z)) {
+    x = stick.x;
+    z = stick.z;
+  }
   const l = Math.hypot(x, z);
   if (l) {
     x /= l;

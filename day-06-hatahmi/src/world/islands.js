@@ -15,8 +15,8 @@ import {
   flags,
   chaitya,
 } from './buildings.js';
-import { addSolid, addCollider } from './collision.js';
-import { BRICK_RED, GOLD, STONE } from '../config.js';
+import { addSolid, colliders, occluders, addCollider } from './collision.js';
+import { BRICK_RED, GOLD, STUPA_OFFSET_X, STUPA_OFFSET_Z, STONE, ISLANDS } from '../config.js';
 
 function buildMainAndEastIslands() {
   // 1 main island: Darbar Square
@@ -47,8 +47,9 @@ function buildMainAndEastIslands() {
     [112, 4],
     [140, 6],
   ].forEach(([x, z]) => tree(x, z, 2.2));
-  // 3 south island: stupa with prayer flags
-  // 3 south island: stupa with prayer flags
+  // 3 stupa island with prayer flags
+  // 3 stupa island with prayer flags
+  const stupaFrom = [scene.children.length, colliders.length, occluders.length];
   addSolid(0, 120, 20, 20, 0.45, 0xd8cfc4);
   addSolid(0, 120, 16, 16, 0.9, 0xc9bfb4);
   addSolid(0, 120, 12, 12, 1.35, 0xbcb2a8);
@@ -81,6 +82,14 @@ function buildMainAndEastIslands() {
   pagoda(-19, 126, 1, 1, TIERS_SMALL_PAGODA);
   pagoda(19, 126, 1, 1, TIERS_SMALL_PAGODA);
   for (const x of [-13, 13]) for (const z of [110, 130]) lantern(x, z, 0xffa84a);
+  for (const o of scene.children.slice(stupaFrom[0])) {
+    o.position.x += STUPA_OFFSET_X;
+    o.position.z += STUPA_OFFSET_Z;
+  }
+  for (const b of colliders.slice(stupaFrom[1]).concat(occluders.slice(stupaFrom[2]))) {
+    b.x += STUPA_OFFSET_X;
+    b.z += STUPA_OFFSET_Z;
+  }
   // 4 west island: forest shrines
   // 4 west island: forest shrines
   hall(-125, 36, 9, 5, 4.5);
@@ -99,7 +108,7 @@ function buildMainAndEastIslands() {
       continue;
     tree(x, z, 2 + (i % 3) * 0.5);
   }
-  // 5 north island: the forbidden ruined shrine (evil)
+  // the forbidden ruined shrine (evil() is defined in buildings.js)
   // main courtyard: paving lines, carpet, poles, prayer flags, lions, Garuda pillars, chaitya
   for (let i = -4; i <= 4; i++)
     addPart(boxGeo(0.18, 0.06, 40), 0x4f4047, scene, i * 5.5, 0.04, 8, false);
@@ -144,9 +153,9 @@ function buildMainAndEastIslands() {
       cylinderGeo(0, 0.6, 3 + (i % 3), 5),
       0,
       scene,
-      30 + a,
+      ISLANDS[4].x + a,
       1.5 + (i % 3) * 0.4,
-      b,
+      ISLANDS[4].z + b + 125,
     );
     c.material = new THREE.MeshBasicMaterial({
       color: 0xd02040,

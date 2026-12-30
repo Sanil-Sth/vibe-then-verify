@@ -34,8 +34,8 @@ const ISLANDS = [
     e: islandOutline(3, 1.3),
   },
   {
-    x: 0,
-    z: 120,
+    x: 30,
+    z: -125,
     e: islandOutline(3, 2.6),
   },
   {
@@ -44,11 +44,17 @@ const ISLANDS = [
     e: islandOutline(2.6, 4),
   },
   {
-    x: 30,
-    z: -125,
+    x: 0,
+    z: 120,
     e: islandOutline(4.5, 5.2),
   },
 ];
+
+// isl[2] = White Monument (stupa) island, isl[4] = Evil Island: the two have swapped places.
+// Stupa-island content is written around its old spot (0,120) and shifted by MX,MZ.
+const STUPA_OFFSET_X = ISLANDS[2].x;
+
+const STUPA_OFFSET_Z = ISLANDS[2].z - 120;
 
 // Scenery colours.
 const STONE = 0x7d6b72;
@@ -71,7 +77,7 @@ const GAME_CONFIG = {
   camZoom: 2.1,
   knight: {
     hp: 55,
-    aggro: 9,
+    aggro: 16,
     speed: 3.4,
     wind: 0.9,
     strike: 0.2,
@@ -108,6 +114,7 @@ const GAME_CONFIG = {
       recover: 0.6,
       cooldown: 1.2,
       reach: 5.6,
+      arc: 1.2,
       dmg: 12,
     },
     magic: {
@@ -121,16 +128,20 @@ const GAME_CONFIG = {
       lock: 0.6,
     },
     summon: {
-      first: 60,
-      interval: 60,
+      first: 17,
+      interval: 17,
       count: 3,
-      hpStep: 0.2,
-      maxAlive: 12,
       delay: 1.5,
       ring: 9,
     },
+    // absorb: survivors of the last group glow (still killable), dissolve, then heal the boss
+    absorb: {
+      glow: 0.9,
+      stream: 0.9,
+      maxHeal: 55,
+    },
     spin: {
-      first: 30,
+      first: 15,
       interval: 30,
       radius: 10,
       wind: 0.6,
@@ -171,6 +182,8 @@ const ARENA = GAME_CONFIG.arena;
 export {
   CONFIG,
   ISLANDS,
+  STUPA_OFFSET_X,
+  STUPA_OFFSET_Z,
   STONE,
   BRICK_RED,
   TIMBER,

@@ -1,5 +1,6 @@
 // Training dummies.
 
+import { STUPA_OFFSET_X, STUPA_OFFSET_Z } from '../config.js';
 import { addJoint, addPart, cylinderGeo, sphereGeo } from '../engine/shapes.js';
 import { scene } from '../engine/scene.js';
 import { state } from '../state.js';
@@ -13,7 +14,7 @@ function buildDummies() {
     [-9, 20],
     [118, 28],
     [-118, 14],
-    [8, 112],
+    [8 + STUPA_OFFSET_X, 112 + STUPA_OFFSET_Z],
   ].map(([x, z]) => {
     const g = addJoint(scene, x, 0, z),
       m = [

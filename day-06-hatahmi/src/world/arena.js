@@ -1,4 +1,4 @@
-// The open circular boss arena on the north island.
+// The open circular boss arena on the evil island (south side of the map).
 
 import { GAME_CONFIG, ISLANDS } from '../config.js';
 import { lambert, addPart, cylinderGeo, boxGeo } from '../engine/shapes.js';
@@ -100,7 +100,7 @@ function buildArena() {
     }
     for (let i = 0; i < 44; i++) {
       const a = (i * 6.283) / 44;
-      if (a < 0.26 || a > 6.02) continue;
+      if (Math.abs(a - Math.PI) < 0.26) continue;
       addPart(
         boxGeo(3.2, 0.6, 1.5),
         0x2a1c26,
@@ -141,7 +141,7 @@ function buildArena() {
     for (let i = 0; i < 30; i++) {
       const a = (i * 6.283) / 30 + 0.05,
         c = Math.cos(a);
-      if (c > 0.98) continue;
+      if (c < -0.98) continue;
       const x = cx + Math.sin(a) * 33.5,
         z = cz + Math.cos(a) * 33.5,
         h =
@@ -163,15 +163,14 @@ function buildArena() {
           false,
         );
     }
-    const qz = E4.z + edgeAt(E4, false, 30, 1) - 2,
-      z0 = cz + r + 2,
-      len = qz - z0;
+    const len = edgeAt(E4, false, E4.x, -1) - 2 - (r + 2),
+      z0 = cz - r - 2;
     if (len > 1) {
-      addPart(boxGeo(6, 0.05, len), 0x3a2c3a, scene, cx, 0.03, z0 + len / 2, false);
+      addPart(boxGeo(6, 0.05, len), 0x3a2c3a, scene, cx, 0.03, z0 - len / 2, false);
       for (const s of [-1, 1]) {
-        addSolid(cx + s * 5, z0 + 3, 1.4, 1.4, 3.2, 0x2c2230);
-        addPart(boxGeo(1.8, 0.3, 1.8), 0x1a1216, scene, cx + s * 5, 3.35, z0 + 3, false);
-        const f = addPart(boxGeo(0.5, 0.8, 0.5), 0, scene, cx + s * 5, 3.9, z0 + 3, false);
+        addSolid(cx + s * 5, z0 - 3, 1.4, 1.4, 3.2, 0x2c2230);
+        addPart(boxGeo(1.8, 0.3, 1.8), 0x1a1216, scene, cx + s * 5, 3.35, z0 - 3, false);
+        const f = addPart(boxGeo(0.5, 0.8, 0.5), 0, scene, cx + s * 5, 3.9, z0 - 3, false);
         f.material = new THREE.MeshBasicMaterial({
           color: 0xff5a30,
         });

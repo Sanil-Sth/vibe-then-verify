@@ -1,14 +1,10 @@
-// Keyboard and mouse. Jump and dash are buffered for 0.12 s so early presses count.
+// Keyboard. Jump and dash are buffered for 0.12 s so early presses count.
 
 import { state } from '../state.js';
 import { normalizeKey, keys } from './bindings.js';
+import { point } from './pointer.js';
 import { closeMenu, menu } from '../ui/menu.js';
 import { drink, hurt } from '../player/health.js';
-
-const pointerAim = new THREE.Vector2();
-
-const point = (e) =>
-  pointerAim.set((e.clientX / innerWidth) * 2 - 1, 1 - (e.clientY / innerHeight) * 2);
 
 function initGameKeys() {
   addEventListener('keydown', (e) => {
@@ -30,12 +26,7 @@ function initGameKeys() {
     for (const k in keys) keys[k] = 0;
   });
   addEventListener('mousemove', point);
-  addEventListener('mousedown', (e) => {
-    if (!state.started || state.isPaused || e.target.closest('#intro,#gear')) return;
-    point(e);
-    state.attackQueued = true;
-    state.seen = true;
-  });
+  // pointer controls. Left half: drag to move, double tap to dash (touch). Right half: tap to attack.
 }
 
 function trackMouseMovement() {
@@ -60,4 +51,4 @@ function initActionKeys() {
   });
 }
 
-export { pointerAim, initGameKeys, trackMouseMovement, initActionKeys };
+export { initGameKeys, trackMouseMovement, initActionKeys };

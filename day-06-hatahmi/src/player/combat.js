@@ -1,6 +1,6 @@
 // The slash: two hits, then a short lockout.
 
-import { pointerAim } from '../input/input.js';
+import { pointerAim } from '../input/pointer.js';
 import { camera } from '../engine/scene.js';
 import { playerPosition, state, playerVelocity } from '../state.js';
 import { CONFIG } from '../config.js';

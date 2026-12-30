@@ -238,7 +238,7 @@ function pagoda(cx, cz, k, hk, tiers) {
   });
 }
 
-// 5 north island: the forbidden ruined shrine (evil)
+// the forbidden ruined shrine, written for the evil island
 function evil(cx, cz, k, hk) {
   const top = 0.8 + 1.6 * hk;
   addSolid(cx, cz + 0.2 * k, 6.2 * k, 4.6 * k, 0.4, 0x4a4048);
@@ -545,7 +545,6 @@ function pole(x, z, h, c) {
   scene.add(b);
   addPart(sphereGeo(0.25, 5), GOLD, scene, x, h + 0.1, z, false);
 }
-
 export {
   roofGeo,
   addSpire,

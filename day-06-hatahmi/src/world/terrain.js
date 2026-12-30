@@ -55,8 +55,8 @@ function buildIslandTerrain() {
 function buildBridges() {
   bridge(MAIN_ISLAND, EAST_ISLAND, 1, 20);
   bridge(MAIN_ISLAND, WEST_ISLAND, 1, 20);
-  bridge(MAIN_ISLAND, SOUTH_ISLAND, 0, 0);
-  bridge(MAIN_ISLAND, NORTH_ISLAND, 0, 30, 3.4);
+  bridge(MAIN_ISLAND, SOUTH_ISLAND, 0, 30);
+  bridge(MAIN_ISLAND, NORTH_ISLAND, 0, 0, 3.4);
   // 1 main island: Darbar Square
 }
 
