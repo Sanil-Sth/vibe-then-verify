@@ -16,6 +16,7 @@
 
 import { NEIGHBORS, JUMPS, POINTS } from '../engine/board.js';
 import { EMPTY, TIGER, GOAT } from '../engine/rules.js';
+import { FEATURES } from './features.js';
 
 // Each goat already captured is worth this much to the tigers.
 export const WEIGHT_CAPTURED = 100;
@@ -76,4 +77,12 @@ export function evaluate(state) {
     goatsInDanger.size * WEIGHT_GOATS_IN_DANGER -
     trappedTigers * PENALTY_TRAPPED_TIGER
   );
+}
+
+// Builds an evaluation from feature weights, on top of evaluate() above.
+// The score is ALWAYS from the tigers' point of view. Only the choice of weights may
+// depend on who is searching, and that choice is made once, before the search starts.
+export function makeEvaluator(weights = {}) {
+  const active = Object.entries(weights).map(([name, w]) => [FEATURES[name], w]);
+  return (state) => active.reduce((sum, [feature, w]) => sum + w * feature(state), evaluate(state));
 }

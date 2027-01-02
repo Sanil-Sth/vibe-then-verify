@@ -58,10 +58,10 @@ function orderMoves(moves) {
 // ---------------------------------------------------------------------------
 
 // Returns the score (tigers' point of view) of `state`, looking `depth` more plies ahead.
-function search(state, depth, alpha, beta) {
+function search(state, depth, alpha, beta, score) {
   const result = getResult(state);
   if (result) return terminalScore(result, depth); // game over: exact score
-  if (depth === 0) return evaluate(state); // out of depth: estimate
+  if (depth === 0) return score(state); // out of depth: estimate
 
   const moves = orderMoves(legalMoves(state));
 
@@ -69,7 +69,7 @@ function search(state, depth, alpha, beta) {
     // Tigers want the HIGHEST score.
     let best = -Infinity;
     for (const move of moves) {
-      best = Math.max(best, search(applyMove(state, move), depth - 1, alpha, beta));
+      best = Math.max(best, search(applyMove(state, move), depth - 1, alpha, beta, score));
       alpha = Math.max(alpha, best);
       if (alpha >= beta) break; // the goats would never let us get here: prune
     }
@@ -79,7 +79,7 @@ function search(state, depth, alpha, beta) {
   // Goats want the LOWEST score.
   let best = Infinity;
   for (const move of moves) {
-    best = Math.min(best, search(applyMove(state, move), depth - 1, alpha, beta));
+    best = Math.min(best, search(applyMove(state, move), depth - 1, alpha, beta, score));
     beta = Math.min(beta, best);
     if (alpha >= beta) break; // the tigers would never let us get here: prune
   }
@@ -90,6 +90,7 @@ function search(state, depth, alpha, beta) {
 // If several moves score the same, the first one in the ordered list is kept.
 export function chooseMove(state, options = {}) {
   const depth = options.depth ?? DEFAULT_DEPTH;
+  const evaluator = options.evaluate ?? evaluate; // fixed for the whole search
   const moves = orderMoves(legalMoves(state));
   if (moves.length === 0) throw new Error('Baje has no legal move');
 
@@ -100,7 +101,7 @@ export function chooseMove(state, options = {}) {
   let beta = Infinity;
 
   for (const move of moves) {
-    const score = search(applyMove(state, move), depth - 1, alpha, beta);
+    const score = search(applyMove(state, move), depth - 1, alpha, beta, evaluator);
 
     if (tigersMove) {
       if (score > bestScore) {

@@ -1,0 +1,16 @@
+tune baseline {}
+tune mobility1 {"mobility":1}
+tune mobility3 {"mobility":3}
+tune threats1 {"threats":1}
+tune threats3 {"threats":3}
+tune protected1 {"protected":1}
+tune protected3 {"protected":3}
+tune trapping1 {"trapping":1}
+tune trapping3 {"trapping":3}
+tune formation1 {"formation":1}
+tune formation3 {"formation":3}
+tune control1 {"control":1}
+tune control3 {"control":3}
+tune combo {"protected":1,"formation":1}
+held baseline {}
+held combo {"protected":1,"formation":1}
