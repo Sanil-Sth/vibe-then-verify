@@ -43,6 +43,7 @@ const state = {
     got: [],
     sword: false,
   },
+  arenaView: false, // true inside the boss arena (set by ui/readability.js)
   held: false, // true while a phone is upright: the game is frozen
   isPaused: false,
   bindings: Object.assign({}, DEFAULT_BINDINGS),

@@ -1,10 +1,13 @@
 // Renderer, scene, camera and lights. The canvas renders at 1/CONFIG.pixel size
-// and is scaled up by CSS, which gives the pixelated look.
+// and is scaled up by CSS, which gives the pixelated look. Inside the boss arena
+// it renders at full sharpness instead.
 
 import { CONFIG } from '../config.js';
+import { state } from '../state.js';
 
 const renderer = new THREE.WebGLRenderer({
   canvas: document.getElementById('c'),
+  antialias: true,
 });
 
 const scene = new THREE.Scene();
@@ -23,7 +26,10 @@ function initScene() {
 }
 
 function resizeRenderer() {
-  renderer.setSize((innerWidth / CONFIG.pixel) | 0, (innerHeight / CONFIG.pixel) | 0, false);
+  // sharp inside the boss arena, pixel look everywhere else
+  const q = state.arenaView ? Math.min(devicePixelRatio || 1, 2) : 1 / CONFIG.pixel;
+  renderer.setSize((innerWidth * q) | 0, (innerHeight * q) | 0, false);
+  renderer.domElement.style.imageRendering = state.arenaView ? 'auto' : 'pixelated';
   camera.aspect = innerWidth / innerHeight;
   camera.updateProjectionMatrix();
 }

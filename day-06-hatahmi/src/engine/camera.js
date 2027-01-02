@@ -2,8 +2,8 @@
 
 import { colliders, occluders } from '../world/collision.js';
 import { boss } from '../enemies/boss.js';
-import { playerPosition, state } from '../state.js';
-import { ARENA, GAME_CONFIG } from '../config.js';
+import { playerPosition, state, health } from '../state.js';
+import { GAME_CONFIG } from '../config.js';
 import { camera } from './scene.js';
 import { fadeTemples } from './occlusion.js';
 
@@ -50,18 +50,29 @@ function camClear() {
 }
 
 function updateCamera(dt) {
+  // during the duel the view aims between the two fighters and widens as they part
+  const b = boss.b,
+    duel = b && b.on && b.hp > 0 && health.dead <= 0 && state.arenaView;
+  let lx = playerPosition.x,
+    lz = playerPosition.z,
+    zoom = state.arenaView ? GAME_CONFIG.camZoom : 1;
+  if (duel) {
+    zoom = Math.min(
+      2.2,
+      Math.max(1.7, Math.abs(b.x - playerPosition.x) / 11, Math.abs(b.z - playerPosition.z) / 7),
+    );
+    const m = (v, l) => Math.max(-l, Math.min(l, v));
+    lx += m((b.x - playerPosition.x) / 2, 6 * zoom);
+    lz += m((b.z - playerPosition.z) / 2, 4 * zoom) - 2.4;
+  }
   cameraTarget.lerp(
-    new THREE.Vector3(playerPosition.x, Math.max(0, playerPosition.y * 0.4), playerPosition.z),
+    new THREE.Vector3(lx, Math.max(0, playerPosition.y * 0.4), lz),
     1 - Math.exp(-6 * dt),
   );
   state.screenShake *= Math.exp(-12 * dt);
-  cameraZoom +=
-    ((Math.hypot(playerPosition.x - ARENA.cx, playerPosition.z - ARENA.cz) < ARENA.r + 6
-      ? GAME_CONFIG.camZoom
-      : 1) -
-      cameraZoom) *
-    (1 - Math.exp(-2 * dt));
-  cameraPullback += (camClear() - cameraPullback) * (1 - Math.exp(-5 * dt));
+  cameraZoom += (zoom - cameraZoom) * (1 - Math.exp(-2 * dt));
+  const clear = camClear();
+  cameraPullback += ((state.arenaView ? 1 : clear) - cameraPullback) * (1 - Math.exp(-5 * dt));
   camera.position.set(
     cameraTarget.x + (Math.random() - 0.5) * state.screenShake,
     cameraTarget.y + (16 + (1 - cameraPullback) * 12) * cameraZoom,

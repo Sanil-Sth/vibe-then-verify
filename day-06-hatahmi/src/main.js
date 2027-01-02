@@ -15,7 +15,7 @@ import { loadProgress } from './save.js';
 import { createPickups, updatePickups } from './items/pickups.js';
 import { initNameScreen, initSettingsMenu } from './ui/menu.js';
 import { loadBindings, keys } from './input/bindings.js';
-import { buildHealthRing, drawInitialHud } from './ui/hud.js';
+import { drawInitialHud } from './ui/hud.js';
 import { placeKnights, updateKnights } from './enemies/knight.js';
 import { initBossBar } from './ui/bossBar.js';
 import { buildSparkPool } from './engine/particles.js';
@@ -31,6 +31,7 @@ import { updateEffects } from './engine/effects.js';
 import { updateCamera } from './engine/camera.js';
 import { createSword } from './items/sword.js';
 import { initPhoneScreen } from './ui/screen.js';
+import { initReadability, updateReadability } from './ui/readability.js';
 
 // Start-up. The order matters: the scenery and knights share one seeded random
 // generator, and keyboard listeners must be registered in this order.
@@ -54,7 +55,6 @@ createSword();
 initNameScreen();
 loadBindings();
 initSettingsMenu();
-buildHealthRing();
 initActionKeys();
 drawInitialHud();
 placeKnights();
@@ -84,6 +84,7 @@ function updateGame(dt) {
 
 scarfPoints.forEach((p) => p.copy(playerPosition).setY(1));
 initPhoneScreen();
+initReadability();
 let lastFrameTime = performance.now();
 (function loop(now) {
   const dt = Math.max(0, Math.min(0.033, ((now || lastFrameTime) - lastFrameTime) / 1000));
@@ -101,6 +102,7 @@ let lastFrameTime = performance.now();
       updateScenery(dt);
       updateCamera(dt);
     }
+    updateReadability();
     renderer.render(scene, camera);
   }
   requestAnimationFrame(loop);

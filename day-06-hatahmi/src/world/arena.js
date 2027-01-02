@@ -48,38 +48,34 @@ function buildArena() {
         });
       m.rotation.y = ry;
     };
-    addPart(cylinderGeo(r + 0.8, r + 0.8, 0.03, 64), 0x14090e, scene, cx, 0.015, cz, false);
-    addPart(cylinderGeo(r, r, 0.03, 64), 0x3a1620, scene, cx, 0.03, cz, false);
+    addPart(cylinderGeo(r + 0.8, r + 0.8, 0.03, 64), 0x0b0c11, scene, cx, 0.015, cz, false);
+    addPart(cylinderGeo(r, r, 0.03, 64), 0x20222b, scene, cx, 0.03, cz, false);
     [
-      [2.6, 6, 0x5a1a28],
-      [6, 9.5, 0x3a1620],
-      [9.5, 10.3, 0x7a2234],
-      [10.3, 15, 0x4a1824],
-      [15.7, 22, 0x34121c],
-      [22.7, 29, 0x42161f],
+      [2.6, 6, 0x282a35],
+      [6, 9.5, 0x23252f],
+      [9.5, 10.3, 0x30323f],
+      [10.3, 15, 0x252732],
+      [15.7, 22, 0x1e2029],
+      [22.7, 29, 0x22242e],
     ].forEach(([a, b, c], i) => ring(a, b, c, 0.05 + i * 0.003));
-    ring(15, 15.7, 0xff2a3a, 0.07, true, 0.55);
-    ring(22, 22.7, 0xff2a3a, 0.07, true, 0.4);
-    ring(29, 30, 0x14090e, 0.06);
-    for (let i = 0; i < 24; i++) {
-      const a = (i * Math.PI) / 12;
-      lay(boxGeo(0.16, 0.03, 24), 0x14090e, Math.sin(a) * 15, Math.cos(a) * 15, 0.078, a);
-    }
-    ring(0, 2.6, 0x2a0e16, 0.06);
-    ring(2.6, 3.1, 0xff2a3a, 0.075, true, 0.8);
-    flat(new THREE.CircleGeometry(1.5, 24), 0xff3a4a, cx, 0.085, cz);
+    ring(15, 15.35, 0x3a3d4c, 0.07, true, 1);
+    ring(22, 22.35, 0x343644, 0.07, true, 1);
+    ring(29, 30, 0x0b0c11, 0.06);
+    ring(0, 2.6, 0x1a1b23, 0.06);
+    ring(2.6, 3.1, 0x464a5c, 0.075, true, 1);
+    flat(new THREE.CircleGeometry(1.5, 24), 0x363947, cx, 0.085, cz);
     for (const rot of [0, Math.PI / 4])
       for (let i = 0; i < 4; i++) {
         const a = rot + (i * Math.PI) / 2;
-        lay(boxGeo(8.4, 0.03, 0.4), 0xff2a3a, Math.sin(a) * 4.2, Math.cos(a) * 4.2, 0.09, a, true);
+        lay(boxGeo(8.4, 0.03, 0.4), 0x363947, Math.sin(a) * 4.2, Math.cos(a) * 4.2, 0.09, a, true);
       }
     for (const a of [0, 2.094, -2.094]) {
       const mx = cx + Math.sin(a) * 19.5,
         mz = cz + Math.cos(a) * 19.5;
-      flat(new THREE.RingGeometry(1.9, 2.3, 28), 0xb88a5a, mx, 0.085, mz);
-      flat(new THREE.CircleGeometry(1.9, 28), 0xc4223a, mx, 0.08, mz);
+      flat(new THREE.RingGeometry(1.9, 2.3, 28), 0x464a5c, mx, 0.085, mz);
+      flat(new THREE.CircleGeometry(1.9, 28), 0x2d2f3b, mx, 0.08, mz);
       for (const q of [0, Math.PI / 2])
-        addPart(boxGeo(0.3, 0.03, 2.8), 0x2a0a12, scene, mx, 0.09, mz, false).rotation.y = q + a;
+        addPart(boxGeo(0.3, 0.03, 2.8), 0x17181f, scene, mx, 0.09, mz, false).rotation.y = q + a;
     }
     for (let i = 0; i < 18; i++) {
       const a = seededRandom() * 6.283,
@@ -94,7 +90,7 @@ function buildArena() {
           false,
         );
       c.material = new THREE.MeshBasicMaterial({
-        color: 0xff2a3a,
+        color: 0x14151c,
       });
       c.rotation.y = seededRandom() * 6;
     }
@@ -118,7 +114,7 @@ function buildArena() {
       addPart(cylinderGeo(0.75, 0.5, 0.45, 6), 0x1a1216, scene, x, 1.1, z, false);
       const f = addPart(boxGeo(0.5, 0.9, 0.5), 0, scene, x, 1.7, z, false);
       f.material = new THREE.MeshBasicMaterial({
-        color: 0xff5a30,
+        color: 0x7f86d8,
       });
       f.rotation.y = a;
     }
@@ -137,7 +133,7 @@ function buildArena() {
       Math.PI + 0.6,
       Math.PI + 1.1,
     ])
-      pole(cx + Math.sin(a) * 28.5, cz + Math.cos(a) * 28.5, 7, 0x8a1c34);
+      pole(cx + Math.sin(a) * 28.5, cz + Math.cos(a) * 28.5, 7, 0x3d3450);
     for (let i = 0; i < 30; i++) {
       const a = (i * 6.283) / 30 + 0.05,
         c = Math.cos(a);
@@ -172,7 +168,7 @@ function buildArena() {
         addPart(boxGeo(1.8, 0.3, 1.8), 0x1a1216, scene, cx + s * 5, 3.35, z0 - 3, false);
         const f = addPart(boxGeo(0.5, 0.8, 0.5), 0, scene, cx + s * 5, 3.9, z0 - 3, false);
         f.material = new THREE.MeshBasicMaterial({
-          color: 0xff5a30,
+          color: 0x7f86d8,
         });
       }
     }
@@ -195,7 +191,7 @@ function buildArena() {
         p: seededRandom() * 6,
       });
     }
-    const L = new THREE.PointLight(0xff2030, 0.6, 55);
+    const L = new THREE.PointLight(0x8090c0, 0.35, 55);
     L.position.set(cx, 7, cz);
     scene.add(L);
   })();

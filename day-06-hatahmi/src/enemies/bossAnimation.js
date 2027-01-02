@@ -180,13 +180,30 @@ function bossPose(bossUnit, dt, mv) {
       );
     }
   }
-  bossUnit.tel.material.opacity = s === 'wind' ? 0.12 + 0.4 * f : s === 'strike' ? 0.7 : 0;
+  bossUnit.tel.material.opacity = s === 'wind' ? 0.22 : s === 'strike' ? 0.85 : 0;
+  const progress = Math.max(0.01, Math.min(1, bossUnit.t / (bossUnit.dur || 1)));
+  bossUnit.telFill.visible = s === 'wind';
+  bossUnit.telFill.scale.setScalar(progress);
+  bossUnit.tel.children[1].visible = s === 'wind' || s === 'strike';
+  bossUnit.spinFill.visible = s === 'spinwind';
+  bossUnit.spinFill.scale.setScalar(progress);
   bossUnit.sfx.position.set(bossUnit.x, 0.14, bossUnit.z);
   spinFx(bossUnit, dt, s);
   bossUnit.aim.visible = s === 'cast' && bossUnit.t < BOSS_STATS.windup;
   if (bossUnit.aim.visible) {
     bossUnit.aim.position.set(bossUnit.x + bossUnit.ax * 12, 0.1, bossUnit.z + bossUnit.az * 12);
     bossUnit.aim.rotation.y = Math.atan2(bossUnit.ax, bossUnit.az);
+  }
+  bossUnit.aimFill.visible = bossUnit.aim.visible;
+  if (bossUnit.aim.visible) {
+    const k = Math.max(0.01, bossUnit.t / BOSS_STATS.windup);
+    bossUnit.aimFill.scale.z = 24 * k;
+    bossUnit.aimFill.position.set(
+      bossUnit.x + bossUnit.ax * 12 * k,
+      0.13,
+      bossUnit.z + bossUnit.az * 12 * k,
+    );
+    bossUnit.aimFill.rotation.y = bossUnit.aim.rotation.y;
   }
   // cape flares outward with the spin and ripples while walking
   const fly = s === 'spin' ? 1 : s === 'spinwind' ? f * 0.3 : s === 'spinrec' ? 1 - f : 0;

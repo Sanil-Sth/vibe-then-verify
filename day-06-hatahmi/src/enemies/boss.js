@@ -54,6 +54,8 @@ function resetBoss() {
   bossUnit.g.visible = true;
   bossUnit.g.rotation.set(0, 0, 0);
   bossUnit.tel.material.opacity = 0;
+  bossUnit.tel.children.forEach((c) => (c.visible = false));
+  bossUnit.aimFill.visible = false;
   bossUnit.sfx.visible = false;
   bossUnit.orb.visible = false;
   bossUnit.aim.visible = false;
@@ -115,6 +117,8 @@ function updateBoss(dt) {
     bossUnit.g.visible = bossUnit.dead < 4.5;
     bossUnit.sfx.visible = false;
     bossUnit.tel.material.opacity = 0;
+    bossUnit.tel.children.forEach((c) => (c.visible = false));
+    bossUnit.aimFill.visible = false;
     bossUnit.orb.visible = false;
     bossUnit.aim.visible = false;
     for (const t of bossUnit.trails) trailTick(t, false);

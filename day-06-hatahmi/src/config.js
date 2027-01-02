@@ -74,7 +74,7 @@ const [MAIN_ISLAND, EAST_ISLAND, SOUTH_ISLAND, WEST_ISLAND, NORTH_ISLAND] = ISLA
 // Knights, main island spawning, boss arena and boss.
 const GAME_CONFIG = {
   pool: 20,
-  camZoom: 2.1,
+  camZoom: 1.5,
   knight: {
     hp: 55,
     aggro: 16,

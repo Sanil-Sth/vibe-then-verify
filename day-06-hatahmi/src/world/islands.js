@@ -158,7 +158,7 @@ function buildMainAndEastIslands() {
       ISLANDS[4].z + b + 125,
     );
     c.material = new THREE.MeshBasicMaterial({
-      color: 0xd02040,
+      color: 0x5a4a78,
     });
     c.rotation.z = (i - 2) * 0.12;
   });

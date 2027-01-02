@@ -73,4 +73,4 @@ function updateCooldownBar() {
   cdFill.style.opacity = state.slashLockTimer > 0 ? 0.55 : 1;
 }
 
-export { slash, updateCooldownBar };
+export { SLASH_LOCKOUT, slash, updateCooldownBar };

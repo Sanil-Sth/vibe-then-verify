@@ -5,18 +5,19 @@ import { scene } from '../engine/scene.js';
 import { ARENA, BOSS_STATS } from '../config.js';
 import { glowSprite, additiveMaterial, runeTex } from '../engine/textures.js';
 import { mkTrail } from '../engine/particles.js';
+import { addFill, addEdge } from '../engine/telegraph.js';
 
 const BOSS_HIP_HEIGHT = 1.12;
 
 function createBoss() {
   const g = addJoint(scene, ARENA.cx, 0, ARENA.cz);
   g.scale.setScalar(BOSS_STATS.scale);
-  const DK = 0x26222d,
-    CH = 0x3b3644,
-    ED = 0x57505f,
-    BZ = 0xa87e50,
-    MR = 0x5a1428,
-    CR = 0x9a2038;
+  const DK = 0x3a3d4d,
+    CH = 0x727891,
+    ED = 0x9aa0b8,
+    BZ = 0xd0a868,
+    MR = 0x4a1c3c,
+    CR = 0x8a2446;
   const gl = (geo, par, x, y, z, c = 0xff2a40) => {
     const m = addPart(geo, 0, par, x, y, z, false);
     m.material = new THREE.MeshBasicMaterial({
@@ -370,7 +371,7 @@ function createBoss() {
       BOSS_STATS.melee.arc * 2,
     ),
     new THREE.MeshBasicMaterial({
-      color: 0xff2a3a,
+      color: 0xff7a1a,
       transparent: true,
       opacity: 0,
       depthWrite: false,
@@ -380,6 +381,14 @@ function createBoss() {
   tel.rotation.x = -Math.PI / 2;
   tel.position.y = 0.08;
   g.add(tel);
+  const telFill = addFill(tel, tel.geometry);
+  addEdge(
+    tel,
+    BOSS_STATS.melee.reach / BOSS_STATS.scale,
+    -Math.PI / 2 - BOSS_STATS.melee.arc,
+    BOSS_STATS.melee.arc * 2,
+    0.07,
+  );
   // spin attack ground effect: every layer stays inside the real damage radius
   const RR = BOSS_STATS.spin.radius,
     sfx = new THREE.Group(),
@@ -433,6 +442,16 @@ function createBoss() {
     q.position.y = 0.04 + i * 0.01;
     swirl.add(q);
   }
+  const spinFill = flat(
+    new THREE.CircleGeometry(RR, 72),
+    new THREE.MeshBasicMaterial({
+      color: 0xff7a1a,
+      transparent: true,
+      opacity: 0.5,
+      depthWrite: false,
+    }),
+    0.05,
+  );
   sfx.visible = false;
   scene.add(sfx);
   // charging orb held in the left hand
@@ -457,7 +476,21 @@ function createBoss() {
   aim.scale.z = 24;
   aim.visible = false;
   scene.add(aim);
+  const aimFill = new THREE.Mesh(
+    new THREE.BoxGeometry(1.1, 0.04, 1),
+    new THREE.MeshBasicMaterial({
+      color: 0xff7a1a,
+      transparent: true,
+      opacity: 0.75,
+      depthWrite: false,
+    }),
+  );
+  aimFill.visible = false;
+  scene.add(aimFill);
   return {
+    telFill,
+    spinFill,
+    aimFill,
     g,
     hips,
     torso,

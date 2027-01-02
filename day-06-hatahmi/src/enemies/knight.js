@@ -18,6 +18,7 @@ import { colliders, floorAt, hasLineOfSight } from '../world/collision.js';
 import { playerPosition, health, state } from '../state.js';
 import { hurt } from '../player/health.js';
 import { dropPotion } from '../items/potions.js';
+import { addFill } from '../engine/telegraph.js';
 
 const KNIGHT_COLORS = {
   dk: 0x2e2830,
@@ -122,7 +123,7 @@ function createKnight(x, z, pack, i) {
   const tel = new THREE.Mesh(
     new THREE.CircleGeometry(2.4, 14, -Math.PI / 2 - 0.95, 1.9),
     new THREE.MeshBasicMaterial({
-      color: 0xff2a3a,
+      color: 0xff7a1a,
       transparent: true,
       opacity: 0,
       depthWrite: false,
@@ -132,6 +133,7 @@ function createKnight(x, z, pack, i) {
   tel.rotation.x = -Math.PI / 2;
   tel.position.y = 0.06;
   model.add(tel);
+  const telFill = addFill(tel, tel.geometry);
   const mats = [];
   model.traverse((o) => {
     if (o.isMesh && o.material.emissive) mats.push(o.material);
@@ -181,6 +183,7 @@ function createKnight(x, z, pack, i) {
     legL,
     mats,
     tel,
+    telFill,
     phase: 0,
     hurtT: 0,
     dead: 0,
@@ -281,6 +284,7 @@ function updateKnights(dt) {
       model.visible = knight.dead < 2.6;
       knight.bar.visible = false;
       knight.tel.material.opacity = 0;
+      knight.telFill.visible = false;
       continue;
     }
     if (knight.st === 'spawn') {
@@ -301,6 +305,7 @@ function updateKnights(dt) {
     knight.cd -= dt;
     if (knight.st === 'absorb' || knight.st === 'dissolve') {
       knight.tel.material.opacity = 0;
+      knight.telFill.visible = false;
       const gone = knight.st === 'dissolve' ? Math.min(1, knight.t / BOSS_STATS.absorb.stream) : 0,
         p = 0.35 + 0.25 * Math.sin(knight.t * 14) + gone;
       for (const m of knight.mats)
@@ -419,8 +424,9 @@ function updateKnights(dt) {
         knight.z = ARENA.cz + (ez / e) * m;
       }
     }
-    knight.tel.material.opacity =
-      knight.st === 'wind' ? 0.12 + 0.4 * Math.min(1, knight.t / KNIGHT_STATS.wind) : 0;
+    knight.tel.material.opacity = knight.st === 'wind' ? 0.22 : 0;
+    knight.telFill.visible = knight.st === 'wind';
+    knight.telFill.scale.setScalar(Math.max(0.01, Math.min(1, knight.t / KNIGHT_STATS.wind)));
     const fr = knight.st === 'wind' ? 0.25 + 0.2 * Math.sin(knight.t * 16) : 0,
       wh = knight.hurtT > 0 ? knight.hurtT * 2.5 : 0;
     for (const m of knight.mats) m.emissive.setRGB(fr + wh, wh, wh);
@@ -479,11 +485,13 @@ function hitKnights(fx, fz) {
         k.dead = 0;
         k.st = 'dead';
         k.tel.material.opacity = 0;
+        k.telFill.visible = false;
         dropPotion(k);
       } else if (k.st !== 'strike' && k.st !== 'absorb') {
         k.st = 'hurt';
         k.t = 0;
         k.tel.material.opacity = 0;
+        k.telFill.visible = false;
       }
     }
   }
@@ -505,6 +513,7 @@ function resetKnights() {
     knight.g.visible = true;
     knight.g.rotation.x = 0;
     knight.tel.material.opacity = 0;
+    knight.telFill.visible = false;
     for (const m of knight.mats) m.emissive.setRGB(0, 0, 0);
     if (knight.pool) deactivate(knight);
   }
@@ -518,6 +527,7 @@ function deactivate(knight) {
   knight.g.visible = false;
   knight.bar.visible = false;
   knight.tel.material.opacity = 0;
+  knight.telFill.visible = false;
 }
 
 // Reuses a dead pooled knight when possible, so meshes are not rebuilt every spawn.
@@ -553,6 +563,7 @@ function spawnKnight(x, z, hp, src, delay) {
   k.g.position.set(x, k.y, z);
   k.g.scale.setScalar(1.1);
   k.tel.material.opacity = 0;
+  k.telFill.visible = false;
   for (const m of k.mats) m.emissive.setRGB(0, 0, 0);
   return k;
 }
