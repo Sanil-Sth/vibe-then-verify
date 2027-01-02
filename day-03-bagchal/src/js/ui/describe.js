@@ -10,8 +10,11 @@ export const pieceWord = (side) => t(side === 'tiger' ? 'piece.tiger' : 'piece.g
 export const pieceImage = (side) => (side === 'tiger' ? 'img/tiger.webp' : 'img/goat.webp');
 
 export const CHARACTERS = {
-  raju: { id: 'raju', nameKey: 'char.raju', image: 'img/raju.webp' },
-  baje: { id: 'baje', nameKey: 'char.baje', image: 'img/baje.webp' },
+  raju: { id: 'raju', level: 1, nameKey: 'char.raju', image: 'img/raju.webp' },
+  rachel: { id: 'rachel', level: 2, nameKey: 'char.rachel', image: 'img/rachel.webp' },
+  madan: { id: 'madan', level: 3, nameKey: 'char.madan', image: 'img/madan.webp' },
+  ganesh: { id: 'ganesh', level: 4, nameKey: 'char.ganesh', image: 'img/ganesh.webp' },
+  baje: { id: 'baje', level: 5, nameKey: 'char.baje', image: 'img/baje.webp' },
 };
 
 // "Goat to B3", "Tiger B3 to C3", "Tiger C3 captures D3, lands on E3"

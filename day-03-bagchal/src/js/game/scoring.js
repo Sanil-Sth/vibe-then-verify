@@ -12,7 +12,7 @@
 
 import { CAPTURES_TO_WIN } from '../engine/rules.js';
 
-export const BASE_POINTS = { raju: 100, baje: 250 };
+export const BASE_POINTS = { raju: 100, rachel: 140, madan: 180, ganesh: 215, baje: 250 };
 export const GOAT_BONUS_PER_GOAT = 10; // for each goat NOT lost, out of 5
 export const TIGER_BONUS_START = 50; // minus one for each tiger move the player used
 

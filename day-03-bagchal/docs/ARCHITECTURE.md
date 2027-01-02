@@ -67,3 +67,11 @@ Everything marked "No" is covered by tests that run in Node.
 ```
 
 Saved data goes the other way: `storage.js` is read when a screen opens (username, settings, history) and written when something changes (a setting, a finished game).
+
+## Opponents
+
+Five levels, set in `src/js/ai/opponent.js`: Raju (casual), Rachel, Madan (depth 2, fewer slips), Ganesh (depth 3), Baje (depth 4).
+Portraits are 512×512 transparent WebP files in `src/img/`.
+New Nepali strings need native-speaker review.
+
+Run: `python3 -m http.server -d src 8000`, then open http://localhost:8000

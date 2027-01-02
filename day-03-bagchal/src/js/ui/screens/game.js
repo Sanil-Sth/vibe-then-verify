@@ -62,7 +62,7 @@ function createCard({ onMenu } = {}) {
 }
 
 export function renderGame({ mode, side }, container) {
-  if (!['raju', 'baje', 'local'].includes(mode) || !['tiger', 'goat'].includes(side)) {
+  if (!(mode === 'local' || Object.hasOwn(CHARACTERS, mode)) || !['tiger', 'goat'].includes(side)) {
     navigate('/');
     return null;
   }
@@ -206,7 +206,7 @@ export function renderGame({ mode, side }, container) {
     return {
       top: {
         side: opponentSide,
-        name: isLocal ? t('player.two') : t(character.nameKey),
+        name: isLocal ? t('player.two') : `${t(character.nameKey)} (${t('setup.level', { n: character.level })})`,
         image: isLocal ? pieceImage(opponentSide) : character.image,
       },
       // In pass and play the saved username is Player 1. Against the computer: "You (name)".

@@ -137,3 +137,10 @@ test('a backend that throws never crashes the app', () => {
   assert.equal(store.addHistory(record()), false);
   store.saveSettings({ theme: 'light' }); // must not throw
 });
+
+test('settings: last opponent comes from older data and survives pass and play', () => {
+  const store = createStorage(fakeBackend({ [KEYS.settings]: JSON.stringify({ lastMode: 'baje' }) }));
+  assert.equal(store.loadSettings().lastOpponent, 'baje');
+  store.saveSettings({ lastMode: 'local' });
+  assert.equal(store.loadSettings().lastOpponent, 'baje');
+});

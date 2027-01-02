@@ -28,11 +28,12 @@ export const DEFAULT_SETTINGS = {
   sound: true,
   lastSide: 'goat',
   lastMode: 'raju',
+  lastOpponent: 'raju', // last computer opponent, kept through pass and play
   howToSeen: false, // has the first-time "How to play" offer been dealt with?
   assistNoticeSeen: false, // has the "hints and undo earn no points" notice been shown?
 };
 
-const MODES = ['raju', 'baje', 'local'];
+const MODES = ['raju', 'rachel', 'madan', 'ganesh', 'baje', 'local'];
 const SIDES = ['tiger', 'goat'];
 const RESULTS = ['win', 'loss', 'draw'];
 
@@ -63,6 +64,8 @@ function cleanSettings(raw) {
     sound: flag(source.sound, DEFAULT_SETTINGS.sound),
     lastSide: pick(source.lastSide, SIDES, DEFAULT_SETTINGS.lastSide),
     lastMode: pick(source.lastMode, MODES, DEFAULT_SETTINGS.lastMode),
+    // Settings saved before lastOpponent existed fall back to the last mode.
+    lastOpponent: pick(source.lastOpponent ?? source.lastMode, MODES.filter((m) => m !== 'local'), DEFAULT_SETTINGS.lastOpponent),
     howToSeen: flag(source.howToSeen, DEFAULT_SETTINGS.howToSeen),
     assistNoticeSeen: flag(source.assistNoticeSeen, DEFAULT_SETTINGS.assistNoticeSeen),
   };

@@ -76,3 +76,11 @@ The wood picture is shown with a flat dark overlay (`--board-tint` in `src/css/b
 
 - **Baje's clothing.** The dhaka topi pattern and daura collar were checked by the project owner and by me only. A person familiar with Nepali dress should confirm them.
 - **The portraits and pieces at small size.** The painterly texture softens at about 40 to 48 px, which looked fine on screen here, but I have not seen it on a real phone.
+
+## Opponents
+
+Five levels, set in `src/js/ai/opponent.js`: Raju (casual), Rachel, Madan (depth 2, fewer slips), Ganesh (depth 3), Baje (depth 4).
+Portraits are 512×512 transparent WebP files in `src/img/`.
+New Nepali strings need native-speaker review.
+
+Run: `python3 -m http.server -d src 8000`, then open http://localhost:8000

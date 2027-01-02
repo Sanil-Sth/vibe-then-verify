@@ -15,22 +15,21 @@
 // which means it earns no points (see scoring.js).
 
 import { initialState, legalMoves, applyMove, getResult } from '../engine/rules.js';
-import { chooseMove as rajuMove } from '../ai/raju.js';
+import { chooseMove as opponentMove, LEVELS } from '../ai/opponent.js';
 import { chooseMove as bajeMove, HINT_DEPTH } from '../ai/baje.js';
 
 // The computer waits at least this long before moving, so its replies never feel instant.
-export const THINK_MS = { raju: 500, baje: 900 };
 
 const other = (side) => (side === 'tiger' ? 'goat' : 'tiger');
 const sameMove = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
-// mode:       "raju", "baje" or "local" (pass and play: two people, one screen)
+// mode:       an opponent id (see opponent.js) or "local" (pass and play: two people, one screen)
 // playerSide: "tiger" or "goat". In pass and play this is the side of Player 1.
 // onChange:   called after every change, so the screen can redraw
 // options:    { thinkMs } to change the thinking time (tests use 0), { rng } for Raju
 export function createSession({ mode, playerSide, onChange, options = {} }) {
   const aiSide = mode === 'local' ? null : other(playerSide);
-  const thinkMs = options.thinkMs ?? THINK_MS[mode] ?? 0;
+  const thinkMs = options.thinkMs ?? LEVELS[mode]?.thinkMs ?? 0;
 
   let state = initialState();
   let result = null;
@@ -67,8 +66,7 @@ export function createSession({ mode, playerSide, onChange, options = {} }) {
     timer = setTimeout(() => {
       timer = null;
       if (destroyed) return;
-      const choose = mode === 'baje' ? bajeMove : rajuMove;
-      commit(choose(state, { rng: options.rng }));
+      commit(opponentMove(mode, state, { rng: options.rng }));
     }, thinkMs);
   }
 
