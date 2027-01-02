@@ -10,6 +10,15 @@
     "video": "assets/hatahmi/clip.mp4"
   },
   {
+    "name": "Dainiki",
+    "desc": "A private daily journal",
+    "url": "https://mydainiki.vercel.app",
+    "shots": [
+      "assets/dainiki/1.webp"
+    ],
+    "video": "assets/dainiki/clip.mp4"
+  },
+  {
     "name": "Nishu",
     "desc": "English vocabulary, newspaper style",
     "url": "https://nishdotu.vercel.app/",
