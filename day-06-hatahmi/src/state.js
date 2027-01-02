@@ -41,7 +41,9 @@ const state = {
     hpB: 0,
     resB: 0,
     got: [],
+    sword: false,
   },
+  held: false, // true while a phone is upright: the game is frozen
   isPaused: false,
   bindings: Object.assign({}, DEFAULT_BINDINGS),
   mainSpawnTimer: 0,

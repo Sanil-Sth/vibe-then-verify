@@ -118,6 +118,7 @@ function pagoda(cx, cz, k, hk, tiers) {
   addSolid(cx, cz + 0.4 * k, 9 * k, 5 * k, 0.45, STONE);
   addSolid(cx, cz + 0.2 * k, 7.4 * k, 4 * k, 0.9, 0x6d5c64);
   addSolid(cx, cz, 5.6 * k, 3.2 * k, 1.35, 0x5f5058);
+  const i0 = scene.children.length;
   const bh = 1.95 * hk;
   addSolid(cx, cz, 2.8 * k, 2.4 * k, 1.35 + bh, BRICK_RED, 1.35);
   for (const sx of [-1, 1])
@@ -163,7 +164,6 @@ function pagoda(cx, cz, k, hk, tiers) {
       );
     }
   door(cx, cz, k, hk);
-  const i0 = scene.children.length;
   let y = 1.35 + bh,
     wx = 2.8 * k,
     wz = 2.4 * k;
@@ -470,6 +470,7 @@ function castle(cx, cz) {
 function shikhara(x, z, k) {
   addSolid(x, z, 6 * k, 6 * k, 0.45, STONE);
   addSolid(x, z, 4.4 * k, 4.4 * k, 0.9, 0x6d5c64);
+  const i0 = scene.children.length;
   addSolid(x, z, 3.2 * k, 3.2 * k, 3 * k, 0xb8a89a, 0.9);
   let y = 3 * k;
   for (let i = 0; i < 6; i++) {
@@ -479,9 +480,11 @@ function shikhara(x, z, k) {
   }
   addPart(boxGeo(0.9 * k, 0.5 * k, 0.9 * k), GOLD, scene, x, y + 0.25 * k, z, false);
   addPart(sphereGeo(0.4 * k, 6), GOLD, scene, x, y + 0.7 * k, z);
+  occluders.push({ x, z, w: 3.4 * k, d: 3.4 * k, y: y + k, meshes: scene.children.slice(i0) });
 }
 
 function hall(x, z, w, d, h) {
+  const i0 = scene.children.length;
   addSolid(x, z, w, d, h, BRICK_RED);
   const a = 0.55,
     hd = d / 2 + 1.2,
@@ -504,6 +507,14 @@ function hall(x, z, w, d, h) {
     addPart(boxGeo(w / 6, h * 0.4, 0.1), TIMBER, scene, wx, h * 0.55, z + d / 2 + 0.02, false);
     addPart(boxGeo(w / 8, h * 0.3, 0.12), GOLD, scene, wx, h * 0.55, z + d / 2 + 0.03, false);
   }
+  occluders.push({
+    x,
+    z,
+    w: w + 2,
+    d: d + 2.4,
+    y: h + rise + 0.5,
+    meshes: scene.children.slice(i0),
+  });
 }
 
 function chaitya(x, z, s) {

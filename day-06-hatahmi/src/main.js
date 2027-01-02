@@ -29,6 +29,8 @@ import { updatePlayerMovement } from './player/movement.js';
 import { animatePlayer } from './player/animation.js';
 import { updateEffects } from './engine/effects.js';
 import { updateCamera } from './engine/camera.js';
+import { createSword } from './items/sword.js';
+import { initPhoneScreen } from './ui/screen.js';
 
 // Start-up. The order matters: the scenery and knights share one seeded random
 // generator, and keyboard listeners must be registered in this order.
@@ -48,6 +50,7 @@ initPointerControls();
 loadProgress();
 trackMouseMovement();
 createPickups();
+createSword();
 initNameScreen();
 loadBindings();
 initSettingsMenu();
@@ -80,22 +83,25 @@ function updateGame(dt) {
 }
 
 scarfPoints.forEach((p) => p.copy(playerPosition).setY(1));
+initPhoneScreen();
 let lastFrameTime = performance.now();
 (function loop(now) {
   const dt = Math.max(0, Math.min(0.033, ((now || lastFrameTime) - lastFrameTime) / 1000));
   lastFrameTime = now || lastFrameTime;
-  if (state.hitStop > 0) state.hitStop -= dt;
-  else {
-    if (state.started && !state.isPaused) {
-      updateGame(dt);
-      updatePlayerMovement(dt);
+  if (!state.held) {
+    if (state.hitStop > 0) state.hitStop -= dt;
+    else {
+      if (state.started && !state.isPaused) {
+        updateGame(dt);
+        updatePlayerMovement(dt);
+      }
+      animatePlayer(dt);
+      updateDummies(dt);
+      updateEffects(dt);
+      updateScenery(dt);
+      updateCamera(dt);
     }
-    animatePlayer(dt);
-    updateDummies(dt);
-    updateEffects(dt);
-    updateScenery(dt);
-    updateCamera(dt);
+    renderer.render(scene, camera);
   }
-  renderer.render(scene, camera);
   requestAnimationFrame(loop);
 })();

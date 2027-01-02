@@ -45,6 +45,7 @@ function initPointerControls() {
     if (
       !state.started ||
       state.isPaused ||
+      state.held ||
       e.target.closest('#intro,#gear,.tb') ||
       (!touch && e.button !== 0)
     )

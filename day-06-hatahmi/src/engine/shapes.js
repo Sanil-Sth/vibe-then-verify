@@ -6,7 +6,6 @@ import { CONFIG } from '../config.js';
 const lambert = (c) =>
   new THREE.MeshLambertMaterial({
     color: c,
-    flatShading: true,
   });
 
 const outlineMaterial = new THREE.MeshBasicMaterial({

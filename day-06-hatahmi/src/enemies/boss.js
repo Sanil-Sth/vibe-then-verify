@@ -1,5 +1,6 @@
 // Crimson Executioner AI: melee, magic bolt, summon and spin, one at a time.
 
+import { damage } from '../items/sword.js';
 import { createBoss } from './bossModel.js';
 import { BOSS_STATS, ARENA, KNIGHT_STATS } from '../config.js';
 import { bossEl, bfill, bhp } from '../ui/bossBar.js';
@@ -81,7 +82,7 @@ function hitBoss(fx, fz) {
     Math.abs(playerPosition.y) < 2.5
   ) {
     if (!bossUnit.on) engage(bossUnit);
-    bossUnit.hp -= KNIGHT_STATS.hit;
+    bossUnit.hp -= damage(KNIGHT_STATS.hit);
     bossUnit.hurtT = 0.25;
     state.hitStop = 0.05;
     state.screenShake = 0.14;

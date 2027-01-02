@@ -7,6 +7,7 @@ import { DEFAULT_BINDINGS } from '../config.js';
 import { saveKeys, normalizeKey, keys, keyLabel } from '../input/bindings.js';
 import { applyBuffs } from '../player/health.js';
 import { dropStick } from '../input/pointer.js';
+import { gildDagger } from '../items/sword.js';
 
 const intro = document.getElementById('intro');
 
@@ -34,7 +35,11 @@ const ACTION_NAMES = [
 function initNameScreen() {
   nameIn.value = state.progress.name;
   resetEl.style.display =
-    state.progress.name || state.progress.hpB || state.progress.resB || state.progress.got.length
+    state.progress.name ||
+    state.progress.hpB ||
+    state.progress.resB ||
+    state.progress.sword ||
+    state.progress.got.length
       ? 'block'
       : 'none';
   document.getElementById('go').onclick = begin;
@@ -51,6 +56,7 @@ function initNameScreen() {
       hpB: 0,
       resB: 0,
       got: [],
+      sword: false,
     };
     save();
     location.reload();
@@ -123,6 +129,7 @@ function begin() {
   for (const k in keys) keys[k] = 0;
   state.attackQueued = false;
   applyBuffs(true);
+  gildDagger();
 }
 
 function menu(v) {

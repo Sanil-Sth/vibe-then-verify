@@ -6,5 +6,5 @@
   "tags": ["game", "action", "3d", "nepal"],
   "live_url": "https://hatahmi.vercel.app",
   "ai_tools": ["Claude"],
-  "status": "shipped"
+  "status": "in-progress"
 }

@@ -15,6 +15,9 @@ const hero = new THREE.Group();
 // created during start-up, read by other modules
 let hips, torso, head, armR, armL, legR, legL;
 
+// read by items/sword.js to turn the blade gold
+let dagger;
+
 function buildHero() {
   scene.add(hero);
   hips = addJoint(hero, 0, 0.72, 0);
@@ -57,11 +60,11 @@ function buildHero() {
   legR = limb(hips, -0.13, -0.06, HERO_DARK, HERO_DARK, 0.33, 0.12);
   legL = limb(hips, 0.13, -0.06, HERO_DARK, HERO_DARK, 0.33, 0.12);
   for (const l of [legR, legL]) addPart(boxGeo(0.2, 0.14, 0.3), HERO_MAROON, l[1], 0, -0.31, 0.05);
-  const dagger = addJoint(armR[1], 0, -0.29, 0);
+  dagger = addJoint(armR[1], 0, -0.29, 0);
   addPart(boxGeo(0.05, 0.07, 0.5), 0xdfe6f0, dagger, 0, 0, 0.27);
   addPart(boxGeo(0.16, 0.07, 0.05), HERO_DARK, dagger, 0, 0, 0);
 
   // scarf: a ribbon that trails behind her
 }
 
-export { hero, hips, torso, head, armR, armL, legR, legL, buildHero };
+export { hero, hips, torso, head, armR, armL, legR, legL, buildHero, dagger };

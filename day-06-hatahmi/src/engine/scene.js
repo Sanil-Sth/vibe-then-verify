@@ -28,4 +28,4 @@ function resizeRenderer() {
   camera.updateProjectionMatrix();
 }
 
-export { renderer, scene, camera, initScene };
+export { renderer, scene, camera, initScene, resizeRenderer };

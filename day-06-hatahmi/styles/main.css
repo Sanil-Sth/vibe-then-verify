@@ -502,3 +502,15 @@ body.touch #boss {
 body.touch #hint {
   display: none;
 }
+
+/* mobile: fill the visible viewport, no scrolling or pull-to-refresh, rotate screen */
+html,body{overscroll-behavior:none}body{touch-action:manipulation}canvas{height:100vh;height:100dvh}
+#rotate{position:fixed;inset:0;z-index:10;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;touch-action:none;
+padding:env(safe-area-inset-top,0px) calc(24px + env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) calc(24px + env(safe-area-inset-left,0px));background:radial-gradient(ellipse at 50% 40%,#5a1428 0%,#2a0a14 55%,#0d0307 100%);font-family:Georgia,serif}
+#rotate.on{display:flex}#rotate b{font:400 40px MedievalSharp,Georgia,serif;color:#f0d9a0;letter-spacing:.14em;text-shadow:0 3px 0 #1a060d,0 0 18px rgba(208,38,74,.6)}
+#rotate svg{width:110px;height:110px;margin:8px 0}#rotate g{transform-origin:50px 50px;animation:turn 2.4s ease-in-out infinite}
+#rotate strong{color:#f6e2b0;font-size:21px;letter-spacing:.08em}#rotate span{color:#e8c8d0;font-size:14px;line-height:1.5}
+@keyframes turn{0%,20%{transform:rotate(0)}55%,80%{transform:rotate(-90deg)}100%{transform:rotate(0)}}
+@media(prefers-reduced-motion:reduce){#rotate g{animation:none}}
+body.phone #intro{overflow:auto}body.phone #intro .card{margin:auto}
+@media(max-height:480px){body.phone #intro{padding:26px 0 8px;box-sizing:border-box}body.phone #intro .card{padding:30px 24px 14px}body.phone #intro .sub{margin-bottom:10px}body.phone #intro .row{margin-top:12px}body.phone #intro .klist{max-height:34vh}body.phone #intro .col{gap:7px}body.phone #intro .col button{padding:8px 0}}

@@ -84,7 +84,12 @@ function drawHud() {
   const ems = potionElement.querySelectorAll('em');
   ems[0].textContent = state.progress.name;
   ems[1].textContent =
-    'HP +' + state.progress.hpB * 10 + '% · Resist ' + Math.min(70, state.progress.resB * 10) + '%';
+    'HP +' +
+    state.progress.hpB * 10 +
+    '% · Resist ' +
+    Math.min(70, state.progress.resB * 10) +
+    '%' +
+    (state.progress.sword ? ' · DMG +20%' : '');
 }
 
 export { fadeElement, flashElement, buildHealthRing, drawInitialHud, drawHud };

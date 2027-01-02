@@ -1,6 +1,7 @@
 // Knights: model, state machine (idle, chase, wind, strike, recover, hurt)
 // and a reusable pool for spawned ones.
 
+import { damage } from '../items/sword.js';
 import {
   STUPA_OFFSET_X,
   STUPA_OFFSET_Z,
@@ -466,7 +467,7 @@ function hitKnights(fx, fz) {
       dz = k.z - playerPosition.z,
       l = Math.hypot(dx, dz);
     if (l < 2.5 && (dx * fx + dz * fz) / (l || 1) > 0.3 && Math.abs(playerPosition.y - k.y) < 1.8) {
-      k.hp -= KNIGHT_STATS.hit;
+      k.hp -= damage(KNIGHT_STATS.hit);
       k.hurtT = 0.3;
       k.vx = fx * 7;
       k.vz = fz * 7;

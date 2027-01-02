@@ -1,10 +1,11 @@
-// Follows the player and pulls in (or hides a roof) when a building blocks the view.
+// Follows the player and pulls in when a wall or the boss blocks the view.
 
 import { colliders, occluders } from '../world/collision.js';
 import { boss } from '../enemies/boss.js';
 import { playerPosition, state } from '../state.js';
 import { ARENA, GAME_CONFIG } from '../config.js';
 import { camera } from './scene.js';
+import { fadeTemples } from './occlusion.js';
 
 const cameraTarget = new THREE.Vector3(0, 0, 3);
 
@@ -15,24 +16,19 @@ let cameraZoom = 1;
 let tallColliders = null;
 
 // Tries closer camera positions until nothing tall is between camera and player.
-// If none works, it hides the roof that is in the way.
+// Buildings are left out: they get a see-through window instead (occlusion.js).
 function camClear() {
-  if (!tallColliders) tallColliders = colliders.concat(occluders).filter((b) => b.y > 2.2);
+  fadeTemples();
+  if (!tallColliders)
+    tallColliders = colliders.filter(
+      (b) =>
+        b.y > 2.2 &&
+        !occluders.some((o) => Math.abs(b.x - o.x) < o.w / 2 && Math.abs(b.z - o.z) < o.d / 2),
+    );
   const bb = boss.b,
-    ex =
-      bb && bb.on && bb.hp > 0
-        ? {
-            x: bb.x,
-            z: bb.z,
-            w: 4,
-            d: 4,
-            y: 6,
-          }
-        : null;
+    ex = bb && bb.on && bb.hp > 0 ? { x: bb.x, z: bb.z, w: 4, d: 4, y: 6 } : null;
   const blk = (b, px, py, pz) =>
     b.y > py + 0.3 && Math.abs(px - b.x) < b.w / 2 + 0.5 && Math.abs(pz - b.z) < b.d / 2 + 0.5;
-  let pick = 0.3,
-    found = false;
   for (const s of [1, 0.75, 0.5, 0.3]) {
     const cy = cameraTarget.y + (16 + (1 - s) * 12) * cameraZoom,
       cz = cameraTarget.z + 16 * s * cameraZoom;
@@ -48,35 +44,9 @@ function camClear() {
             break;
           }
     }
-    if (ok) {
-      pick = s;
-      found = true;
-      break;
-    }
+    if (ok) return s;
   }
-  // no clear angle (e.g. standing under a temple roof): cut away only the roof of the building that blocks the view
-  const cy = cameraTarget.y + (16 + 0.7 * 12) * cameraZoom,
-    cz = cameraTarget.z + 16 * 0.3 * cameraZoom;
-  for (const o of occluders)
-    if (o.meshes) {
-      let hide = false;
-      if (!found)
-        for (let t = 0.15; t <= 1; t += 0.07) {
-          if (
-            blk(
-              o,
-              cameraTarget.x,
-              cameraTarget.y + (cy - cameraTarget.y) * t,
-              cameraTarget.z + (cz - cameraTarget.z) * t,
-            )
-          ) {
-            hide = true;
-            break;
-          }
-        }
-      for (const m of o.meshes) m.visible = !hide;
-    }
-  return pick;
+  return 0.3;
 }
 
 function updateCamera(dt) {
